@@ -17,6 +17,12 @@
   <img src="docs/media/readme/hero-race-start.jpg" alt="Start of a 41-rider race in ZSim" width="100%">
 </p>
 
+## Download
+
+Ready-to-install builds are in the [Release](Release/) folder: a Windows installer (Windows 10 or 11) and an Android
+APK (Android 10 or later). No Unity or developer tools needed. The same files are attached to the
+[latest release](https://github.com/Versa-Design/ZSim/releases).
+
 ## What it is
 
 ZSim connects to a Zycle smart bike over Bluetooth, reads the rider's power and cadence, and moves an avatar through a

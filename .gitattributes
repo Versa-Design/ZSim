@@ -2,7 +2,6 @@
 * text=auto eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
-
 # Source and config
 *.cs text eol=lf diff=csharp
 *.csproj text eol=lf
@@ -17,7 +16,6 @@
 *.shader text eol=lf
 *.cginc text eol=lf
 *.asmdef text eol=lf
-
 # Unity YAML assets
 *.unity text eol=lf
 *.prefab text eol=lf
@@ -27,13 +25,11 @@
 *.anim text eol=lf
 *.controller text eol=lf
 *.inputactions text eol=lf
-
 # Stored byte-exact, never EOL-converted: the test data (protocol fixtures, FIT samples, route files) and the
 # Bluetooth guide, which is a copy of the package Zycle publishes
 testdata/** -text
 docs/zbike-infinity-ble.md -text
 *.fit binary
-
 # Binary assets (plain Git, no LFS: no file in the repository is larger than 50 MB)
 *.png binary
 *.jpg binary
@@ -43,3 +39,5 @@ docs/zbike-infinity-ble.md -text
 *.mp4 binary
 *.ttf binary
 *.otf binary
+Release/*.exe filter=lfs diff=lfs merge=lfs -text
+Release/*.apk filter=lfs diff=lfs merge=lfs -text
