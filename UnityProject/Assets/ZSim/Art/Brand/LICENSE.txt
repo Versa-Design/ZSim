@@ -1,0 +1,25 @@
+Zycle brand material: all rights reserved
+
+The files listed below belong to Zycle (Versa Design S.L.). They are NOT licensed under the Apache License 2.0
+that covers the rest of ZSim, and no licence to use them is granted. They are in the repository only so that the
+app builds as Zycle ships it.
+
+If you distribute a modified version of ZSim, replace these files with your own and do not present your version
+as an official Zycle product (see NOTICE and docs/licences.md at the root of the repository).
+
+Paths are relative to UnityProject/Assets/ZSim/:
+
+  Art/Brand/zycle-app-icon-1024.png
+  Art/Brand/zycle-horizontal-color-transparent.png
+  Art/Brand/zycle-horizontal-white-1381.png
+  Art/Brand/zycle-mark.png
+  Art/Brand/zycle-mark-192.png
+  Art/Brand/zycle-mark-512.png
+  Art/Video/MenuLoop.mp4
+  Demo/Resources/BrandZycleOnDark.png
+  Demo/Resources/BrandZycleOnLight.png
+  Demo/Resources/BrandRoodol.png          (RooDol logo)
+  Demo/Resources/KitZycleOfficial.png     (Zycle team kit)
+  Demo/Resources/BottleZycle.png          (Zycle bottle)
+
+Zycle and RooDol are trademarks of their owner.

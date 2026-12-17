@@ -1,0 +1,10 @@
+{
+  "name": "com.zycle.zsim.core",
+  "version": "0.1.0",
+  "displayName": "ZSim Core",
+  "description": "ZSim simulation core: physics, protocol codecs, gear model, NPC brains, session logic. Plain C#, no UnityEngine. Built and tested by .NET from core/ZSim.sln and compiled in place by Unity as a local package.",
+  "unity": "6000.3",
+  "author": {
+    "name": "Zycle"
+  }
+}

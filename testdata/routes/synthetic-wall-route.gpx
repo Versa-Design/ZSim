@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ZSim test data generator (synthetic coordinates)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>ZSim synthetic wall route</name>
+    <desc>Synthetic coordinates generated for ZSim tests. Not a real track.</desc>
+  </metadata>
+  <rte>
+    <name>Synthetic wall route</name>
+    <rtept lat="39.4700000" lon="-0.3500000"><ele>120.0</ele></rtept>
+    <rtept lat="39.4704497" lon="-0.3489911"><ele>120.0</ele></rtept>
+    <rtept lat="39.4708993" lon="-0.3479822"><ele>120.0</ele></rtept>
+    <rtept lat="39.4713490" lon="-0.3469733"><ele>120.0</ele></rtept>
+    <rtept lat="39.4717986" lon="-0.3459644"><ele>120.0</ele></rtept>
+    <rtept lat="39.4722483" lon="-0.3449555"><ele>120.0</ele></rtept>
+    <rtept lat="39.4726980" lon="-0.3439466"><ele>120.0</ele></rtept>
+    <rtept lat="39.4729228" lon="-0.3434421"><ele>135.0</ele></rtept>
+    <rtept lat="39.4731476" lon="-0.3429376"><ele>150.0</ele></rtept>
+    <rtept lat="39.4733725" lon="-0.3424332"><ele>165.0</ele></rtept>
+    <rtept lat="39.4737097" lon="-0.3416765"><ele>167.2</ele></rtept>
+    <rtept lat="39.4740469" lon="-0.3409198"><ele>169.5</ele></rtept>
+    <rtept lat="39.4743842" lon="-0.3401631"><ele>171.8</ele></rtept>
+    <rtept lat="39.4747214" lon="-0.3394065"><ele>174.0</ele></rtept>
+    <rtept lat="39.4750587" lon="-0.3386498"><ele>176.2</ele></rtept>
+    <rtept lat="39.4753959" lon="-0.3378931"><ele>178.5</ele></rtept>
+    <rtept lat="39.4756676" lon="-0.3370934"><ele>180.8</ele></rtept>
+    <rtept lat="39.4757992" lon="-0.3362364"><ele>183.0</ele></rtept>
+    <rtept lat="39.4757844" lon="-0.3353629"><ele>185.2</ele></rtept>
+    <rtept lat="39.4756241" lon="-0.3345142"><ele>187.5</ele></rtept>
+    <rtept lat="39.4753165" lon="-0.3334194"><ele>181.5</ele></rtept>
+    <rtept lat="39.4750090" lon="-0.3323247"><ele>175.5</ele></rtept>
+    <rtept lat="39.4747014" lon="-0.3312300"><ele>169.5</ele></rtept>
+    <rtept lat="39.4743938" lon="-0.3301353"><ele>163.5</ele></rtept>
+    <rtept lat="39.4740862" lon="-0.3290405"><ele>157.5</ele></rtept>
+    <rtept lat="39.4737786" lon="-0.3279458"><ele>151.5</ele></rtept>
+    <rtept lat="39.4734710" lon="-0.3268511"><ele>145.5</ele></rtept>
+    <rtept lat="39.4731634" lon="-0.3257563"><ele>139.5</ele></rtept>
+    <rtept lat="39.4728559" lon="-0.3246616"><ele>133.5</ele></rtept>
+  </rte>
+</gpx>

@@ -1,0 +1,1326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Content Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Content
+  m_TableCollectionNameGuidString: 06dad2c2c89e2e346b90129c01746178
+  m_Entries:
+  - m_Id: 281309184
+    m_Key: Tempo Intro 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086400
+    m_Key: Welcome. Six easy minutes to warm up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086401
+    m_Key: 'First tempo effort: 4 minutes at 85 % of FTP. Comfortably hard.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086402
+    m_Key: Easy for 2 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086403
+    m_Key: Second effort. Keep the cadence smooth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086404
+    m_Key: Recover.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086405
+    m_Key: Last one. Four minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086406
+    m_Key: Done. Spin easy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086407
+    m_Key: Cool down. Well ridden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086408
+    m_Key: 'A short first session: three 4-minute tempo efforts at 85 % of FTP with
+      2 minutes easy between them. A good way to get to know ERG mode.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086409
+    m_Key: TEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086410
+    m_Key: BEGINNER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086411
+    m_Key: Pyramid 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086412
+    m_Key: Warm up. The pyramid climbs in 3-minute steps.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086413
+    m_Key: 'Step 1: 75 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086414
+    m_Key: 'Step 2: 85 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086415
+    m_Key: 'Step 3: 95 %. Breathe steadily.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086416
+    m_Key: 'The top: 105 % for 3 minutes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086417
+    m_Key: One minute left at the top.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086418
+    m_Key: Over the top. Back down to 95 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086419
+    m_Key: Last step.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086420
+    m_Key: Pyramid done. Cool down.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086421
+    m_Key: Up and down a pyramid of 3-minute steps from 75 % to 105 % of FTP and
+      back. Builds tempo and threshold endurance without long efforts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086422
+    m_Key: PYRAMID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086423
+    m_Key: THRESHOLD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086424
+    m_Key: Endurance 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086425
+    m_Key: Welcome. Spin easily and let the legs warm up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086426
+    m_Key: 'Endurance: 65 % of FTP. You should be able to hold a conversation.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086427
+    m_Key: Halfway. Drink and keep the cadence smooth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086428
+    m_Key: Cool down. Spin easy until the time is up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086429
+    m_Key: 'One hour of steady endurance riding at 65 % of FTP, zone 2. Conversation
+      pace: if you cannot talk, ease off.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086430
+    m_Key: ENDURANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086431
+    m_Key: ZONE2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086432
+    m_Key: Sweet Spot 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086433
+    m_Key: Warm up gradually. Two long blocks are coming.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086434
+    m_Key: 'First sweet spot block: 20 minutes at 90 % of FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086435
+    m_Key: Halfway through the first block. Stay smooth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086436
+    m_Key: Recover for 5 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086437
+    m_Key: 'Second block: 20 minutes at 90 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086438
+    m_Key: Halfway. Ten minutes to go.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086439
+    m_Key: Well done. Recover.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086440
+    m_Key: Two blocks of 20 minutes at 90 % of FTP with 5 minutes between them. Sweet
+      spot builds sustained power at a lower cost than threshold work.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086441
+    m_Key: SWEET SPOT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086442
+    m_Key: INTERVALS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086443
+    m_Key: Threshold 3x10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086444
+    m_Key: 'Threshold: 10 minutes at 100 % of FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086445
+    m_Key: Second interval. Same effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086446
+    m_Key: Last interval. Make it count.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086447
+    m_Key: Three 10-minute efforts at FTP with 5 minutes of recovery between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086448
+    m_Key: VO2max 5x3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086449
+    m_Key: 'VO2max: five times 3 minutes at 115 % of FTP. Breathe.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086450
+    m_Key: Last one. Empty the tank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086451
+    m_Key: Five 3-minute efforts at 115 % of FTP, each followed by 3 minutes of easy
+      spinning.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086452
+    m_Key: VO2MAX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086453
+    m_Key: First sprint in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086454
+    m_Key: Sprint! Everything you have.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086455
+    m_Key: Recover and breathe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086456
+    m_Key: Sprints 6x15s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086457
+    m_Key: 'Six all-out 15-second sprints, each followed by almost 5 minutes of easy
+      spinning. The sprints have no power target: go as hard as you can.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086458
+    m_Key: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086459
+    m_Key: Recovery Spin 45
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086460
+    m_Key: 'Recovery ride: very easy, 50 % of FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086461
+    m_Key: Halfway. Stay relaxed, no pushing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086462
+    m_Key: A gentle 45-minute spin at half of FTP to flush the legs between hard
+      days.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086463
+    m_Key: RECOVERY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086464
+    m_Key: 'Under: 92 % of FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086465
+    m_Key: 'Over: 105 %. Hold on.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086466
+    m_Key: Over-Unders 3x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086467
+    m_Key: Three sets of 12 minutes alternating 2 minutes just under FTP (92 %) with
+      1 minute just over it (105 %), with 5 minutes of recovery between sets. Teaches
+      the legs to clear lactate while riding at threshold.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086468
+    m_Key: OVER-UNDERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086469
+    m_Key: Ramp test. After this warm-up the target rises 20 W every minute from
+      100 W. Keep your cadence up and ride until you cannot hold the target.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086470
+    m_Key: Cool down. Spin easy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086471
+    m_Key: Ramp Test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086472
+    m_Key: 'The ramp test: after a 5-minute warm-up, 100 W for a minute and then
+      20 W more every minute until you cannot continue. Your FTP is 75 % of your
+      best one-minute power.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086473
+    m_Key: FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086474
+    m_Key: TEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086475
+    m_Key: FTP Test 20 min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086476
+    m_Key: FTP test. Warm up first; the 20-minute effort comes after the openers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086477
+    m_Key: Three fast-pedalling minutes at 100 rpm or more.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086478
+    m_Key: Easy spin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086479
+    m_Key: Five minutes all out to empty the anaerobic tank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086480
+    m_Key: One minute left.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086481
+    m_Key: Recover for 10 minutes. Drink and relax.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086482
+    m_Key: The test starts in one minute.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086483
+    m_Key: 'The test starts now: ride as hard as you can sustain for 20 minutes.
+      Start steady, finish strong.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086484
+    m_Key: Five minutes done.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086485
+    m_Key: Halfway.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086486
+    m_Key: Five minutes to go.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086487
+    m_Key: One minute. Give everything.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086488
+    m_Key: Done. Cool down and let the legs spin out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086489
+    m_Key: 'The 20-minute FTP test: warm-up, openers, a 5-minute effort to take the
+      edge off, 10 minutes of recovery and then 20 minutes as hard as you can sustain.
+      Your FTP is 95 % of the best 20-minute average power.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086490
+    m_Key: Free Ride 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086491
+    m_Key: 'Free ride: no targets. Ride as you like.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086492
+    m_Key: 'An hour with no targets: the bike simulates the road and you decide the
+      effort.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086493
+    m_Key: FREE RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086494
+    m_Key: Sprint 2 in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086495
+    m_Key: Sprint 3 in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086496
+    m_Key: Sprint 4 in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086497
+    m_Key: Sprint 5 in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086498
+    m_Key: Sprint 6 in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086499
+    m_Key: 'Step 1: 100 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086500
+    m_Key: 'Step 6: 200 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086501
+    m_Key: 'Step 11: 300 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086502
+    m_Key: 'Step 16: 400 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086503
+    m_Key: 'Step 21: 500 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086504
+    m_Key: 'Step 26: 600 W.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086505
+    m_Key: Untitled workout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086506
+    m_Key: 'Original ZSim route by Zycle: a synthetic road over an authored elevation
+      profile, not modelled on a real road.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086507
+    m_Key: Old Town Circuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086508
+    m_Key: 'A 15 km loop through the blocks of a fictional old town: short straights,
+      a right-angle corner at almost every junction and six short ramps of 2 to 4
+      %. Ridden lap after lap like a criterium.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086509
+    m_Key: Old Town Sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086511
+    m_Key: '27 km over a fictional alpine pass: a 4 km valley approach, a 12 km climb
+      at 6 to 9 % (7.6 % on average) through hairpins, a short summit plateau at
+      1,620 m and a 9 km descent with more hairpins down to the next valley.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086513
+    m_Key: A flat 20 km loop by the sea with long, gentle curves and two short rises
+      over the headlands (600 m at 4 % and 500 m at 3.6 %), finishing with a sprint
+      along the harbour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086514
+    m_Key: Cap Rise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086515
+    m_Key: Lighthouse Rise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086516
+    m_Key: Harbour Sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086517
+    m_Key: Alpe d'Huez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086518
+    m_Key: 'Alpe d''Huez from Le Bourg-d''Oisans: 13.8 km at 8.1 % through 21 numbered
+      hairpins, steepest in the first three kilometres.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086519
+    m_Key: Col du Tourmalet (Sainte-Marie-de-Campan)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086520
+    m_Key: 'Col du Tourmalet from Sainte-Marie-de-Campan, the eastern side: 17.2
+      km at 7.4 %, gentle to Gripp, then a steady 8 to 10 % past La Mongie to 2,115
+      m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086521
+    m_Key: "Mont Ventoux (B\xE9doin)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086522
+    m_Key: "Mont Ventoux from B\xE9doin: 21.5 km at 7.5 %, gentle through the vineyards
+      to Saint-Est\xE8ve, about 9 % through the forest to Chalet Reynard, then the
+      bare slopes to the summit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086523
+    m_Key: Col du Galibier (Valloire)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086524
+    m_Key: 'Col du Galibier from Valloire: 18.1 km at 6.9 %, steady up the valley
+      to Plan Lachat, then about 8 km of hairpins at 8 % to 2,642 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086525
+    m_Key: Passo dello Stelvio (Bormio)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086526
+    m_Key: 'Passo dello Stelvio from Bormio: 21.5 km at 7.1 % through tunnels and
+      the hairpins of the Braulio valley to 2,758 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086527
+    m_Key: Mortirolo (Mazzo di Valtellina)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086528
+    m_Key: 'Mortirolo from Mazzo di Valtellina: 12.4 km at 10.5 %, nine kilometres
+      above 10 % with ramps of 18 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086529
+    m_Key: Passo di Gavia (Ponte di Legno)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086530
+    m_Key: 'Passo di Gavia from Ponte di Legno: 17.3 km at 7.9 %, a narrow road with
+      ramps of 16 % after Sant''Apollonia, to 2,621 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086531
+    m_Key: Monte Zoncolan (Ovaro)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086532
+    m_Key: 'Monte Zoncolan from Ovaro: 10.1 km at 11.9 %, easier for the first two
+      kilometres, then six kilometres around 14 % with ramps of 22 % (ridden at the
+      simulator''s 20 % limit).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086533
+    m_Key: Alto de l'Angliru (La Vega de Riosa)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086534
+    m_Key: "Alto de l'Angliru from La Vega de Riosa: 12.5 km at 10.1 %, moderate
+      for six kilometres, then six at about 13 % with the 23.5 % Cue\xF1a les Cabres
+      (ridden at the simulator's 20 % limit)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086535
+    m_Key: Lagos de Covadonga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086536
+    m_Key: 'Lagos de Covadonga from Covadonga: 12.6 km at 7.2 %, with the 15 % ramps
+      of La Huesera and a short descent before the final rise to the lakes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086537
+    m_Key: Alto de Velefique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086538
+    m_Key: 'Alto de Velefique from Velefique: 13.2 km at 7.4 %, a regular climb up
+      a mountainside of hairpins in the Sierra de los Filabres.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086539
+    m_Key: Puerto de Ancares
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086540
+    m_Key: 'Puerto de Ancares: 11.6 km at 8.2 %, an irregular climb with ramps of
+      15 % to about 1,670 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086541
+    m_Key: "Champs-\xC9lys\xE9es Style Finale"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086542
+    m_Key: 'A 7 km finishing circuit in the style of the Paris finale: a long avenue
+      climbed at 1.5 %, a U-turn at the top, the descent and a flat loop along the
+      river.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086543
+    m_Key: Madrid Style Finale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086544
+    m_Key: 'A 6 km finishing circuit in the style of the Madrid finale: a long boulevard
+      climbed at 1.25 %, a U-turn at the top, the descent and a flat loop round a
+      square.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086545
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Alpe d''Huez;
+      the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280704
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Col du
+      Tourmalet (Sainte-Marie-de-Campan); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280705
+    m_Key: "Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Mont Ventoux
+      (B\xE9doin); the road layout is synthetic."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280706
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Col du
+      Galibier (Valloire); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280707
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Passo dello
+      Stelvio (Bormio); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280708
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Mortirolo
+      (Mazzo di Valtellina); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280709
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Passo di
+      Gavia (Ponte di Legno); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280710
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Monte Zoncolan
+      (Ovaro); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280711
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Alto de
+      l''Angliru (La Vega de Riosa); the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280712
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Lagos de
+      Covadonga; the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280713
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Alto de
+      Velefique; the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280714
+    m_Key: 'Profile approximation, not the official route: gradients approximated
+      by Zycle from commonly published kilometre-by-kilometre figures for Puerto
+      de Ancares; the road layout is synthetic.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280715
+    m_Key: "Profile approximation, not the official route: a fictional circuit in
+      the style of the Tour de France's final laps on the Champs-\xC9lys\xE9es; layout
+      and gradients by Zycle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280716
+    m_Key: "Profile approximation, not the official route: a fictional circuit in
+      the style of the Vuelta a Espa\xF1a's final laps in Madrid; layout and gradients
+      by Zycle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280717
+    m_Key: Synthetic route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280718
+    m_Key: Imported route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280719
+    m_Key: Coast Loop (demo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280720
+    m_Key: 'A 2 km loop along the shore with a gentle rise inland: the route the
+      demo rides.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280721
+    m_Key: ZSim test fixture.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280722
+    m_Key: A synthetic GPX fixture from the ZSim test data, imported at 5 m steps
+      with smoothed elevation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280723
+    m_Key: Synthetic GPX fixture (ZSim testdata), not a recorded ride.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280724
+    m_Key: Coast Loop (test fixture)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280725
+    m_Key: Coast Loop lap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280726
+    m_Key: Hill KOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280727
+    m_Key: Marina Sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538043621376
+    m_Key: Vila Criterium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787200
+    m_Key: A 2.6 km one-way circuit through the streets of Vila, start and finish
+      on the seafront Passeig. Flat and fast, ridden lap after lap like a criterium,
+      with the Passeig sprint to the line.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787201
+    m_Key: Serra Climb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787202
+    m_Key: From the Passeig through the orange groves to Creu de l'Horta, then 6
+      km at 6 % with hairpins to Alt de la Serra, 420 m above the sea. It ends at
+      the summit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787203
+    m_Key: Marjal Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787204
+    m_Key: 'Flat and open: south through the rice fields to Marjal, once round the
+      lagoon with the Marjal sprint, and back into town.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787205
+    m_Key: Horta Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787206
+    m_Key: Inland through the orange groves, over the back road to the cove of Cap
+      Blanc, up the headland KOM and home along the coast.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787207
+    m_Key: Cap Blanc Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787208
+    m_Key: 'The Horta Loop the other way round: north along the beach and the cliffs
+      to Cap Blanc, then back inland through the groves.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787209
+    m_Key: Serra Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787210
+    m_Key: 'The big one: the groves, the 6 km climb to Alt de la Serra, the hairpins
+      down to Cap Blanc, the headland and the coast road home.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787211
+    m_Key: Costa i Marjal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787212
+    m_Key: 'The Marjal Loop and then the Horta Loop: the lagoon and the rice fields,
+      the groves and the coast in one ride.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787215
+    m_Key: Alt de la Serra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787216
+    m_Key: Cap Blanc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787217
+    m_Key: Passeig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787218
+    m_Key: Platja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787219
+    m_Key: Marjal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326669443072
+    m_Key: Endurance 45 Cadence Drills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414592
+    m_Key: Endurance at 65 % of FTP with five 3-minute spells at a high cadence.
+      Smooth pedalling at speed makes every other session easier.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414593
+    m_Key: CADENCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414594
+    m_Key: Warm up gradually.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414595
+    m_Key: Five times 3 minutes at a high cadence, 100 to 110 rpm, then 3 minutes
+      at your usual cadence. The power stays the same.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414596
+    m_Key: Halfway. Keep the upper body still while you spin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414597
+    m_Key: Endurance 90
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414598
+    m_Key: 'An hour and a half of steady zone 2 at 65 % of FTP. The backbone of base
+      training: easy enough to talk, long enough to count.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414599
+    m_Key: Long Steady 120
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414600
+    m_Key: Two hours of steady riding at 62 % of FTP for long-distance endurance.
+      Take food and drink with you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414601
+    m_Key: LONG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414602
+    m_Key: Two hours at a steady 62 % of FTP. Eat and drink a little every 20 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414603
+    m_Key: Ten minutes of the steady part left.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414604
+    m_Key: Endurance Tempo Bursts 75
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414605
+    m_Key: Seventy-five minutes of endurance with five 3-minute tempo bursts at 82
+      % of FTP to keep the ride lively.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414606
+    m_Key: Endurance at 65 % of FTP with a 3-minute tempo burst at 82 % every 11
+      minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414607
+    m_Key: 'Tempo burst: 3 minutes at 82 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414608
+    m_Key: Tempo 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414609
+    m_Key: Two 20-minute tempo blocks at 80 % of FTP with 5 minutes easy between
+      them. Builds the engine for long steady efforts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414610
+    m_Key: Twenty minutes of tempo at 80 % of FTP. Comfortably hard.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414611
+    m_Key: Second tempo block. Same effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414612
+    m_Key: Tempo Blocks 3x15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414613
+    m_Key: Three 15-minute blocks at the top of the tempo zone, 83 % of FTP, with
+      4 minutes of easy spinning between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414614
+    m_Key: Three 15-minute blocks at 83 % of FTP with 4 minutes easy between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414615
+    m_Key: Last block. Stay smooth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414616
+    m_Key: Sweet Spot 3x10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414617
+    m_Key: 'Three 10-minute efforts at 90 % of FTP with 4 minutes between them: a
+      first step into sweet spot training.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414618
+    m_Key: Three 10-minute sweet spot efforts at 90 % of FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414619
+    m_Key: Last effort. Make it count.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414620
+    m_Key: Sweet Spot 3x15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414621
+    m_Key: Three 15-minute sweet spot efforts at 89 % of FTP. Forty-five minutes
+      of quality work in a ride of an hour and twenty.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414622
+    m_Key: Three 15-minute efforts at 89 % of FTP with 5 minutes easy between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414623
+    m_Key: Sweet Spot Progression 4x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414624
+    m_Key: Four 12-minute efforts that climb through the sweet spot, from 86 % to
+      92 % of FTP, with 4 minutes of recovery between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414625
+    m_Key: 'Four 12-minute efforts, each a little harder: 86, 88, 90 and 92 % of
+      FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414626
+    m_Key: Recover for 4 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414627
+    m_Key: A little harder this time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414628
+    m_Key: 'Last effort: 92 %. Make it count.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414629
+    m_Key: Threshold 3x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414630
+    m_Key: Three 12-minute efforts just under FTP, at 98 %, with 5 minutes of recovery
+      between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414631
+    m_Key: Three 12-minute efforts at 98 % of FTP. Settle in and breathe steadily.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414632
+    m_Key: Threshold 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414633
+    m_Key: 'The classic: two 20-minute efforts at 95 % of FTP with 8 minutes between
+      them.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414634
+    m_Key: Twenty minutes at 95 % of FTP. Start steady; the second half is the hard
+      part.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414635
+    m_Key: Recover for 8 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414636
+    m_Key: Second block. Same effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414637
+    m_Key: Cruise Intervals 5x6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414638
+    m_Key: 'Five 6-minute efforts at 100 % of FTP with short 2-minute recoveries:
+      thirty minutes at threshold in manageable pieces.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414639
+    m_Key: Five 6-minute efforts at FTP with only 2 minutes between them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414640
+    m_Key: VO2max 5x4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414641
+    m_Key: Five 4-minute efforts at 112 % of FTP with 4 minutes of easy spinning
+      after each one.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414642
+    m_Key: Five 4-minute efforts at 112 % of FTP. Breathe deeply.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414643
+    m_Key: VO2max 30/30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414644
+    m_Key: Two sets of ten 30-second efforts at 125 % of FTP with 30 seconds easy
+      between them. Short pieces, a lot of time near VO2max.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414645
+    m_Key: Ten times 30 seconds hard at 125 % of FTP, 30 seconds easy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414646
+    m_Key: Recover for 6 minutes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414647
+    m_Key: Second set. Same again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414648
+    m_Key: VO2max 40/20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414649
+    m_Key: Three sets of eight 40-second efforts at 120 % of FTP with only 20 seconds
+      between them. Hard, and over quickly.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414650
+    m_Key: Eight times 40 seconds at 120 % of FTP with 20 seconds easy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414651
+    m_Key: Last set. Empty the tank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414652
+    m_Key: VO2max Pyramid 2-3-4-3-2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414653
+    m_Key: Efforts of 2, 3, 4, 3 and 2 minutes at 112 % of FTP, each followed by
+      as long again of easy spinning.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414654
+    m_Key: 'A pyramid of efforts at 112 % of FTP: 2, 3, 4, 3 and 2 minutes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414655
+    m_Key: Next effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414656
+    m_Key: 'The top: 4 minutes. Breathe deeply.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414657
+    m_Key: Anaerobic 8x1 min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414658
+    m_Key: 'Eight 1-minute efforts at 140 % of FTP with 3 minutes of recovery after
+      each: power for attacks and short climbs.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414659
+    m_Key: ANAEROBIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414660
+    m_Key: Eight 1-minute efforts at 140 % of FTP with 3 minutes to recover after
+      each.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414661
+    m_Key: Sprint Ladder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414662
+    m_Key: 'Seven all-out sprints that climb from 10 to 30 seconds and come back
+      down, each with about 5 minutes of easy spinning. The sprints have no power
+      target: go as hard as you can.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414663
+    m_Key: Next sprint in 10 seconds. Get ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414664
+    m_Key: Recovery Spin 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414665
+    m_Key: Half an hour of very easy spinning, under half of FTP, for the day after
+      a hard session.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414666
+    m_Key: 'Recovery ride: very easy. Spin and let the legs loosen.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414667
+    m_Key: Openers 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414668
+    m_Key: 'Thirty minutes to get ready for a race or a hard day: easy riding with
+      three 1-minute efforts and three short sprints.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414669
+    m_Key: OPENERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414670
+    m_Key: 'Openers: a short ride to wake the legs up the day before a race.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414671
+    m_Key: Three 1-minute efforts at 105 % of FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414672
+    m_Key: Easy Cadence 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414673
+    m_Key: Forty easy minutes at 55 % of FTP, changing the cadence every 3 minutes.
+      Recovery that also works on your pedalling.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414674
+    m_Key: 'Easy power throughout: 3 minutes at a quick cadence, 95 to 105 rpm, then
+      3 minutes slower.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414675
+    m_Key: FTP Test 8 min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414676
+    m_Key: 'The 8-minute FTP test: warm-up, openers and two 8-minute efforts as hard
+      as you can sustain, with 10 minutes of recovery between them. Your FTP is 90
+      % of the average of the two efforts.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414677
+    m_Key: 'FTP test: two 8-minute efforts. Warm up first; the openers come next.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414678
+    m_Key: The first effort starts in one minute.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414679
+    m_Key: 'First effort: ride as hard as you can sustain for 8 minutes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414680
+    m_Key: The second effort starts in one minute.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414681
+    m_Key: 'Second effort: 8 minutes as hard as you can sustain.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893041696768
+    m_Key: River Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639809
+    m_Key: The Pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639810
+    m_Key: "From Soto to Collada la Bra\xF1a: 12 km at 8 % through beech and chestnut
+      woods and eleven numbered hairpins, then the high pastures and the shore of
+      Llagu la Bra\xF1a before the last ramp to the summit at 1,210 m. It ends at
+      the summit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639812
+    m_Key: "The whole mountain: the climb to Collada la Bra\xF1a past the lake, the
+      steep descent to El Mol\xEDn and the river road home to Soto, with the Soto
+      sprint at the end."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639813
+    m_Key: The Hard Side
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639814
+    m_Key: "The loop the other way round: up the valley to El Mol\xEDn, 9 km at 10
+      % to Collada la Bra\xF1a, then down past the lake and through the hairpins
+      to Soto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639815
+    m_Key: "Collada la Bra\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639816
+    m_Key: "Collada la Bra\xF1a from El Mol\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639817
+    m_Key: Soto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2453062207959040
+    m_Key: "A 6.2 km lap of the valley floor: up the west bank of the R\xEDu Mayor
+      to the bridge at La Ponte, back down the other bank and over the old bridge
+      into Soto, with the Soto sprint to the line. Flat, ridden lap after lap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210702073856
+    m_Key: Sierra Pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239680
+    m_Key: Seaside Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239681
+    m_Key: Mediterranean Coast Gran Fondo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239682
+    m_Key: 'All of the Mediterranean Coast in one ride: a lap of the town, the Marjal
+      Loop and the Serra Loop, with both KOMs and every sprint.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239683
+    m_Key: Northern Valleys Loop
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3492782883895246874
+  references:
+    version: 2
+    RefIds:
+    - rid: 3492782883895246874
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795616649909

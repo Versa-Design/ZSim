@@ -1,0 +1,295 @@
+en,es,note
+Tempo Intro 30,Iniciación al tempo 30,"workout name (list row, detail title)"
+Welcome. Six easy minutes to warm up.,¡Hola! Seis minutos suaves para calentar.,workout
+First tempo effort: 4 minutes at 85 % of FTP. Comfortably hard.,Primer esfuerzo de tempo: 4 minutos al 85 % del FTP. Duro pero llevadero.,workout
+Easy for 2 minutes.,Suave durante 2 minutos.,workout
+Second effort. Keep the cadence smooth.,Segundo esfuerzo. Mantén una cadencia fluida.,workout
+Recover.,Recupera.,workout
+Last one. Four minutes.,El último. Cuatro minutos.,workout
+Done. Spin easy.,Hecho. Pedalea suave.,workout
+Cool down. Well ridden.,Vuelta a la calma. ¡Bien rodado!,workout
+A short first session: three 4-minute tempo efforts at 85 % of FTP with 2 minutes easy between them. A good way to get to know ERG mode.,Una primera sesión corta: tres esfuerzos de tempo de 4 minutos al 85 % del FTP con 2 minutos suaves entre ellos. Una buena forma de conocer el modo ERG.,workout
+TEMPO,TEMPO,workout tag
+BEGINNER,PRINCIPIANTE,workout tag
+Pyramid 40,Pirámide 40,"workout name (list row, detail title)"
+Warm up. The pyramid climbs in 3-minute steps.,Calienta. La pirámide sube en escalones de 3 minutos.,workout
+Step 1: 75 %.,Escalón 1: 75 %.,workout
+Step 2: 85 %.,Escalón 2: 85 %.,workout
+Step 3: 95 %. Breathe steadily.,Escalón 3: 95 %. Respira con calma.,workout
+The top: 105 % for 3 minutes.,La cima: 105 % durante 3 minutos.,workout
+One minute left at the top.,Queda un minuto en la cima.,workout
+Over the top. Back down to 95 %.,Cima superada. Bajamos al 95 %.,workout
+Last step.,Último escalón.,workout
+Pyramid done. Cool down.,Pirámide completada. Vuelta a la calma.,workout
+Up and down a pyramid of 3-minute steps from 75 % to 105 % of FTP and back. Builds tempo and threshold endurance without long efforts.,Sube y baja una pirámide de escalones de 3 minutos del 75 % al 105 % del FTP y vuelta. Desarrolla la resistencia en tempo y umbral sin esfuerzos largos.,workout
+PYRAMID,PIRÁMIDE,workout tag
+THRESHOLD,UMBRAL,workout tag
+Endurance 60,Resistencia 60,"workout name (list row, detail title)"
+Welcome. Spin easily and let the legs warm up.,¡Hola! Pedalea suave y deja que las piernas se calienten.,workout
+Endurance: 65 % of FTP. You should be able to hold a conversation.,Resistencia: 65 % del FTP. Deberías poder mantener una conversación.,workout
+Halfway. Drink and keep the cadence smooth.,Mitad del camino. Bebe y mantén una cadencia fluida.,workout
+Cool down. Spin easy until the time is up.,Vuelta a la calma. Pedalea suave hasta que acabe el tiempo.,workout
+"One hour of steady endurance riding at 65 % of FTP, zone 2. Conversation pace: if you cannot talk, ease off.","Una hora de rodaje constante de resistencia al 65 % del FTP, zona 2. Ritmo de conversación: si no puedes hablar, afloja.",workout
+ENDURANCE,RESISTENCIA,workout tag
+ZONE2,ZONA2,workout tag
+Sweet Spot 2x20,Sweet Spot 2x20,"workout name (list row, detail title)"
+Warm up gradually. Two long blocks are coming.,Calienta poco a poco. Vienen dos bloques largos.,workout
+First sweet spot block: 20 minutes at 90 % of FTP.,Primer bloque de sweet spot: 20 minutos al 90 % del FTP.,workout
+Halfway through the first block. Stay smooth.,Mitad del primer bloque. Mantén la fluidez.,workout
+Recover for 5 minutes.,Recupera durante 5 minutos.,workout
+Second block: 20 minutes at 90 %.,Segundo bloque: 20 minutos al 90 %.,workout
+Halfway. Ten minutes to go.,Mitad del camino. Quedan diez minutos.,workout
+Well done. Recover.,¡Muy bien! Recupera.,workout
+Two blocks of 20 minutes at 90 % of FTP with 5 minutes between them. Sweet spot builds sustained power at a lower cost than threshold work.,Dos bloques de 20 minutos al 90 % del FTP con 5 minutos entre ellos. El sweet spot desarrolla la potencia sostenida con menos desgaste que el trabajo de umbral.,workout
+SWEET SPOT,SWEET SPOT,workout tag
+INTERVALS,INTERVALOS,workout tag
+Threshold 3x10,Umbral 3x10,"workout name (list row, detail title)"
+Threshold: 10 minutes at 100 % of FTP.,Umbral: 10 minutos al 100 % del FTP.,workout
+Second interval. Same effort.,Segundo intervalo. Mismo esfuerzo.,workout
+Last interval. Make it count.,Último intervalo. ¡Que se note!,workout
+Three 10-minute efforts at FTP with 5 minutes of recovery between them.,Tres esfuerzos de 10 minutos a tu FTP con 5 minutos de recuperación entre ellos.,workout
+VO2max 5x3,VO2 máx 5x3,"workout name (list row, detail title)"
+VO2max: five times 3 minutes at 115 % of FTP. Breathe.,VO2 máx: cinco veces 3 minutos al 115 % del FTP. Respira.,workout
+Last one. Empty the tank.,El último. Vacía el depósito.,workout
+"Five 3-minute efforts at 115 % of FTP, each followed by 3 minutes of easy spinning.","Cinco esfuerzos de 3 minutos al 115 % del FTP, cada uno seguido de 3 minutos de pedaleo suave.",workout
+VO2MAX,VO2 MÁX,workout tag
+First sprint in 10 seconds. Get ready.,Primer sprint en 10 segundos. Prepárate.,workout
+Sprint! Everything you have.,¡Sprint! Todo lo que tengas.,workout
+Recover and breathe.,Recupera y respira.,workout
+Sprints 6x15s,Sprints 6x15s,"workout name (list row, detail title)"
+"Six all-out 15-second sprints, each followed by almost 5 minutes of easy spinning. The sprints have no power target: go as hard as you can.","Seis sprints a tope de 15 segundos, cada uno seguido de casi 5 minutos de pedaleo suave. Los sprints no tienen objetivo de potencia: ve tan fuerte como puedas.",workout
+SPRINT,SPRINT,workout tag
+Recovery Spin 45,Recuperación 45,"workout name (list row, detail title)"
+"Recovery ride: very easy, 50 % of FTP.","Rodaje de recuperación: muy suave, 50 % del FTP.",workout
+"Halfway. Stay relaxed, no pushing.","Mitad del camino. Relajado, sin apretar.",workout
+A gentle 45-minute spin at half of FTP to flush the legs between hard days.,Un rodaje suave de 45 minutos a la mitad del FTP para soltar las piernas entre días duros.,workout
+RECOVERY,RECUPERACIÓN,workout tag
+Under: 92 % of FTP.,Por debajo: 92 % del FTP.,workout
+Over: 105 %. Hold on.,Por encima: 105 %. Aguanta.,workout
+Over-Unders 3x12,Over-Unders 3x12,"workout name (list row, detail title)"
+"Three sets of 12 minutes alternating 2 minutes just under FTP (92 %) with 1 minute just over it (105 %), with 5 minutes of recovery between sets. Teaches the legs to clear lactate while riding at threshold.","Tres series de 12 minutos alternando 2 minutos justo por debajo del FTP (92 %) con 1 minuto justo por encima (105 %), con 5 minutos de recuperación entre series. Enseña a las piernas a eliminar lactato mientras ruedas en el umbral.",workout
+OVER-UNDERS,OVER-UNDERS,workout tag
+Ramp test. After this warm-up the target rises 20 W every minute from 100 W. Keep your cadence up and ride until you cannot hold the target.,"Test de rampa. Tras este calentamiento, el objetivo sube 20 W cada minuto desde 100 W. Mantén la cadencia alta y pedalea hasta que no puedas sostener el objetivo.",workout
+Cool down. Spin easy.,Vuelta a la calma. Pedalea suave.,workout
+Ramp Test,Test de rampa,"workout name (list row, detail title)"
+"The ramp test: after a 5-minute warm-up, 100 W for a minute and then 20 W more every minute until you cannot continue. Your FTP is 75 % of your best one-minute power.","El test de rampa: tras 5 minutos de calentamiento, 100 W durante un minuto y luego 20 W más cada minuto hasta que no puedas seguir. Tu FTP es el 75 % de tu mejor potencia en un minuto.",workout
+FTP,FTP,workout tag
+TEST,TEST,workout tag
+FTP Test 20 min,Test de FTP 20 min,"workout name (list row, detail title)"
+FTP test. Warm up first; the 20-minute effort comes after the openers.,Test de FTP. Primero calienta; el esfuerzo de 20 minutos llega después de las activaciones.,workout
+Three fast-pedalling minutes at 100 rpm or more.,Tres minutos de pedaleo rápido a 100 rpm o más.,workout
+Easy spin.,Pedaleo suave.,workout
+Five minutes all out to empty the anaerobic tank.,Cinco minutos a tope para vaciar el depósito anaeróbico.,workout
+One minute left.,Queda un minuto.,workout
+Recover for 10 minutes. Drink and relax.,Recupera durante 10 minutos. Bebe y relájate.,workout
+The test starts in one minute.,El test empieza en un minuto.,workout
+"The test starts now: ride as hard as you can sustain for 20 minutes. Start steady, finish strong.",Empieza el test: rueda tan fuerte como puedas sostener durante 20 minutos. Sal controlado y acaba fuerte.,workout
+Five minutes done.,Cinco minutos hechos.,workout
+Halfway.,Mitad del camino.,workout
+Five minutes to go.,Quedan cinco minutos.,workout
+One minute. Give everything.,Un minuto. ¡Dalo todo!,workout
+Done. Cool down and let the legs spin out.,Hecho. Vuelta a la calma: deja que las piernas se suelten.,workout
+"The 20-minute FTP test: warm-up, openers, a 5-minute effort to take the edge off, 10 minutes of recovery and then 20 minutes as hard as you can sustain. Your FTP is 95 % of the best 20-minute average power.","El test de FTP de 20 minutos: calentamiento, activaciones, un esfuerzo de 5 minutos para quitar la chispa, 10 minutos de recuperación y luego 20 minutos tan fuerte como puedas sostener. Tu FTP es el 95 % de tu mejor potencia media en 20 minutos.",workout
+Free Ride 60,Por libre 60,"workout name (list row, detail title)"
+Free ride: no targets. Ride as you like.,Por libre: sin objetivos. Rueda como quieras.,workout
+An hour with no targets: the bike simulates the road and you decide the effort.,Una hora sin objetivos: la bici simula la carretera y tú decides el esfuerzo.,workout
+FREE RIDE,POR LIBRE,workout tag
+Sprint 2 in 10 seconds. Get ready.,Sprint 2 en 10 segundos. Prepárate.,workout
+Sprint 3 in 10 seconds. Get ready.,Sprint 3 en 10 segundos. Prepárate.,workout
+Sprint 4 in 10 seconds. Get ready.,Sprint 4 en 10 segundos. Prepárate.,workout
+Sprint 5 in 10 seconds. Get ready.,Sprint 5 en 10 segundos. Prepárate.,workout
+Sprint 6 in 10 seconds. Get ready.,Sprint 6 en 10 segundos. Prepárate.,workout
+Step 1: 100 W.,Escalón 1: 100 W.,workout
+Step 6: 200 W.,Escalón 6: 200 W.,workout
+Step 11: 300 W.,Escalón 11: 300 W.,workout
+Step 16: 400 W.,Escalón 16: 400 W.,workout
+Step 21: 500 W.,Escalón 21: 500 W.,workout
+Step 26: 600 W.,Escalón 26: 600 W.,workout
+Untitled workout,Entrenamiento sin título,workout name of an imported .zwo without one
+"Original ZSim route by Zycle: a synthetic road over an authored elevation profile, not modelled on a real road.","Ruta original de ZSim creada por Zycle: una carretera sintética sobre un perfil de altitud diseñado, no basada en ninguna carretera real.","route attribution (Routes detail card, after Source:)"
+Old Town Circuit,Circuito del Casco Antiguo,route name
+"A 15 km loop through the blocks of a fictional old town: short straights, a right-angle corner at almost every junction and six short ramps of 2 to 4 %. Ridden lap after lap like a criterium.","Un circuito de 15 km entre las manzanas de un casco antiguo ficticio: rectas cortas, una curva en ángulo recto en casi cada cruce y seis repechos cortos del 2 al 4 %. Se rueda vuelta tras vuelta, como un critérium.",route
+Old Town Sprint,Sprint del Casco Antiguo,segment name (HUD banner)
+Sierra Pass,Puerto de la Sierra,route name and its KOM segment name
+"27 km over a fictional alpine pass: a 4 km valley approach, a 12 km climb at 6 to 9 % (7.6 % on average) through hairpins, a short summit plateau at 1,620 m and a 9 km descent with more hairpins down to the next valley.","27 km por un puerto alpino ficticio: 4 km de aproximación por el valle, una subida de 12 km al 6-9 % (7,6 % de media) entre curvas de herradura, una breve meseta en la cima a 1.620 m y un descenso de 9 km con más herraduras hasta el valle siguiente.",route
+Seaside Loop,Vuelta del Litoral,route name
+"A flat 20 km loop by the sea with long, gentle curves and two short rises over the headlands (600 m at 4 % and 500 m at 3.6 %), finishing with a sprint along the harbour.","Un circuito llano de 20 km junto al mar, con curvas largas y suaves y dos repechos cortos sobre los cabos (600 m al 4 % y 500 m al 3,6 %), que termina con un sprint junto al puerto.",route
+Cap Rise,Subida del Cap,segment name (HUD banner)
+Lighthouse Rise,Subida del Faro,segment name (HUD banner)
+Harbour Sprint,Sprint del Puerto,segment name (HUD banner)
+Alpe d'Huez,Alpe d'Huez,"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Alpe d'Huez from Le Bourg-d'Oisans: 13.8 km at 8.1 % through 21 numbered hairpins, steepest in the first three kilometres.","Alpe d'Huez desde Le Bourg-d'Oisans: 13,8 km al 8,1 % por 21 curvas de herradura numeradas, más duro en los tres primeros kilómetros.",route
+Col du Tourmalet (Sainte-Marie-de-Campan),Col du Tourmalet (Sainte-Marie-de-Campan),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Col du Tourmalet from Sainte-Marie-de-Campan, the eastern side: 17.2 km at 7.4 %, gentle to Gripp, then a steady 8 to 10 % past La Mongie to 2,115 m.","Col du Tourmalet desde Sainte-Marie-de-Campan, la vertiente este: 17,2 km al 7,4 %, suave hasta Gripp y después un 8-10 % constante pasando por La Mongie hasta los 2.115 m.",route
+Mont Ventoux (Bédoin),Mont Ventoux (Bédoin),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Mont Ventoux from Bédoin: 21.5 km at 7.5 %, gentle through the vineyards to Saint-Estève, about 9 % through the forest to Chalet Reynard, then the bare slopes to the summit.","Mont Ventoux desde Bédoin: 21,5 km al 7,5 %, suave entre viñedos hasta Saint-Estève, en torno al 9 % por el bosque hasta Chalet Reynard y después las laderas peladas hasta la cima.",route
+Col du Galibier (Valloire),Col du Galibier (Valloire),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Col du Galibier from Valloire: 18.1 km at 6.9 %, steady up the valley to Plan Lachat, then about 8 km of hairpins at 8 % to 2,642 m.","Col du Galibier desde Valloire: 18,1 km al 6,9 %, constante valle arriba hasta Plan Lachat y después unos 8 km de herraduras al 8 % hasta los 2.642 m.",route
+Passo dello Stelvio (Bormio),Passo dello Stelvio (Bormio),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Passo dello Stelvio from Bormio: 21.5 km at 7.1 % through tunnels and the hairpins of the Braulio valley to 2,758 m.","Passo dello Stelvio desde Bormio: 21,5 km al 7,1 % entre túneles y las herraduras del valle del Braulio hasta los 2.758 m.",route
+Mortirolo (Mazzo di Valtellina),Mortirolo (Mazzo di Valtellina),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Mortirolo from Mazzo di Valtellina: 12.4 km at 10.5 %, nine kilometres above 10 % with ramps of 18 %.","Mortirolo desde Mazzo di Valtellina: 12,4 km al 10,5 %, nueve kilómetros por encima del 10 % con rampas del 18 %.",route
+Passo di Gavia (Ponte di Legno),Passo di Gavia (Ponte di Legno),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Passo di Gavia from Ponte di Legno: 17.3 km at 7.9 %, a narrow road with ramps of 16 % after Sant'Apollonia, to 2,621 m.","Passo di Gavia desde Ponte di Legno: 17,3 km al 7,9 %, una carretera estrecha con rampas del 16 % pasado Sant'Apollonia, hasta los 2.621 m.",route
+Monte Zoncolan (Ovaro),Monte Zoncolan (Ovaro),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Monte Zoncolan from Ovaro: 10.1 km at 11.9 %, easier for the first two kilometres, then six kilometres around 14 % with ramps of 22 % (ridden at the simulator's 20 % limit).","Monte Zoncolan desde Ovaro: 10,1 km al 11,9 %, más fácil los dos primeros kilómetros y después seis kilómetros en torno al 14 % con rampas del 22 % (se ruedan al límite del 20 % del simulador).",route
+Alto de l'Angliru (La Vega de Riosa),Alto de l'Angliru (La Vega de Riosa),"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Alto de l'Angliru from La Vega de Riosa: 12.5 km at 10.1 %, moderate for six kilometres, then six at about 13 % with the 23.5 % Cueña les Cabres (ridden at the simulator's 20 % limit).","Alto de l'Angliru desde La Vega de Riosa: 12,5 km al 10,1 %, moderado durante seis kilómetros y después seis en torno al 13 % con la Cueña les Cabres al 23,5 % (se rueda al límite del 20 % del simulador).",route
+Lagos de Covadonga,Lagos de Covadonga,"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Lagos de Covadonga from Covadonga: 12.6 km at 7.2 %, with the 15 % ramps of La Huesera and a short descent before the final rise to the lakes.","Lagos de Covadonga desde Covadonga: 12,6 km al 7,2 %, con las rampas del 15 % de La Huesera y un breve descenso antes de la subida final a los lagos.",route
+Alto de Velefique,Alto de Velefique,"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Alto de Velefique from Velefique: 13.2 km at 7.4 %, a regular climb up a mountainside of hairpins in the Sierra de los Filabres.","Alto de Velefique desde Velefique: 13,2 km al 7,4 %, una subida regular por una ladera llena de herraduras en la Sierra de los Filabres.",route
+Puerto de Ancares,Puerto de Ancares,"Grand Tour route name and KOM segment name; proper name, unchanged"
+"Puerto de Ancares: 11.6 km at 8.2 %, an irregular climb with ramps of 15 % to about 1,670 m.","Puerto de Ancares: 11,6 km al 8,2 %, una subida irregular con rampas del 15 % hasta unos 1.670 m.",route
+Champs-Élysées Style Finale,Final estilo Campos Elíseos,route name
+"A 7 km finishing circuit in the style of the Paris finale: a long avenue climbed at 1.5 %, a U-turn at the top, the descent and a flat loop along the river.","Un circuito final de 7 km al estilo del final de París: una larga avenida que sube al 1,5 %, un giro de 180° arriba, la bajada y una vuelta llana junto al río.",route
+Madrid Style Finale,Final estilo Madrid,route name
+"A 6 km finishing circuit in the style of the Madrid finale: a long boulevard climbed at 1.25 %, a U-turn at the top, the descent and a flat loop round a square.","Un circuito final de 6 km al estilo del final de Madrid: un largo bulevar que sube al 1,25 %, un giro de 180° arriba, la bajada y una vuelta llana alrededor de una plaza.",route
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Alpe d'Huez; the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Alpe d'Huez; el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Col du Tourmalet (Sainte-Marie-de-Campan); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Col du Tourmalet (Sainte-Marie-de-Campan); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Mont Ventoux (Bédoin); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Mont Ventoux (Bédoin); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Col du Galibier (Valloire); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Col du Galibier (Valloire); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Passo dello Stelvio (Bormio); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Passo dello Stelvio (Bormio); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Mortirolo (Mazzo di Valtellina); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Mortirolo (Mazzo di Valtellina); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Passo di Gavia (Ponte di Legno); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Passo di Gavia (Ponte di Legno); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Monte Zoncolan (Ovaro); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Monte Zoncolan (Ovaro); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Alto de l'Angliru (La Vega de Riosa); the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Alto de l'Angliru (La Vega de Riosa); el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Lagos de Covadonga; the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Lagos de Covadonga; el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Alto de Velefique; the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Alto de Velefique; el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: gradients approximated by Zycle from commonly published kilometre-by-kilometre figures for Puerto de Ancares; the road layout is synthetic.","Aproximación del perfil, no la ruta oficial: pendientes aproximadas por Zycle a partir de las cifras kilómetro a kilómetro publicadas habitualmente para Puerto de Ancares; el trazado de la carretera es sintético.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: a fictional circuit in the style of the Tour de France's final laps on the Champs-Élysées; layout and gradients by Zycle.","Aproximación del perfil, no la ruta oficial: un circuito ficticio al estilo de las últimas vueltas del Tour de Francia en los Campos Elíseos; trazado y pendientes de Zycle.","route attribution (Routes detail card, after Source:)"
+"Profile approximation, not the official route: a fictional circuit in the style of the Vuelta a España's final laps in Madrid; layout and gradients by Zycle.","Aproximación del perfil, no la ruta oficial: un circuito ficticio al estilo de las últimas vueltas de la Vuelta a España en Madrid; trazado y pendientes de Zycle.","route attribution (Routes detail card, after Source:)"
+Synthetic route,Ruta sintética,route name
+Imported route,Ruta importada,route name
+Coast Loop (demo),Circuito de la Costa (demo),route name
+A 2 km loop along the shore with a gentle rise inland: the route the demo rides.,Un circuito de 2 km junto a la orilla con una suave subida hacia el interior: la ruta que recorre la demo.,route (demo fixture)
+ZSim test fixture.,Ruta de prueba de ZSim.,"route attribution (Routes detail card, after Source:)"
+"A synthetic GPX fixture from the ZSim test data, imported at 5 m steps with smoothed elevation.","Un GPX sintético de los datos de prueba de ZSim, importado en pasos de 5 m con la altitud suavizada.",route (demo fixture)
+"Synthetic GPX fixture (ZSim testdata), not a recorded ride.","GPX sintético de prueba (datos de prueba de ZSim), no una salida grabada.","route attribution (Routes detail card, after Source:)"
+Coast Loop (test fixture),Circuito de la Costa (prueba),route name
+Coast Loop lap,Vuelta al Circuito de la Costa,segment name (HUD banner)
+Hill KOM,KOM de la Colina,segment name (HUD banner)
+Marina Sprint,Sprint del Puerto Deportivo,segment name (HUD banner)
+Vila Criterium,Critérium de la Vila,route name (W1)
+"A 2.6 km one-way circuit through the streets of Vila, start and finish on the seafront Passeig. Flat and fast, ridden lap after lap like a criterium, with the Passeig sprint to the line.","Un circuito de sentido único de 2,6 km por las calles de la Vila, con salida y meta en el Passeig, frente al mar. Llano y rápido, se rueda vuelta tras vuelta como un critérium, con el sprint del Passeig hasta la línea.",route (W1)
+Serra Climb,Subida a la Serra,route name (W1)
+"From the Passeig through the orange groves to Creu de l'Horta, then 6 km at 6 % with hairpins to Alt de la Serra, 420 m above the sea. It ends at the summit.","Desde el Passeig entre naranjos hasta Creu de l'Horta, y luego 6 km al 6 % con curvas de herradura hasta Alt de la Serra, a 420 m sobre el mar. Termina en la cima.",route (W1)
+Marjal Loop,Vuelta al Marjal,route name (W1)
+"Flat and open: south through the rice fields to Marjal, once round the lagoon with the Marjal sprint, and back into town.","Llano y abierto: hacia el sur entre arrozales hasta el Marjal, una vuelta a la laguna con el sprint del Marjal y de regreso al pueblo.",route (W1)
+Horta Loop,Vuelta por l'Horta,route name (W1)
+"Inland through the orange groves, over the back road to the cove of Cap Blanc, up the headland KOM and home along the coast.","Hacia el interior entre naranjos, por el camino del medio hasta la cala de Cap Blanc, subida al cabo (premio de montaña) y vuelta a casa por la costa.",route (W1)
+Cap Blanc Loop,Vuelta a Cap Blanc,route name (W1)
+"The Horta Loop the other way round: north along the beach and the cliffs to Cap Blanc, then back inland through the groves.","La Vuelta por l'Horta al revés: hacia el norte por la playa y los acantilados hasta Cap Blanc, y de vuelta por el interior entre naranjos.",route (W1)
+Serra Loop,Vuelta a la Serra,route name (W1)
+"The big one: the groves, the 6 km climb to Alt de la Serra, the hairpins down to Cap Blanc, the headland and the coast road home.","La grande: los naranjos, la subida de 6 km a Alt de la Serra, las herraduras de bajada hasta Cap Blanc, el cabo y la carretera de la costa de vuelta.",route (W1)
+Costa i Marjal,Costa i Marjal,"route name (W1, a proper name, not translated)"
+"The Marjal Loop and then the Horta Loop: the lagoon and the rice fields, the groves and the coast in one ride.","La Vuelta al Marjal y después la Vuelta por l'Horta: la laguna y los arrozales, los naranjos y la costa en una sola salida.",route (W1)
+Mediterranean Coast Gran Fondo,Gran Fondo Costa Mediterránea,route name (W1)
+"All of the Mediterranean Coast in one ride: a lap of the town, the Marjal Loop and the Serra Loop, with both KOMs and every sprint.","Toda la Costa Mediterránea en una salida: una vuelta al pueblo, la Vuelta al Marjal y la Vuelta a la Serra, con los dos premios de montaña y todos los sprints.",route (W1)
+Alt de la Serra,Alt de la Serra,"KOM segment name (W1, a place name, HUD banner)"
+Cap Blanc,Cap Blanc,"KOM segment name (W1, a place name, HUD banner)"
+Passeig,Passeig,"sprint segment name (W1, a place name, HUD banner)"
+Platja,Platja,"sprint segment name (W1, a place name, HUD banner)"
+Marjal,Marjal,"sprint segment name (W1, a place name, HUD banner)"
+River Loop,Vuelta del Río,route name (W2)
+"A 6.2 km lap of the valley floor: up the west bank of the Ríu Mayor to the bridge at La Ponte, back down the other bank and over the old bridge into Soto, with the Soto sprint to the line. Flat, ridden lap after lap.","Una vuelta de 6,2 km por el fondo del valle: por la orilla oeste del Ríu Mayor hasta el puente de La Ponte, de vuelta por la otra orilla y por el puente viejo hasta Soto, con el sprint de Soto hasta la línea. Llana, se rueda vuelta tras vuelta.",route (W2)
+The Pass,El Puerto,route name (W2)
+"From Soto to Collada la Braña: 12 km at 8 % through beech and chestnut woods and eleven numbered hairpins, then the high pastures and the shore of Llagu la Braña before the last ramp to the summit at 1,210 m. It ends at the summit.","De Soto a la Collada la Braña: 12 km al 8 % entre hayas y castaños y once curvas de herradura numeradas; después, los pastos altos y la orilla del Llagu la Braña antes de la última rampa hasta la cima, a 1.210 m. Termina en la cima.",route (W2)
+Northern Valleys Loop,Vuelta a los Valles del Norte,route name (W2)
+"The whole mountain: the climb to Collada la Braña past the lake, the steep descent to El Molín and the river road home to Soto, with the Soto sprint at the end.","Toda la montaña: la subida a la Collada la Braña junto al lago, la bajada empinada hasta El Molín y la carretera del río de vuelta a Soto, con el sprint de Soto al final.",route (W2)
+The Hard Side,La Cara Dura,route name (W2)
+"The loop the other way round: up the valley to El Molín, 9 km at 10 % to Collada la Braña, then down past the lake and through the hairpins to Soto.","La vuelta al revés: valle arriba hasta El Molín, 9 km al 10 % hasta la Collada la Braña, y después bajada junto al lago y por las herraduras hasta Soto.",route (W2)
+Collada la Braña,Collada la Braña,"KOM segment name (W2, a place name, HUD banner)"
+Collada la Braña from El Molín,Collada la Braña desde El Molín,"KOM segment name (W2, HUD banner)"
+Soto,Soto,"sprint segment name (W2, a place name, HUD banner)"
+Endurance 45 Cadence Drills,Resistencia 45 con cadencia,"workout name (list row, detail title)"
+Endurance at 65 % of FTP with five 3-minute spells at a high cadence. Smooth pedalling at speed makes every other session easier.,Resistencia al 65 % del FTP con cinco tramos de 3 minutos a cadencia alta. Pedalear suelto y rápido facilita todas las demás sesiones.,workout description
+CADENCE,CADENCIA,workout tag
+Warm up gradually.,Calienta poco a poco.,workout cue
+"Five times 3 minutes at a high cadence, 100 to 110 rpm, then 3 minutes at your usual cadence. The power stays the same.","Cinco veces 3 minutos a cadencia alta, de 100 a 110 rpm, y luego 3 minutos a tu cadencia habitual. La potencia no cambia.",workout cue
+Halfway. Keep the upper body still while you spin.,Mitad. Mantén quieto el tronco mientras pedaleas.,workout cue
+Endurance 90,Resistencia 90,"workout name (list row, detail title)"
+"An hour and a half of steady zone 2 at 65 % of FTP. The backbone of base training: easy enough to talk, long enough to count.","Hora y media constante en zona 2, al 65 % del FTP. La base del entrenamiento de fondo: lo bastante suave para hablar y lo bastante largo para que cuente.",workout description
+Long Steady 120,Fondo largo 120,"workout name (list row, detail title)"
+Two hours of steady riding at 62 % of FTP for long-distance endurance. Take food and drink with you.,Dos horas constantes al 62 % del FTP para la resistencia de fondo. Ten a mano comida y bebida.,workout description
+LONG,LARGO,workout tag
+Two hours at a steady 62 % of FTP. Eat and drink a little every 20 minutes.,Dos horas constantes al 62 % del FTP. Come y bebe un poco cada 20 minutos.,workout cue
+Ten minutes of the steady part left.,Quedan diez minutos de la parte constante.,workout cue
+Endurance Tempo Bursts 75,Resistencia con tempo 75,"workout name (list row, detail title)"
+Seventy-five minutes of endurance with five 3-minute tempo bursts at 82 % of FTP to keep the ride lively.,Setenta y cinco minutos de resistencia con cinco cambios de ritmo de 3 minutos al 82 % del FTP para que la salida no se haga monótona.,workout description
+Endurance at 65 % of FTP with a 3-minute tempo burst at 82 % every 11 minutes.,Resistencia al 65 % del FTP con 3 minutos de tempo al 82 % cada 11 minutos.,workout cue
+Tempo burst: 3 minutes at 82 %.,Tempo: 3 minutos al 82 %.,workout cue
+Tempo 2x20,Tempo 2x20,"workout name (list row, detail title)"
+Two 20-minute tempo blocks at 80 % of FTP with 5 minutes easy between them. Builds the engine for long steady efforts.,Dos bloques de tempo de 20 minutos al 80 % del FTP con 5 minutos suaves entre ellos. Construye el motor para esfuerzos largos y constantes.,workout description
+Twenty minutes of tempo at 80 % of FTP. Comfortably hard.,Veinte minutos de tempo al 80 % del FTP. Exigente pero llevadero.,workout cue
+Second tempo block. Same effort.,Segundo bloque de tempo. El mismo esfuerzo.,workout cue
+Tempo Blocks 3x15,Bloques de tempo 3x15,"workout name (list row, detail title)"
+"Three 15-minute blocks at the top of the tempo zone, 83 % of FTP, with 4 minutes of easy spinning between them.","Tres bloques de 15 minutos en lo alto de la zona de tempo, al 83 % del FTP, con 4 minutos de pedaleo suave entre ellos.",workout description
+Three 15-minute blocks at 83 % of FTP with 4 minutes easy between them.,Tres bloques de 15 minutos al 83 % del FTP con 4 minutos suaves entre ellos.,workout cue
+Last block. Stay smooth.,Último bloque. Pedalea fluido.,workout cue
+Sweet Spot 3x10,Sweet Spot 3x10,"workout name (list row, detail title)"
+Three 10-minute efforts at 90 % of FTP with 4 minutes between them: a first step into sweet spot training.,Tres esfuerzos de 10 minutos al 90 % del FTP con 4 minutos entre ellos: un primer paso en el entrenamiento sweet spot.,workout description
+Three 10-minute sweet spot efforts at 90 % of FTP.,Tres esfuerzos sweet spot de 10 minutos al 90 % del FTP.,workout cue
+Last effort. Make it count.,Último esfuerzo. Que cuente.,workout cue
+Sweet Spot 3x15,Sweet Spot 3x15,"workout name (list row, detail title)"
+Three 15-minute sweet spot efforts at 89 % of FTP. Forty-five minutes of quality work in a ride of an hour and twenty.,Tres esfuerzos sweet spot de 15 minutos al 89 % del FTP. Cuarenta y cinco minutos de trabajo de calidad en una salida de una hora y veinte.,workout description
+Three 15-minute efforts at 89 % of FTP with 5 minutes easy between them.,Tres esfuerzos de 15 minutos al 89 % del FTP con 5 minutos suaves entre ellos.,workout cue
+Sweet Spot Progression 4x12,Sweet Spot progresivo 4x12,"workout name (list row, detail title)"
+"Four 12-minute efforts that climb through the sweet spot, from 86 % to 92 % of FTP, with 4 minutes of recovery between them.","Cuatro esfuerzos de 12 minutos que suben por el sweet spot, del 86 % al 92 % del FTP, con 4 minutos de recuperación entre ellos.",workout description
+"Four 12-minute efforts, each a little harder: 86, 88, 90 and 92 % of FTP.","Cuatro esfuerzos de 12 minutos, cada uno algo más duro: 86, 88, 90 y 92 % del FTP.",workout cue
+Recover for 4 minutes.,Recupera durante 4 minutos.,workout cue
+A little harder this time.,Esta vez un poco más duro.,workout cue
+Last effort: 92 %. Make it count.,Último esfuerzo: 92 %. Que cuente.,workout cue
+Threshold 3x12,Umbral 3x12,"workout name (list row, detail title)"
+"Three 12-minute efforts just under FTP, at 98 %, with 5 minutes of recovery between them.","Tres esfuerzos de 12 minutos justo por debajo del FTP, al 98 %, con 5 minutos de recuperación entre ellos.",workout description
+Three 12-minute efforts at 98 % of FTP. Settle in and breathe steadily.,Tres esfuerzos de 12 minutos al 98 % del FTP. Asiéntate y respira con calma.,workout cue
+Threshold 2x20,Umbral 2x20,"workout name (list row, detail title)"
+The classic: two 20-minute efforts at 95 % of FTP with 8 minutes between them.,El clásico: dos esfuerzos de 20 minutos al 95 % del FTP con 8 minutos entre ellos.,workout description
+Twenty minutes at 95 % of FTP. Start steady; the second half is the hard part.,Veinte minutos al 95 % del FTP. Empieza con calma: lo duro es la segunda mitad.,workout cue
+Recover for 8 minutes.,Recupera durante 8 minutos.,workout cue
+Second block. Same effort.,Segundo bloque. El mismo esfuerzo.,workout cue
+Cruise Intervals 5x6,Intervalos de crucero 5x6,"workout name (list row, detail title)"
+Five 6-minute efforts at 100 % of FTP with short 2-minute recoveries: thirty minutes at threshold in manageable pieces.,Cinco esfuerzos de 6 minutos al 100 % del FTP con recuperaciones cortas de 2 minutos: treinta minutos en el umbral en trozos llevaderos.,workout description
+Five 6-minute efforts at FTP with only 2 minutes between them.,Cinco esfuerzos de 6 minutos al FTP con solo 2 minutos entre ellos.,workout cue
+VO2max 5x4,VO2 máx 5x4,"workout name (list row, detail title)"
+Five 4-minute efforts at 112 % of FTP with 4 minutes of easy spinning after each one.,Cinco esfuerzos de 4 minutos al 112 % del FTP con 4 minutos de pedaleo suave después de cada uno.,workout description
+Five 4-minute efforts at 112 % of FTP. Breathe deeply.,Cinco esfuerzos de 4 minutos al 112 % del FTP. Respira hondo.,workout cue
+VO2max 30/30,VO2 máx 30/30,"workout name (list row, detail title)"
+"Two sets of ten 30-second efforts at 125 % of FTP with 30 seconds easy between them. Short pieces, a lot of time near VO2max.",Dos series de diez esfuerzos de 30 segundos al 125 % del FTP con 30 segundos suaves entre ellos. Trozos cortos y mucho tiempo cerca del VO2 máx.,workout description
+"Ten times 30 seconds hard at 125 % of FTP, 30 seconds easy.",Diez veces 30 segundos fuerte al 125 % del FTP y 30 segundos suave.,workout cue
+Recover for 6 minutes.,Recupera durante 6 minutos.,workout cue
+Second set. Same again.,Segunda serie. Lo mismo otra vez.,workout cue
+VO2max 40/20,VO2 máx 40/20,"workout name (list row, detail title)"
+"Three sets of eight 40-second efforts at 120 % of FTP with only 20 seconds between them. Hard, and over quickly.","Tres series de ocho esfuerzos de 40 segundos al 120 % del FTP con solo 20 segundos entre ellos. Duro, y se acaba pronto.",workout description
+Eight times 40 seconds at 120 % of FTP with 20 seconds easy.,Ocho veces 40 segundos al 120 % del FTP con 20 segundos suaves.,workout cue
+Last set. Empty the tank.,Última serie. Vacía el depósito.,workout cue
+VO2max Pyramid 2-3-4-3-2,Pirámide VO2 máx 2-3-4-3-2,"workout name (list row, detail title)"
+"Efforts of 2, 3, 4, 3 and 2 minutes at 112 % of FTP, each followed by as long again of easy spinning.","Esfuerzos de 2, 3, 4, 3 y 2 minutos al 112 % del FTP, cada uno seguido de otro tanto de pedaleo suave.",workout description
+"A pyramid of efforts at 112 % of FTP: 2, 3, 4, 3 and 2 minutes.","Una pirámide de esfuerzos al 112 % del FTP: 2, 3, 4, 3 y 2 minutos.",workout cue
+Next effort.,Siguiente esfuerzo.,workout cue
+The top: 4 minutes. Breathe deeply.,La cima: 4 minutos. Respira hondo.,workout cue
+Anaerobic 8x1 min,Anaeróbico 8x1 min,"workout name (list row, detail title)"
+Eight 1-minute efforts at 140 % of FTP with 3 minutes of recovery after each: power for attacks and short climbs.,Ocho esfuerzos de 1 minuto al 140 % del FTP con 3 minutos de recuperación después de cada uno: potencia para ataques y repechos.,workout description
+ANAEROBIC,ANAERÓBICO,workout tag
+Eight 1-minute efforts at 140 % of FTP with 3 minutes to recover after each.,Ocho esfuerzos de 1 minuto al 140 % del FTP con 3 minutos para recuperar después de cada uno.,workout cue
+Sprint Ladder,Escalera de sprints,"workout name (list row, detail title)"
+"Seven all-out sprints that climb from 10 to 30 seconds and come back down, each with about 5 minutes of easy spinning. The sprints have no power target: go as hard as you can.","Siete sprints a tope que suben de 10 a 30 segundos y vuelven a bajar, cada uno con unos 5 minutos de pedaleo suave. Los sprints no tienen potencia objetivo: ve tan fuerte como puedas.",workout description
+Next sprint in 10 seconds. Get ready.,Siguiente sprint en 10 segundos. Prepárate.,workout cue
+Recovery Spin 30,Recuperación 30,"workout name (list row, detail title)"
+"Half an hour of very easy spinning, under half of FTP, for the day after a hard session.","Media hora de pedaleo muy suave, por debajo de la mitad del FTP, para el día después de una sesión dura.",workout description
+Recovery ride: very easy. Spin and let the legs loosen.,Salida de recuperación: muy suave. Pedalea y deja que las piernas se suelten.,workout cue
+Openers 30,Activación 30,"workout name (list row, detail title)"
+Thirty minutes to get ready for a race or a hard day: easy riding with three 1-minute efforts and three short sprints.,Treinta minutos para prepararte para una carrera o un día duro: rodaje suave con tres esfuerzos de 1 minuto y tres sprints cortos.,workout description
+OPENERS,ACTIVACIÓN,workout tag
+Openers: a short ride to wake the legs up the day before a race.,Activación: una salida corta para despertar las piernas el día antes de una carrera.,workout cue
+Three 1-minute efforts at 105 % of FTP.,Tres esfuerzos de 1 minuto al 105 % del FTP.,workout cue
+Easy Cadence 40,Cadencia suave 40,"workout name (list row, detail title)"
+"Forty easy minutes at 55 % of FTP, changing the cadence every 3 minutes. Recovery that also works on your pedalling.","Cuarenta minutos suaves al 55 % del FTP, cambiando de cadencia cada 3 minutos. Recuperación que además trabaja tu pedalada.",workout description
+"Easy power throughout: 3 minutes at a quick cadence, 95 to 105 rpm, then 3 minutes slower.","Potencia suave todo el rato: 3 minutos a cadencia rápida, de 95 a 105 rpm, y luego 3 minutos más lenta.",workout cue
+FTP Test 8 min,Test de FTP 8 min,"workout name (list row, detail title)"
+"The 8-minute FTP test: warm-up, openers and two 8-minute efforts as hard as you can sustain, with 10 minutes of recovery between them. Your FTP is 90 % of the average of the two efforts.","El test de FTP de 8 minutos: calentamiento, activación y dos esfuerzos de 8 minutos lo más fuerte que puedas mantener, con 10 minutos de recuperación entre ellos. Tu FTP es el 90 % de la media de los dos esfuerzos.",workout description
+FTP test: two 8-minute efforts. Warm up first; the openers come next.,Test de FTP: dos esfuerzos de 8 minutos. Primero calienta; luego viene la activación.,workout cue
+The first effort starts in one minute.,El primer esfuerzo empieza dentro de un minuto.,workout cue
+First effort: ride as hard as you can sustain for 8 minutes.,Primer esfuerzo: pedalea lo más fuerte que puedas mantener durante 8 minutos.,workout cue
+The second effort starts in one minute.,El segundo esfuerzo empieza dentro de un minuto.,workout cue
+Second effort: 8 minutes as hard as you can sustain.,Segundo esfuerzo: 8 minutos lo más fuerte que puedas mantener.,workout cue

@@ -1,0 +1,16 @@
+<Project>
+  <!-- Shared settings for the plain-C# core solution. -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!--
+      Build outputs go to core/artifacts/ (bin and obj alike) instead of each project folder: Unity compiles
+      core/ZSim.Core in place as a local package and would otherwise import bin/ZSim.Core.dll as a
+      plugin and duplicate the assembly.
+    -->
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+  </PropertyGroup>
+</Project>

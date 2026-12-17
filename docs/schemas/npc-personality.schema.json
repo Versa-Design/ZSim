@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zycle:zsim:npc-personality:1",
+  "title": "ZSim NPC personality (npc_personality.json)",
+  "description": "One NPC rider. A pack file is { \"schema\": \"zsim-npc-pack/1\", \"npcs\": [ ... ] }, defined in $defs.pack.",
+  "type": "object",
+  "required": ["id", "name", "country", "kit", "bikeType", "ftpWkg", "weightKg", "heightCm", "wPrimeKj", "personality", "role"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema": { "const": "zsim-npc/1" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "kit": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "bikeType": { "enum": ["road", "aero", "tt", "gravel", "mtb"] },
+    "ftpWkg": { "type": "number", "minimum": 1.0, "maximum": 6.5 },
+    "weightKg": { "type": "number", "minimum": 40, "maximum": 120 },
+    "heightCm": { "type": "number", "minimum": 145, "maximum": 200 },
+    "wPrimeKj": { "type": "number", "minimum": 5, "maximum": 40 },
+    "personality": {
+      "type": "object",
+      "required": ["steadiness", "aggression", "draftSeeking", "climber", "sprinter", "sociability", "fatigueResistance"],
+      "additionalProperties": false,
+      "properties": {
+        "steadiness": { "$ref": "#/$defs/unit" },
+        "aggression": { "$ref": "#/$defs/unit" },
+        "draftSeeking": { "$ref": "#/$defs/unit" },
+        "climber": { "$ref": "#/$defs/unit" },
+        "sprinter": { "$ref": "#/$defs/unit" },
+        "sociability": { "$ref": "#/$defs/unit" },
+        "fatigueResistance": { "$ref": "#/$defs/unit" }
+      }
+    },
+    "role": { "enum": ["pacer", "companion", "racer", "traffic"] },
+    "targetWkg": { "type": "number", "minimum": 0.5, "maximum": 6.0 },
+    "rubberBand": {
+      "type": "object",
+      "required": ["enabled"],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "maxGapM": { "type": "number", "minimum": 5, "maximum": 200, "default": 40 }
+      }
+    },
+    "chatSet": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,31}$" },
+    "lookSeed": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+    "tags": { "type": "array", "maxItems": 8, "items": { "type": "string", "maxLength": 24 } }
+  },
+  "if": { "properties": { "role": { "const": "pacer" } }, "required": ["role"] },
+  "then": { "required": ["targetWkg"] },
+  "$defs": {
+    "unit": { "type": "number", "minimum": 0, "maximum": 1 },
+    "pack": {
+      "type": "object",
+      "required": ["schema", "npcs"],
+      "additionalProperties": false,
+      "properties": {
+        "$schema": { "type": "string" },
+        "schema": { "const": "zsim-npc-pack/1" },
+        "npcs": { "type": "array", "minItems": 1, "items": { "$ref": "#" } }
+      }
+    }
+  }
+}

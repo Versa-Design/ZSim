@@ -1,0 +1,163 @@
+{
+  "title": "Zycle Button Event synthetic test vectors",
+  "applies_to": "Bikes whose firmware has the Zycle Button Event characteristic",
+  "source": "Synthetic frames written by the ZSim authors for the Zycle Button Event characteristic (0x0007). Not captured from a bike.",
+  "byte_order": "Five single octets: sequence, button, press type, function, source (0 real button, 1 a press a command injected). A frame from an older firmware has the first four only and is a real press.",
+  "hex_format": "Space-separated octets in transmission order.",
+  "vectors": [
+    {
+      "id": "button_event_left_inner_short",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "01 03 00 50 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 1,
+        "button": 3,
+        "press": 0,
+        "function": "0x50",
+        "source": 0
+      },
+      "note": "Synthetic. First event after power-up: a short press of button 3 (left shifter), controller input Left (0x50) in the default keymap."
+    },
+    {
+      "id": "button_event_left_inner_long_enable",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "02 03 01 56 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 2,
+        "button": 3,
+        "press": 1,
+        "function": "0x56",
+        "source": 0
+      },
+      "note": "Synthetic. Button 3 held for one second: a long press, Enable (0x56) in the default keymap; ZSim starts a boost."
+    },
+    {
+      "id": "button_event_right_inner_short",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "03 06 00 51 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 3,
+        "button": 6,
+        "press": 0,
+        "function": "0x51",
+        "source": 0
+      },
+      "note": "Synthetic. A short press of button 6 (right shifter), controller input Up (0x51)."
+    },
+    {
+      "id": "button_event_shift_up_short",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "03 07 00 33 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 3,
+        "button": 7,
+        "press": 0,
+        "function": "0x33",
+        "source": 0
+      },
+      "note": "Synthetic. A shift press is reported too: button 7, sprocket up (0x33)."
+    },
+    {
+      "id": "button_event_virtual_press",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "04 08 00 30 01",
+      "length": 5,
+      "decoded": {
+        "sequence": 4,
+        "button": 8,
+        "press": 0,
+        "function": "0x30",
+        "source": 1
+      },
+      "note": "Synthetic. A press of button 8 that a command injected: source 1. ZSim never starts a boost from one."
+    },
+    {
+      "id": "button_event_zbike20_button1",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "05 01 00 40 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 5,
+        "button": 1,
+        "press": 0,
+        "function": "0x40",
+        "source": 0
+      },
+      "note": "Synthetic. The ZBike 2.0 has no keymap: its button 1 always sends sprocket down (0x40), button 2 sprocket up (0x30)."
+    },
+    {
+      "id": "button_event_unmapped_long",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "06 01 01 01 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 6,
+        "button": 1,
+        "press": 1,
+        "function": "0x01",
+        "source": 0
+      },
+      "note": "Synthetic. A long press of button 1, mapped to no action (0x01): still reported."
+    },
+    {
+      "id": "button_event_sequence_wraps",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "00 08 00 33 00",
+      "length": 5,
+      "decoded": {
+        "sequence": 0,
+        "button": 8,
+        "press": 0,
+        "function": "0x33",
+        "source": 0
+      },
+      "note": "Synthetic. The event after sequence 255: the counter wraps to 0. Button 8 is the highest button number."
+    },
+    {
+      "id": "button_event_v114_four_octets",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Button Event",
+      "uuid": "db6d0007-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "07 05 00 52",
+      "length": 4,
+      "decoded": {
+        "sequence": 7,
+        "button": 5,
+        "press": 0,
+        "function": "0x52",
+        "source": 0,
+        "legacy_v114": true
+      },
+      "note": "Synthetic. A frame from an older firmware without the source octet: decoded as a real press. Encode always writes five octets, so it does not round-trip."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Unity 6000.3 adds this file to the unityLibrary consumer ProGuard rules whenever it exists.
+# The ZSim Bluetooth LE plugin is reached from C# only through JNI by name (AndroidJavaObject, AndroidJavaProxy):
+# keep it whole when a release build turns minification on.
+-keep class eu.zycle.zsim.ble.** { *; }
+-keep interface eu.zycle.zsim.ble.** { *; }
+# The files plugin is reached the same way, and its provider and activity by name from the manifest.
+-keep class eu.zycle.zsim.files.** { *; }
+-keep interface eu.zycle.zsim.files.** { *; }

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ZSim unityLibrary manifest. Unity 6000.3 uses Assets/Plugins/Android/AndroidManifest.xml as the library manifest
+  template whenever the file exists (AndroidBuildPostprocessor.ResolveManifestPath), in place of its built-in
+  UnityManifest.xml (PlaybackEngines/AndroidPlayer/Apk). The activity below is that template's GameActivity block, the
+  project's Application Entry; if Player Settings ever switch to Activity, put back the template's UnityPlayerActivity
+  block. Additions: Bluetooth LE for the ZSim plugin (Assets/Plugins/Android/zsim-ble), and the files plugin's provider and picker (zsim-files).
+-->
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Android 12 (API 31) and later: runtime "Nearby devices" permissions. ZSim never derives location from scans. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"
+        tools:targetApi="s" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- Android 11 (API 30) and earlier: install-time Bluetooth permissions, and fine location for scanning. -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="30" />
+
+    <!--
+      The demo bike works without Bluetooth: phones without it still install ZSim. The permissions above would otherwise
+      imply required android.hardware.bluetooth and android.hardware.location features (aapt "uses-implied-feature").
+    -->
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <uses-feature android:name="android.hardware.location" android:required="false" />
+
+    <application>
+        <activity android:name="com.unity3d.player.UnityPlayerGameActivity"
+                  android:theme="@style/BaseUnityGameActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+            <meta-data android:name="android.app.lib_name" android:value="game" />
+        </activity>
+
+        <!--
+          Files in and out (Assets/Plugins/Android/zsim-files). The provider hands one of the app's files to
+          the share menu, read-only, for the moment Android grants; the activity opens the system file picker.
+        -->
+        <provider
+            android:name="eu.zycle.zsim.files.ZsimFileProvider"
+            android:authorities="${applicationId}.zsimfiles"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+        <activity
+            android:name="eu.zycle.zsim.files.ZsimPickActivity"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|smallestScreenSize" />
+    </application>
+</manifest>

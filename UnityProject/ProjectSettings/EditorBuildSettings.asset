@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/ZSim/Scenes/Home.unity
+    guid: 63d036fd42116e14dbcd8f109821f0d2
+  - enabled: 1
+    path: Assets/ZSim/Scenes/Devices.unity
+    guid: 129fd17b808c1a8409bf448891e66752
+  - enabled: 1
+    path: Assets/ZSim/Scenes/Routes.unity
+    guid: f1d2fcc7878c4f646b3af4306febad94
+  - enabled: 1
+    path: Assets/ZSim/Scenes/Garage.unity
+    guid: cb50e98f407e06f4d9f2c3a49b7bc4c2
+  - enabled: 1
+    path: Assets/ZSim/Scenes/DemoRide.unity
+    guid: b6b73ff55f036cc48b0fa7d2079ab1ae
+  - enabled: 1
+    path: Assets/ZSim/Scenes/Benchmark.unity
+    guid: 454bbd1a1c85af04594dc4568785c665
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: a971ab46d36d8e544a2f49ea22e99ff1, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: 196791860f7f00e4d96da55c54f1fff8, type: 2}
+  m_UseUCBPForAssetBundles: 0

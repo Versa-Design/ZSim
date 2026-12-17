@@ -1,0 +1,158 @@
+{
+  "title": "ZBike Infinity Bluetooth test vectors, firmware 1.40 and later",
+  "applies_to": "ZBike Infinity, firmware 1.40 and later",
+  "source": "Written by the ZSim authors. Counterparts of the six vectors of zbike-infinity-test-vectors.json (firmware 1.39) that firmware 1.40 made obsolete, plus the refusals that 1.40 introduced. Same schema as the published file.",
+  "byte_order": "FTMS: little-endian.",
+  "hex_format": "Space-separated octets in transmission order.",
+  "vectors": [
+    {
+      "id": "ftms_resistance_range",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Supported Resistance Level Range",
+      "uuid": "0x2AD6",
+      "direction": "read",
+      "hex": "00 00 14 00 01 00",
+      "length": 6,
+      "decoded": {
+        "minimum": 0,
+        "maximum": 20,
+        "increment": 1
+      },
+      "note": "0-20 level scale since firmware 1.40 (was 0-200). Plain integers. Do not apply the FTMS 0.1 resolution."
+    },
+    {
+      "id": "ftms_power_range",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Supported Power Range",
+      "uuid": "0x2AD8",
+      "direction": "read",
+      "hex": "00 00 D0 07 01 00",
+      "length": 6,
+      "decoded": {
+        "minimum": 0,
+        "maximum": 2000,
+        "increment": 1
+      },
+      "note": "0-2000 W since firmware 1.40 (was 0-4000 W)."
+    },
+    {
+      "id": "ftms_indoor_bike_data",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Indoor Bike Data",
+      "uuid": "0x2AD2",
+      "direction": "notification",
+      "hex": "74 08 A8 0C B4 00 95 40 00 05 00 FA 00 2D 07",
+      "length": 15,
+      "decoded": {
+        "flags": "0x0874",
+        "speed_kmh": 32.4,
+        "cadence_rpm": 90.0,
+        "total_distance_m": 16533,
+        "resistance_level": 5,
+        "power_w": 250,
+        "elapsed_time_s": 1837
+      },
+      "note": "Same rider as the published vector; the Resistance Level field is now on the 0-20 scale (level 5 of 20). The worked example."
+    },
+    {
+      "id": "cp_set_resistance_write",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "write",
+      "hex": "04 0F",
+      "length": 2,
+      "decoded": {
+        "op_code": "0x04",
+        "procedure": "Set Target Resistance Level",
+        "resistance_level": 15
+      },
+      "note": "Level 15 of 20, the firmware 1.40+ equivalent of the published 150 of 200."
+    },
+    {
+      "id": "cp_set_resistance_indication",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "indication",
+      "hex": "80 04 01",
+      "length": 3,
+      "decoded": {
+        "request_op_code": "0x04",
+        "result": "0x01 Success"
+      }
+    },
+    {
+      "id": "cp_set_resistance_out_of_range_write",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "write",
+      "hex": "04 96",
+      "length": 2,
+      "decoded": {
+        "op_code": "0x04",
+        "procedure": "Set Target Resistance Level",
+        "resistance_level": 150
+      },
+      "note": "The published 'set resistance to 150' write. On firmware 1.40+ it is outside 0-20: refused with 0x03 Invalid Parameter and not applied."
+    },
+    {
+      "id": "cp_set_resistance_invalid_parameter_indication",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "indication",
+      "hex": "80 04 03",
+      "length": 3,
+      "decoded": {
+        "request_op_code": "0x04",
+        "result": "0x03 Invalid Parameter"
+      },
+      "note": "Answer to cp_set_resistance_out_of_range_write. No Fitness Machine Status notification follows a refused write."
+    },
+    {
+      "id": "cp_set_power_out_of_range_write",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "write",
+      "hex": "05 D1 07",
+      "length": 3,
+      "decoded": {
+        "op_code": "0x05",
+        "procedure": "Set Target Power",
+        "target_power_w": 2001
+      },
+      "note": "2001 W is outside the 0-2000 W range of firmware 1.40+: refused with 0x03 Invalid Parameter and not applied. Firmware 1.39 accepted it."
+    },
+    {
+      "id": "cp_set_power_invalid_parameter_indication",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Control Point",
+      "uuid": "0x2AD9",
+      "direction": "indication",
+      "hex": "80 05 03",
+      "length": 3,
+      "decoded": {
+        "request_op_code": "0x05",
+        "result": "0x03 Invalid Parameter"
+      },
+      "note": "Answer to cp_set_power_out_of_range_write."
+    },
+    {
+      "id": "status_target_resistance_changed",
+      "service": "Fitness Machine (0x1826)",
+      "characteristic": "Fitness Machine Status",
+      "uuid": "0x2ADA",
+      "direction": "notification",
+      "hex": "07 0F",
+      "length": 2,
+      "decoded": {
+        "op_code": "0x07",
+        "resistance_level": 15
+      },
+      "note": "Follows cp_set_resistance_write; the parameter is one octet on the 0-20 scale."
+    }
+  ]
+}

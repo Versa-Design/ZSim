@@ -1,0 +1,20 @@
+<workout_file>
+    <author>ZSim test corpus</author>
+    <name>Ramp, Free Ride and Cadence (corpus)</name>
+    <description>A rising ramp with a cadence range, a falling ramp, a free ride on a flat road and a block that asks for no cadence (Cadence 0). Written by hand for the ZSim test corpus.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="RAMP"/>
+        <tag name="CADENCE"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.3" PowerHigh="0.6"/>
+        <Ramp Duration="600" PowerLow="0.6" PowerHigh="1" CadenceLow="85" CadenceHigh="95"/>
+        <Ramp Duration="300" PowerLow="1" PowerHigh="0.5"/>
+        <FreeRide Duration="600" FlatRoad="1" ftptest="0">
+            <textevent timeoffset="0" message="Free ride: pedal as you like."/>
+        </FreeRide>
+        <SteadyState Duration="60" Power="0.5" Cadence="0"/>
+        <Cooldown Duration="300" PowerLow="0.5" PowerHigh="0.25"/>
+    </workout>
+</workout_file>

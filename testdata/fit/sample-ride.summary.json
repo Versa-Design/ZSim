@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 3,
+  "startTimeUtc": "2026-10-15T09:00:00Z",
+  "endTimeUtc": "2026-10-15T09:01:00Z",
+  "elapsedTimeS": 60,
+  "timerTimeS": 60,
+  "distanceM": 383.087,
+  "ascentM": 1.9,
+  "ftpW": 250,
+  "averagePowerW": 198.167,
+  "maxPowerW": 249,
+  "normalizedPowerW": 199.421,
+  "intensityFactor": 0.798,
+  "trainingStressScore": 1.061,
+  "workKilojoules": 11.89,
+  "averageCadenceRpm": 84.617,
+  "maxCadenceRpm": 100,
+  "averageHeartRateBpm": 92,
+  "maxHeartRateBpm": 94,
+  "averageSpeedMps": 6.501,
+  "maxSpeedMps": 7.003,
+  "timeInZonesS": [0, 24, 22, 14, 0, 0, 0],
+  "bestEfforts": [
+    {
+      "windowSeconds": 5,
+      "averagePowerW": 235,
+      "startOffsetS": 53
+    },
+    {
+      "windowSeconds": 60,
+      "averagePowerW": 198.167,
+      "startOffsetS": 0
+    }
+  ],
+  "laps": [
+    {
+      "index": 0,
+      "kind": "lap",
+      "startOffsetS": 0,
+      "timerTimeS": 30,
+      "distanceM": 187.395,
+      "ascentM": 1,
+      "averagePowerW": 198.167,
+      "maxPowerW": 248,
+      "averageCadenceRpm": 84.567,
+      "averageHeartRateBpm": 92,
+      "maxHeartRateBpm": 94,
+      "averageSpeedMps": 6.246
+    },
+    {
+      "index": 1,
+      "kind": "interval",
+      "name": "Interval 2",
+      "startOffsetS": 30,
+      "timerTimeS": 10,
+      "distanceM": 65.865,
+      "ascentM": 0.3,
+      "averagePowerW": 191.5,
+      "maxPowerW": 223,
+      "averageCadenceRpm": 83.6,
+      "averageHeartRateBpm": 92,
+      "maxHeartRateBpm": 94,
+      "averageSpeedMps": 6.586
+    },
+    {
+      "index": 2,
+      "kind": "segment",
+      "name": "Marina Sprint",
+      "id": "sprint_marina",
+      "startOffsetS": 40,
+      "timerTimeS": 10,
+      "distanceM": 67.565,
+      "ascentM": 0.3,
+      "averagePowerW": 191.5,
+      "maxPowerW": 244,
+      "averageCadenceRpm": 85.7,
+      "averageHeartRateBpm": 92,
+      "maxHeartRateBpm": 94,
+      "averageSpeedMps": 6.757
+    },
+    {
+      "index": 3,
+      "kind": "lap",
+      "startOffsetS": 50,
+      "timerTimeS": 10,
+      "distanceM": 62.262,
+      "ascentM": 0.3,
+      "averagePowerW": 211.5,
+      "maxPowerW": 249,
+      "averageCadenceRpm": 84.7,
+      "averageHeartRateBpm": 92,
+      "maxHeartRateBpm": 94,
+      "averageSpeedMps": 6.927
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "kind": "segment",
+      "name": "Marina Sprint",
+      "id": "sprint_marina",
+      "startOffsetS": 40,
+      "timerTimeS": 10,
+      "distanceM": 67.565,
+      "ascentM": 0.3,
+      "averagePowerW": 191.5,
+      "maxPowerW": 244,
+      "averageCadenceRpm": 85.7,
+      "averageHeartRateBpm": 92,
+      "maxHeartRateBpm": 94,
+      "averageSpeedMps": 6.757
+    }
+  ],
+  "powerCurve": [
+    {
+      "windowSeconds": 1,
+      "averagePowerW": 249,
+      "startOffsetS": 57
+    },
+    {
+      "windowSeconds": 5,
+      "averagePowerW": 235,
+      "startOffsetS": 53
+    },
+    {
+      "windowSeconds": 15,
+      "averagePowerW": 203.667,
+      "startOffsetS": 14
+    },
+    {
+      "windowSeconds": 30,
+      "averagePowerW": 202.5,
+      "startOffsetS": 13
+    },
+    {
+      "windowSeconds": 60,
+      "averagePowerW": 198.167,
+      "startOffsetS": 0
+    }
+  ]
+}

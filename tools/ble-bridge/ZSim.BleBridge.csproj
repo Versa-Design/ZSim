@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    tools/ble-bridge: the Windows Bluetooth LE transport of ZSim as a sidecar process (PROTOCOL.md). Unity launches
+    ZSim.BleBridge.exe and talks to it over stdin/stdout, one JSON object per line: no sockets (no firewall prompt), no
+    admin rights, no UI. The Windows Runtime projection (Windows.Devices.Bluetooth*) comes from NuGet through the
+    TargetFramework, so no Windows SDK install is needed. The protocol handler and the client live in
+    core/ZSim.Core/Devices/Bridge and are tested there; this project adds the WinRT back end, the stdio host and the
+    console mode (`console`). Not in core/ZSim.sln: build it with `dotnet build tools/ble-bridge`, publish it into
+    Unity's StreamingAssets with publish.ps1.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>ZSim.BleBridge</RootNamespace>
+    <AssemblyName>ZSim.BleBridge</AssemblyName>
+    <Version>0.1.0</Version>
+    <IsPackable>false</IsPackable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\ZSim.Core\ZSim.Core.csproj" />
+  </ItemGroup>
+
+</Project>

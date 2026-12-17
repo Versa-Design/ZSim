@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    tools/physics-reference: rewrites testdata/physics/reference.csv and testdata/physics/ride-physics-config.json
+    from ZSim.Core. Deliberately not in core/ZSim.sln:
+    run it from the repository root as described in README.md next to this file. The core tests check that the
+    committed files still match the model, so a forgotten run shows up as a red test.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>ZSim.Tools.PhysicsReference</RootNamespace>
+    <AssemblyName>physics-reference</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\ZSim.Core\ZSim.Core.csproj" />
+  </ItemGroup>
+
+</Project>

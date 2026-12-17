@@ -1,0 +1,3395 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: cb11af88991490f499cad19086e9ca51, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1015312384
+    m_Localized: A RODAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449728
+    m_Localized: Ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449729
+    m_Localized: Por libre, rutas, carreras, contrarrelojes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449730
+    m_Localized: Entrenamientos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644032
+    m_Localized: ERG, tests FTP, tus .zwo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644033
+    m_Localized: Garaje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585673
+    m_Localized: Guardado en {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644035
+    m_Localized: Historial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585672
+    m_Localized: COMPARTIR .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585671
+    m_Localized: GUARDAR .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585670
+    m_Localized: COMPARTIR IMAGEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585669
+    m_Localized: "A\xFAn no tienes entrenamientos propios. Pulsa + NUEVO para crear
+      uno, o IMPORTAR .ZWO para traer archivos de entrenamiento (.zwo) desde Descargas,
+      Drive o cualquier app que guarde archivos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585668
+    m_Localized: EXPORTAR .ZWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644044
+    m_Localized: "Circuito de la Costa \xB7 hora dorada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644045
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644046
+    m_Localized: Circuito de la Costa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644047
+    m_Localized: "Rutas \xB7 Circuito de la Costa \xB7 {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413384
+    m_Localized: "Personaliza la apariencia de tu avatar desde el men\xFA Garaje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413383
+    m_Localized: "\xBFEl juego no va fluido? Prueba a cambiar el nivel de calidad
+      de los gr\xE1ficos desde el men\xFA Ajustes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413382
+    m_Localized: CONSEJO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644051
+    m_Localized: RODAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644052
+    m_Localized: RUTAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644053
+    m_Localized: Esta semana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644054
+    m_Localized: "A\xFAn no hay rutas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644055
+    m_Localized: "\xDAltima ruta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644056
+    m_Localized: "A\xFAn no hay rutas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585667
+    m_Localized: .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644058
+    m_Localized: ZSim V{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644059
+    m_Localized: "{0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644060
+    m_Localized: "m\xE9trico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644061
+    m_Localized: imperial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644062
+    m_Localized: Pantalla dividida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585666
+    m_Localized: De 2 a 4 ciclistas en una pantalla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644064
+    m_Localized: VOLVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644065
+    m_Localized: "Buenos d\xEDas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644066
+    m_Localized: Buenas tardes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644067
+    m_Localized: Buenas noches.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644068
+    m_Localized: El Circuito de la Costa a la hora dorada te espera. Empareja tu
+      dispositivo Zycle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644069
+    m_Localized: "{0} \xB7 lista"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644070
+    m_Localized: "Bici demo \xB7 lista"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644071
+    m_Localized: "Sin dispositivo \xB7 empareja en Dispositivos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644072
+    m_Localized: "Puls\xF3metro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644073
+    m_Localized: "Sin puls\xF3metro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644074
+    m_Localized: "\xBFSALIR DE ZSIM?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644075
+    m_Localized: "Tus rutas est\xE1n guardadas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644076
+    m_Localized: SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644077
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644078
+    m_Localized: ENTRENAMIENTOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644079
+    m_Localized: Tu FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644080
+    m_Localized: EMPEZAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644081
+    m_Localized: "P\xE1gina {0} de {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644083
+    m_Localized: Test FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644084
+    m_Localized: GARAJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987779
+    m_Localized: Azahar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987778
+    m_Localized: Zycle Team Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987777
+    m_Localized: Zycle Negro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987776
+    m_Localized: Zycle Blanco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414749044736
+    m_Localized: Zycle Rojo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644090
+    m_Localized: HISTORIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644091
+    m_Localized: ABRIR CARPETA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644092
+    m_Localized: "A\xFAn no hay rutas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644093
+    m_Localized: Las rutas y los entrenamientos terminados se guardan como archivos
+      FIT (con un summary.json) en
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644094
+    m_Localized: AJUSTES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644095
+    m_Localized: Nivel de calidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644096
+    m_Localized: BAJA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644097
+    m_Localized: MEDIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644098
+    m_Localized: ALTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644099
+    m_Localized: ULTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644100
+    m_Localized: Preajuste del HUD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644101
+    m_Localized: "M\xCDNIMO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644102
+    m_Localized: "EST\xC1NDAR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644103
+    m_Localized: DETALLADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644104
+    m_Localized: "Diagn\xF3stico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644105
+    m_Localized: CARPETA DE DATOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644106
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644107
+    m_Localized: ENGLISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644108
+    m_Localized: "ESPA\xD1OL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644109
+    m_Localized: '{0} {1} de desnivel'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644110
+    m_Localized: Ciclista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644111
+    m_Localized: DISPOSITIVOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644112
+    m_Localized: Dispositivo Zycle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644113
+    m_Localized: Necesario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644114
+    m_Localized: Bici demo (simulada)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644115
+    m_Localized: DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644116
+    m_Localized: "Siempre disponible \xB7 sin Bluetooth \xB7 sin r\xE9cords"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644117
+    m_Localized: "\xBFEs tu dispositivo? Pedalea y mira los n\xFAmeros"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644118
+    m_Localized: RECONECTANDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413381
+    m_Localized: 'BICI DEMO: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644120
+    m_Localized: DESCONECTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644121
+    m_Localized: OLVIDAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413380
+    m_Localized: "BICI DEMO: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413379
+    m_Localized: "{0} rutas \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413378
+    m_Localized: "1 ruta \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413377
+    m_Localized: "A\xFAn ninguna ruta esta semana"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413376
+    m_Localized: '{0} a la hora dorada te espera.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644127
+    m_Localized: "Puls\xF3metro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644128
+    m_Localized: "Opcional \xB7 banda de pecho, brazalete o reloj"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644129
+    m_Localized: "Sirve cualquier sensor que emita el pulso por Bluetooth est\xE1ndar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644130
+    m_Localized: ppm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644131
+    m_Localized: ZSim se reconecta solo a estos dispositivos al arrancar y tras un
+      corte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644132
+    m_Localized: PERMISO DE BLUETOOTH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644133
+    m_Localized: REINTENTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644134
+    m_Localized: SEGUIR SIN PERMISO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644135
+    m_Localized: "DIAGN\xD3STICO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644136
+    m_Localized: "DIAGN\xD3STICO DE BLUETOOTH"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644137
+    m_Localized: CERRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644138
+    m_Localized: BUSCAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644139
+    m_Localized: RUTAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969903276032
+    m_Localized: El Circuito de la Costa a la hora dorada te espera.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644141
+    m_Localized: TODAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644145
+    m_Localized: "PUERTOS M\xCDTICOS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644146
+    m_Localized: PERSONALIZADAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644147
+    m_Localized: RODAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644148
+    m_Localized: PERFIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644149
+    m_Localized: NUEVO CICLISTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644150
+    m_Localized: ELIMINAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644151
+    m_Localized: Nombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644152
+    m_Localized: FTP (W)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644153
+    m_Localized: Peso ({0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644154
+    m_Localized: Unidades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644155
+    m_Localized: "M\xC9TRICO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644156
+    m_Localized: IMPERIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644157
+    m_Localized: Zonas de potencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644158
+    m_Localized: "AUTOM\xC1TICAS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644159
+    m_Localized: PERSONALIZADAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644160
+    m_Localized: Hasta {0} ciclistas por dispositivo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644161
+    m_Localized: "Nuevo ciclista a\xF1adido: ponle nombre, FTP y peso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644162
+    m_Localized: "No se puede eliminar el \xFAltimo ciclista."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644163
+    m_Localized: Se ha eliminado a {0}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644164
+    m_Localized: "Hacen falta seis l\xEDmites de zona (zonas 1 a 6; la zona 7 no
+      tiene)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644165
+    m_Localized: La zona {0} debe terminar entre el {1} y el {2} % del FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644166
+    m_Localized: La zona {0} debe terminar por encima de la zona {1}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644167
+    m_Localized: "Recuperaci\xF3n activa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644168
+    m_Localized: Resistencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644169
+    m_Localized: Tempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644170
+    m_Localized: Umbral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644171
+    m_Localized: "VO2 m\xE1x"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644172
+    m_Localized: "Capacidad anaer\xF3bica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644173
+    m_Localized: Neuromuscular
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644177
+    m_Localized: "Puertos M\xEDticos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644178
+    m_Localized: Personalizadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644179
+    m_Localized: Mundo urbano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644180
+    m_Localized: "Mundo de monta\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644181
+    m_Localized: Mundo costero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644182
+    m_Localized: Ruta original
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644183
+    m_Localized: "Aproximaci\xF3n del perfil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644184
+    m_Localized: "Importaci\xF3n GPX"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644185
+    m_Localized: "{0}\u2013{1} de {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644186
+    m_Localized: '{0} ruta'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644187
+    m_Localized: '{0} rutas'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644188
+    m_Localized: "Copia archivos GPX o route.json en {0}; aparecer\xE1n aqu\xED la
+      pr\xF3xima vez que abras esta pantalla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644189
+    m_Localized: "Todav\xEDa no hay rutas en esta categor\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644190
+    m_Localized: 'Rutas personalizadas: los archivos GPX o route.json que copies
+      en {0} aparecen en Personalizadas'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644191
+    m_Localized: 'No se pudo leer {0} archivo: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644192
+    m_Localized: 'No se pudieron leer {0} archivos: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644193
+    m_Localized: "Fuente: {0}  \xB7  {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644194
+    m_Localized: '{0} en circuito'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644195
+    m_Localized: "Rodada demo de ZSim \xB7 ciclista virtual en la bici demo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743211733872640
+    m_Localized: Otras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743211666763776
+    m_Localized: OTRAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644198
+    m_Localized: ppm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644199
+    m_Localized: tiempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644200
+    m_Localized: vuelta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644201
+    m_Localized: '{0} altitud'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644202
+    m_Localized: '{0} desnivel'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644203
+    m_Localized: "Pr\xF3ximos 500 m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644204
+    m_Localized: PLATO 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644205
+    m_Localized: Marcha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644206
+    m_Localized: Marcha {0} / {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644207
+    m_Localized: "Pi\xF1\xF3n <b>{0}</b> \xB7 {1} T"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644208
+    m_Localized: PAUSA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644209
+    m_Localized: CONTINUAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644210
+    m_Localized: Media
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644211
+    m_Localized: Ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644212
+    m_Localized: "Ruta \xB7 {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644213
+    m_Localized: EN PAUSA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644214
+    m_Localized: "Espacio o Esc para continuar \xB7 H muestra los controles"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644215
+    m_Localized: "M\xCDNIMO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644216
+    m_Localized: "EST\xC1NDAR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644217
+    m_Localized: DETALLADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644218
+    m_Localized: CONTINUAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644219
+    m_Localized: "SALIR AL MEN\xDA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644220
+    m_Localized: "{0}  \xB7  {1}  \xB7  media {2} W  \xB7  {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644221
+    m_Localized: CONTROLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644222
+    m_Localized: Teclado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644223
+    m_Localized: "<b>Espacio</b>  pausa / continuar\n<b>1 \xB7 5 \xB7 7</b>  c\xE1mara:
+      trasera, dron, manillar\n<b>2\u20134, 6, 8\u20139</b>  la m\xE1s cercana de
+      esas\n<b>C</b>  siguiente c\xE1mara\n<b>Arriba / Abajo</b>  subir / bajar marcha\n<b>H</b> 
+      esta ayuda\n<b>Esc</b>  men\xFA de pausa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644224
+    m_Localized: "M\xF3vil y tablet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644225
+    m_Localized: "<b>PAUSA</b>  pausa / continuar\n<b>CAM</b>  siguiente c\xE1mara\n<b>?</b> 
+      esta ayuda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644226
+    m_Localized: CERRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644227
+    m_Localized: "T\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644228
+    m_Localized: en objetivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644229
+    m_Localized: "m\xE1s r\xE1pido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644230
+    m_Localized: "m\xE1s lento"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644231
+    m_Localized: Siguiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644232
+    m_Localized: fin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644233
+    m_Localized: libre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644234
+    m_Localized: Queda del intervalo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644235
+    m_Localized: Objetivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644236
+    m_Localized: Entrenamiento terminado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644237
+    m_Localized: "Pedalea para empezar \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644238
+    m_Localized: "{0}  \xB7  EN PAUSA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644239
+    m_Localized: "Total: quedan {0} \xB7 {1} %"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644240
+    m_Localized: Calentamiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644241
+    m_Localized: Vuelta a la calma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644242
+    m_Localized: Rampa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644243
+    m_Localized: Por libre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644244
+    m_Localized: "Esfuerzo m\xE1ximo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644245
+    m_Localized: "Recuperaci\xF3n {0} de {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644246
+    m_Localized: Esfuerzo {0} de {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644247
+    m_Localized: Constante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565896
+    m_Localized: Desnivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565895
+    m_Localized: Distancia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565894
+    m_Localized: Tiempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565893
+    m_Localized: Carrera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565892
+    m_Localized: Test de FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565891
+    m_Localized: Entrenamiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565890
+    m_Localized: Watt Lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644255
+    m_Localized: FTP estimado  <b>{0} W</b>  <color=#FFFFFF7A>(ahora {1} W)</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644256
+    m_Localized: USAR {0} W
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644257
+    m_Localized: <color=#FFFFFF7A>Guardado como</color> {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644258
+    m_Localized: "<color=#FFFFFF7A>No guardado: la ruta dur\xF3 menos de {0} s o
+      no registr\xF3 nada.</color>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644259
+    m_Localized: LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644260
+    m_Localized: ABRIR CARPETA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644261
+    m_Localized: Bluetooth activado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644262
+    m_Localized: "Bluetooth activado \xB7 puente listo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644263
+    m_Localized: "Bluetooth \xB7 iniciando el puente\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644264
+    m_Localized: "Fall\xF3 el puente Bluetooth \xB7 mira el registro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644265
+    m_Localized: 'Puente Bluetooth: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644266
+    m_Localized: "Bluetooth a\xFAn no disponible en esta versi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644267
+    m_Localized: "Falta el puente Bluetooth en esta versi\xF3n para Windows"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644268
+    m_Localized: "El Bluetooth de Android no est\xE1 disponible en el editor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644269
+    m_Localized: El Bluetooth de Android solo existe en las versiones para Android
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644270
+    m_Localized: "Este m\xF3vil no tiene Bluetooth LE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644271
+    m_Localized: "El Bluetooth est\xE1 desactivado \xB7 act\xEDvalo para encontrar
+      tu dispositivo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644272
+    m_Localized: "Activando el Bluetooth\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644273
+    m_Localized: Permite Dispositivos cercanos para encontrar tu dispositivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644274
+    m_Localized: "Permite la ubicaci\xF3n para encontrar tu dispositivo (Android
+      10 y 11 la necesitan para el Bluetooth)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644275
+    m_Localized: "Activa la ubicaci\xF3n para encontrar tu dispositivo (Android 10
+      y 11 la necesitan para el Bluetooth)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644276
+    m_Localized: 'Bluetooth no disponible: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644277
+    m_Localized: No conectado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644278
+    m_Localized: Buscando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644279
+    m_Localized: "Conectando\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644280
+    m_Localized: "Leyendo servicios\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644281
+    m_Localized: "Configurando\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644282
+    m_Localized: Listo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644283
+    m_Localized: "Conexi\xF3n perdida \xB7 reconectando"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644284
+    m_Localized: Desconectado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644285
+    m_Localized: "Permiso de Bluetooth denegado \xB7 pulsa REINTENTAR en el panel
+      o perm\xEDtelo en los ajustes de Android"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644286
+    m_Localized: "Buscando \xB7 {0} dispositivos cerca"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644287
+    m_Localized: "Buscando \xB7 {0} cerca, a\xFAn sin dispositivo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644288
+    m_Localized: "\xBFNo aparece? Enciende el dispositivo y cierra otras apps que
+      la usen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644289
+    m_Localized: "Los dispositivos Zycle aparecer\xE1n aqu\xED cuando esta versi\xF3n
+      tenga Bluetooth (puente de Windows, plugin de Android/iOS)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418893508608
+    m_Localized: RODILLO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644291
+    m_Localized: "ID \u2026{0} \xB7 FTMS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644292
+    m_Localized: "ID \u2026{0} \xB7 FTMS \xB7 funciones limitadas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644293
+    m_Localized: CONECTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644294
+    m_Localized: USAR DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644295
+    m_Localized: EN USO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644296
+    m_Localized: Bici demo (simulada)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644297
+    m_Localized: "Siempre disponible \xB7 sin Bluetooth \xB7 sin r\xE9cords"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644298
+    m_Localized: "Lista \xB7 {0} marchas virtuales, ciclista constante a {1} W"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644299
+    m_Localized: "Firmware {0} \xB7 n.\xBA de serie {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644300
+    m_Localized: "A\xFAn no disponible en esta versi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644301
+    m_Localized: "Buscando\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644302
+    m_Localized: "Puls\xF3metro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644303
+    m_Localized: "Bater\xEDa {0} % \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644304
+    m_Localized: Dispositivos cercanos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644305
+    m_Localized: "ZSim necesita el permiso de Bluetooth ({0}) para encontrar tu dispositivo
+      Zycle y tu puls\xF3metro. Pulsa REINTENTAR para volver a pedirlo o perm\xEDtelo
+      en Ajustes de Android \u2192 Aplicaciones \u2192 ZSim \u2192 Permisos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644306
+    m_Localized: "{0} \xB7 {1} dispositivos cerca \xB7 dispositivo Zycle: {2} \xB7
+      {3} entradas de registro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644307
+    m_Localized: "A\xFAn no hay eventos de Bluetooth."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644308
+    m_Localized: "El registro de Bluetooth de Android se llena en un m\xF3vil. Esta
+      versi\xF3n: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644309
+    m_Localized: puente de Windows.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644310
+    m_Localized: sin Bluetooth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644311
+    m_Localized: Marchas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644315
+    m_Localized: "Platos y pi\xF1ones tal como los comunica la bici, con todas las
+      combinaciones ordenadas en una sola escala."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644316
+    m_Localized: "<b>Escala de marchas</b>   \xB7   {0} marchas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644317
+    m_Localized: P
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644318
+    m_Localized: 'Solo lectura: ZSim muestra las marchas que tiene la bici y no las
+      cambia.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644322
+    m_Localized: J{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644323
+    m_Localized: PANTALLA DIVIDIDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644324
+    m_Localized: "Pedalea para unirte \xB7 hasta cuatro ciclistas en una pantalla
+      \xB7 ruta libre, no se guarda nada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644325
+    m_Localized: Ciclista demo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644326
+    m_Localized: Bici simulada, potencia constante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644327
+    m_Localized: 'Bici simulada, potencia constante
+
+      Usa sus turbos solo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644328
+    m_Localized: "Bot\xF3n de turbo listo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644329
+    m_Localized: Los turbos se activan solos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644330
+    m_Localized: 'Turbo: tecla F{0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644331
+    m_Localized: "Uni\xE9ndose\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644332
+    m_Localized: Plaza libre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644333
+    m_Localized: Pedalea un momento en una bici para ocupar esta plaza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644334
+    m_Localized: Bici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644335
+    m_Localized: Peso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644336
+    m_Localized: QUITAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644337
+    m_Localized: 'Permiso de Bluetooth denegado: solo pueden unirse ciclistas demo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644338
+    m_Localized: "{0} \xB7 los ciclistas demo pueden unirse igualmente"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644339
+    m_Localized: "{0} \xB7 bicis detectadas {1} \xB7 listas {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644340
+    m_Localized: conectando {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644341
+    m_Localized: Enciende las bicis.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644342
+    m_Localized: "Con dos ciclistas o m\xE1s empieza una ruta en pantalla dividida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644343
+    m_Localized: Ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644344
+    m_Localized: "{0} \xB7 {1:0.0} km"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644345
+    m_Localized: "{0} \xB7 {1:0.0} km \xB7 {2:0} m de desnivel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644346
+    m_Localized: Carrera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644347
+    m_Localized: POR LIBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644348
+    m_Localized: DISTANCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644349
+    m_Localized: TIEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644350
+    m_Localized: 'Sin meta: rueda todo lo que quieras'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644351
+    m_Localized: "Luego la meta aparece 500 m por delante del l\xEDder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644352
+    m_Localized: "Esta carretera acaba antes: la meta est\xE1 al final"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644353
+    m_Localized: Gana el primero en llegar; el resto tiene 2 minutos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644354
+    m_Localized: "TURBOS: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644355
+    m_Localized: 'TURBOS: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644356
+    m_Localized: "USO AUTO: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644357
+    m_Localized: 'USO AUTO: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644358
+    m_Localized: EMPEZAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644359
+    m_Localized: "A\xD1ADIR CICLISTA DEMO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644360
+    m_Localized: VOLVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644361
+    m_Localized: "1.\xBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644362
+    m_Localized: "2.\xBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644363
+    m_Localized: "3.\xBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644364
+    m_Localized: "4.\xBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644365
+    m_Localized: en cabeza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644366
+    m_Localized: bici sin datos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644367
+    m_Localized: marcha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644368
+    m_Localized: faltan {0:1} km
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644369
+    m_Localized: faltan {0:1} mi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644370
+    m_Localized: META {0:0} m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644371
+    m_Localized: META {0:0} ft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644372
+    m_Localized: acaba en {0}:{1:00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644373
+    m_Localized: quedan {0}:{1:00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644374
+    m_Localized: EN META
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644375
+    m_Localized: "EN META \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644376
+    m_Localized: SIN TURBO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302022
+    m_Localized: IMPULSO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302021
+    m_Localized: LASTRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644379
+    m_Localized: DRS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302020
+    m_Localized: REBUFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302019
+    m_Localized: LIGERO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644382
+    m_Localized: cruza las banderas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644383
+    m_Localized: se activa solo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644384
+    m_Localized: necesita bajada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644385
+    m_Localized: "mant\xE9n el bot\xF3n 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644386
+    m_Localized: pulsa F{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644387
+    m_Localized: "CLASIFICACI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644388
+    m_Localized: RESULTADOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644389
+    m_Localized: "tiempo l\xEDmite tras el ganador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644390
+    m_Localized: "VOLVER AL MEN\xDA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360862146560
+    m_Localized: POR LIBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700992
+    m_Localized: RUTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700993
+    m_Localized: WATT LOCK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700994
+    m_Localized: Vueltas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700995
+    m_Localized: Hasta el final de la ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700996
+    m_Localized: Objetivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700997
+    m_Localized: Sin meta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700998
+    m_Localized: Hasta el final de la carretera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700999
+    m_Localized: "Tu r\xE9cord: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701000
+    m_Localized: "Tu r\xE9cord a {1} vueltas: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701001
+    m_Localized: "A\xFAn sin r\xE9cord en esta ruta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701002
+    m_Localized: "r\xE9cords de segmento: {0} de {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701003
+    m_Localized: KOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701004
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701005
+    m_Localized: "A\xFAn sin r\xE9cord"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701006
+    m_Localized: "R\xE9cord {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701007
+    m_Localized: faltan {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701008
+    m_Localized: "bici demo: no cuenta como r\xE9cord"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701009
+    m_Localized: "\xA1NUEVO R\xC9CORD!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701010
+    m_Localized: "+{0} sobre tu r\xE9cord"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701011
+    m_Localized: VUELTA {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701012
+    m_Localized: META
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701013
+    m_Localized: CIMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565889
+    m_Localized: Ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701015
+    m_Localized: VAM {0} m/h
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565888
+    m_Localized: Por libre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701017
+    m_Localized: (antes {0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701018
+    m_Localized: "Tu r\xE9cord: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701019
+    m_Localized: WATT LOCK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701020
+    m_Localized: teclas + / -, 5 W
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048745205760
+    m_Localized: Ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565897
+    m_Localized: Potencia media
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565898
+    m_Localized: Potencia normalizada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565899
+    m_Localized: "Potencia m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565900
+    m_Localized: Intensidad (IF)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565901
+    m_Localized: TSS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565902
+    m_Localized: Trabajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565903
+    m_Localized: Cadencia media
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565904
+    m_Localized: Pulso medio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565905
+    m_Localized: Velocidad media
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565906
+    m_Localized: Tiempo en zonas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565907
+    m_Localized: Tiempo en zonas (tus zonas personalizadas)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565908
+    m_Localized: Sin datos de potencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565909
+    m_Localized: Curva de potencia (mejor media, W)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565910
+    m_Localized: Segmentos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565911
+    m_Localized: "\xA1R\xC9CORD!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565912
+    m_Localized: "+{0} m\xE1s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565913
+    m_Localized: Intervalos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565914
+    m_Localized: Vueltas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565915
+    m_Localized: Vuelta {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565916
+    m_Localized: GUARDAR IMAGEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585665
+    m_Localized: "A\xFAn no hay entrenos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565918
+    m_Localized: ELIMINAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565919
+    m_Localized: "\xBFELIMINAR ESTA RUTA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565920
+    m_Localized: Se borran de este dispositivo su archivo FIT y su resumen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565921
+    m_Localized: ELIMINAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288616412901376
+    m_Localized: Esfuerzo {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288616454844416
+    m_Localized: "Recuperaci\xF3n {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341539020894208
+    m_Localized: "COSTA MEDITERR\xC1NEA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341539075420160
+    m_Localized: "Costa Mediterr\xE1nea"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079037960192
+    m_Localized: CRUCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903232
+    m_Localized: TU RUTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903233
+    m_Localized: POR DEFECTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903234
+    m_Localized: "<b>Izquierda / Derecha</b>  elige  \xB7  o haz clic en un camino"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903235
+    m_Localized: "Toca un camino; si no, seguir\xE1s el marcado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903236
+    m_Localized: 'Ahora en: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903237
+    m_Localized: hacia {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903238
+    m_Localized: fuera de tu ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903239
+    m_Localized: de nuevo en tu ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327684464640
+    m_Localized: TODOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407680
+    m_Localized: RESISTENCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407681
+    m_Localized: TEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407682
+    m_Localized: SWEET SPOT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407683
+    m_Localized: UMBRAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407684
+    m_Localized: "VO2 M\xC1X"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407685
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407686
+    m_Localized: "RECUPERACI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407687
+    m_Localized: TESTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165141553152
+    m_Localized: MIS ENTRENOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662016
+    m_Localized: IMPORTAR .ZWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458256932864
+    m_Localized: CREAR ENTRENAMIENTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585664
+    m_Localized: "\xDAltimo entreno"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662019
+    m_Localized: "A\xFAn no tienes entrenamientos propios. Pulsa + NUEVO para crear
+      uno, o copia archivos de entrenamiento (.zwo) en esta carpeta:\n{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662020
+    m_Localized: O pulsa IMPORTAR .ZWO para elegirlos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900431642624
+    m_Localized: RODAR {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662022
+    m_Localized: Tus propios entrenamientos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662023
+    m_Localized: Crea tus propios entrenamientos con + NUEVO, o trae archivos .zwo
+      hechos en otras apps de entrenamiento. Se ruedan en modo ERG con tu FTP; sus
+      nombres y textos se muestran tal cual.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662024
+    m_Localized: No importado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662025
+    m_Localized: "El archivo es demasiado grande para un entrenamiento (m\xE1s de
+      1 MB)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662026
+    m_Localized: "No se ha podido abrir el archivo. Puede que otra app lo est\xE9
+      usando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662027
+    m_Localized: "No es un archivo de entrenamiento v\xE1lido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662028
+    m_Localized: Otro archivo da el mismo nombre de entrenamiento. Cambia el nombre
+      de uno de los dos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662029
+    m_Localized: Importar archivos de entrenamiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662030
+    m_Localized: Archivos de entrenamiento (*.zwo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847424
+    m_Localized: Mi entrenamiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847425
+    m_Localized: DESHACER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847426
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847427
+    m_Localized: GUARDAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847428
+    m_Localized: GUARDAR Y RODAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847429
+    m_Localized: "Duraci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847430
+    m_Localized: Tu FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847431
+    m_Localized: Bloques
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847432
+    m_Localized: IF y TSS estimados con los objetivos (rodaje libre al 55 %).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847433
+    m_Localized: Objetivos en vatios pasados a % del FTP con {0} W.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847434
+    m_Localized: 'No se ha podido guardar el entrenamiento: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847435
+    m_Localized: "A\xF1adir un bloque \xB7 arr\xE1stralo a la l\xEDnea de tiempo,
+      o t\xF3calo para a\xF1adirlo tras el bloque elegido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847436
+    m_Localized: Calentamiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847437
+    m_Localized: Constante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847438
+    m_Localized: Series
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847439
+    m_Localized: Rampa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847440
+    m_Localized: Rodaje libre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847441
+    m_Localized: "Esfuerzo m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847442
+    m_Localized: Vuelta a la calma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847443
+    m_Localized: "bloque {0} de {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847444
+    m_Localized: "A\xFAn no hay bloques: arrastra uno de la paleta a la l\xEDnea
+      de tiempo, o t\xF3calo para a\xF1adirlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847445
+    m_Localized: Tiempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847446
+    m_Localized: Potencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847447
+    m_Localized: Desde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847448
+    m_Localized: Hasta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847449
+    m_Localized: Cadencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847450
+    m_Localized: Repeticiones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847451
+    m_Localized: Esfuerzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847452
+    m_Localized: Potencia esfuerzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847453
+    m_Localized: Cadencia esfuerzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847454
+    m_Localized: "Recuperaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847455
+    m_Localized: "Potencia recuperaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847456
+    m_Localized: "Cadencia recuperaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847457
+    m_Localized: Mensaje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847458
+    m_Localized: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680574281084928
+    m_Localized: "IF y TSS estimados con los objetivos (rodaje libre al 55 %, esfuerzo
+      m\xE1ximo al 120 %)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847462
+    m_Localized: 'Sin objetivo: rueda como quieras.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847463
+    m_Localized: 'Sin objetivo: a tope.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847464
+    m_Localized: "Los vatios son con tu FTP de {0} W. Haz clic en un n\xFAmero para
+      escribirlo; mant\xE9n \u2212 o + para repetir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847465
+    m_Localized: MOVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847466
+    m_Localized: DUPLICAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847467
+    m_Localized: BORRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847468
+    m_Localized: Suelta para insertar como bloque {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847469
+    m_Localized: Suelta para moverlo al puesto {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847470
+    m_Localized: "\xBFSALIR SIN GUARDAR?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847471
+    m_Localized: "Se perder\xE1n los cambios en {0}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847472
+    m_Localized: SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847473
+    m_Localized: SEGUIR EDITANDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847474
+    m_Localized: + NUEVO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847475
+    m_Localized: EDITAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847476
+    m_Localized: COPIAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847477
+    m_Localized: '{0} (copia)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847478
+    m_Localized: BORRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847479
+    m_Localized: "\xBFBORRAR ESTE ENTRENAMIENTO?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847480
+    m_Localized: '{0} se borra de este dispositivo (el archivo {1}).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847481
+    m_Localized: BORRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847482
+    m_Localized: CONSERVAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119599951872
+    m_Localized: Ciclistas cerca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119646089216
+    m_Localized: "T\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119646089217
+    m_Localized: rebufo {0} %
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351926857728
+    m_Localized: LIEBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800768
+    m_Localized: "{0} \xB7 {1} \xB7 un grupo de {2} ciclistas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800769
+    m_Localized: "GOMA EL\xC1STICA: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800770
+    m_Localized: "GOMA EL\xC1STICA: NO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800771
+    m_Localized: Tenme a menos de
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800772
+    m_Localized: Con el grupo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800773
+    m_Localized: Grupo {0} delante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800774
+    m_Localized: "Grupo {0} detr\xE1s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800775
+    m_Localized: Con liebre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360415764480
+    m_Localized: CARRERA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707520
+    m_Localized: Corredores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707521
+    m_Localized: Vueltas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707522
+    m_Localized: "SIN REBUFO: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707523
+    m_Localized: 'SIN REBUFO: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707524
+    m_Localized: "Tu categor\xEDa: {0} ({1} W/kg)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707525
+    m_Localized: Delante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707526
+    m_Localized: "Detr\xE1s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707527
+    m_Localized: Para meta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707528
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707529
+    m_Localized: "MONTA\xD1A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707530
+    m_Localized: "\xA1YA!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707531
+    m_Localized: "Pedalea para salir: el pelot\xF3n espera en la salida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707532
+    m_Localized: "Carrera \xB7 {0} \xB7 {1}{2} corredores \xB7 Categor\xEDa {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707533
+    m_Localized: '{0} vueltas'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707534
+    m_Localized: "Clasificaci\xF3n \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707535
+    m_Localized: "Categor\xEDa {0} \xB7 {1} \xB7 {2} corredores \xB7 has acabado
+      {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707536
+    m_Localized: Corredor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707537
+    m_Localized: Tiempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707538
+    m_Localized: Dif.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707539
+    m_Localized: LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707540
+    m_Localized: '{0} pts'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707541
+    m_Localized: +{0} pts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707542
+    m_Localized: '{0} de {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707543
+    m_Localized: "Categor\xEDa {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707544
+    m_Localized: Maillot de sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707545
+    m_Localized: "Maillot de la monta\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110728523776
+    m_Localized: CONTRARRELOJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272512
+    m_Localized: "CONTRA MI MEJOR MARCA: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272513
+    m_Localized: 'CONTRA MI MEJOR MARCA: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272514
+    m_Localized: 'Fantasma de tu mejor marca: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272515
+    m_Localized: "A\xFAn sin fantasma: marca primero un r\xE9cord en esta ruta (no
+      con la bici demo)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272516
+    m_Localized: VS TU MEJOR MARCA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272517
+    m_Localized: CONTRARRELOJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272518
+    m_Localized: Mejor marca {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272519
+    m_Localized: Parciales en cada vuelta, sprint, puerto y cada 5 km
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272520
+    m_Localized: "Parcial {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272521
+    m_Localized: vuelta {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272522
+    m_Localized: km {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272523
+    m_Localized: Contrarreloj
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2502432617951232
+    m_Localized: VALLES DEL NORTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2502432672477184
+    m_Localized: Valles del Norte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196166553600
+    m_Localized: "<b>Bici</b>  \xB7  {0}  \xB7  {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074690
+    m_Localized: Zycle Oficial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074689
+    m_Localized: Bici 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074688
+    m_Localized: Bici 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079555
+    m_Localized: Endurance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079556
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079557
+    m_Localized: Contrarreloj
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079558
+    m_Localized: Gravel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079559
+    m_Localized: BTT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079560
+    m_Localized: "Cl\xE1sica de acero"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987780
+    m_Localized: Albufera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987781
+    m_Localized: Calderona
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987782
+    m_Localized: Alta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987783
+    m_Localized: Pirineo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987784
+    m_Localized: Costa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987785
+    m_Localized: "Vel\xF3dromo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987786
+    m_Localized: Levante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987787
+    m_Localized: Meseta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987788
+    m_Localized: Polder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987789
+    m_Localized: "Atl\xE1ntico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987790
+    m_Localized: Sierra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987791
+    m_Localized: Soto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987792
+    m_Localized: "R\xEDu Mayor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987793
+    m_Localized: Brisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987794
+    m_Localized: Escarcha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987795
+    m_Localized: Negro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987796
+    m_Localized: Azul marino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987797
+    m_Localized: Gris marengo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987798
+    m_Localized: Blanco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987799
+    m_Localized: Rojo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987800
+    m_Localized: Color del maillot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987801
+    m_Localized: Media, lisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987802
+    m_Localized: Media, raya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987803
+    m_Localized: Media, maillot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987804
+    m_Localized: Baja, lisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987805
+    m_Localized: Baja, raya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987806
+    m_Localized: Baja, maillot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987807
+    m_Localized: Alta, lisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987808
+    m_Localized: Alta, raya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987809
+    m_Localized: Alta, maillot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987810
+    m_Localized: Blancas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987811
+    m_Localized: Negras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987812
+    m_Localized: Rojas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987813
+    m_Localized: Grises
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987814
+    m_Localized: "Fl\xFAor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987815
+    m_Localized: Azules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298439520256
+    m_Localized: Bici 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987817
+    m_Localized: Dedo completo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987818
+    m_Localized: Sin guantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987819
+    m_Localized: Carretera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987820
+    m_Localized: Escalador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987821
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987822
+    m_Localized: CRI cola larga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987823
+    m_Localized: CRI cola corta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987824
+    m_Localized: Trail con visera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987825
+    m_Localized: Gravel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987826
+    m_Localized: Chichonera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987827
+    m_Localized: Sin casco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987828
+    m_Localized: Envolvente negra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987829
+    m_Localized: Envolvente espejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987830
+    m_Localized: Pantalla roja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987831
+    m_Localized: Pantalla clara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987832
+    m_Localized: Media montura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987833
+    m_Localized: Redondas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182080
+    m_Localized: Sin gafas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182081
+    m_Localized: Sin gorra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182082
+    m_Localized: Zycle roja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182083
+    m_Localized: Blanca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182084
+    m_Localized: Color del maillot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182085
+    m_Localized: Corto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182086
+    m_Localized: Rapado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182087
+    m_Localized: Rizado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182088
+    m_Localized: Raya al lado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182089
+    m_Localized: "Tup\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182090
+    m_Localized: Calvo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182091
+    m_Localized: "Mo\xF1o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182092
+    m_Localized: Coleta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182093
+    m_Localized: Trenza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182094
+    m_Localized: Largo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182095
+    m_Localized: Cara 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182096
+    m_Localized: Cara 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182097
+    m_Localized: Cara 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182098
+    m_Localized: Cara 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182099
+    m_Localized: Cara 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182100
+    m_Localized: Cara 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182101
+    m_Localized: Perfil bajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182102
+    m_Localized: 50 mm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182103
+    m_Localized: 80 mm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182104
+    m_Localized: Lenticular
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182105
+    m_Localized: Slick 25
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182106
+    m_Localized: Slick 28
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182107
+    m_Localized: Semislick 32
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182108
+    m_Localized: Gravel 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182109
+    m_Localized: Tacos 2,2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182110
+    m_Localized: ALEATORIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182111
+    m_Localized: RESTABLECER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182112
+    m_Localized: LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182113
+    m_Localized: "Mant\xE9n pulsado un ajuste para renombrarlo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182114
+    m_Localized: Nombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182115
+    m_Localized: "Equipaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182116
+    m_Localized: Cuerpo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182117
+    m_Localized: Cabeza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182118
+    m_Localized: Bici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182119
+    m_Localized: Ruedas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182120
+    m_Localized: "Neum\xE1ticos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182121
+    m_Localized: Extras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182122
+    m_Localized: "21 maillots, 6 culotes, calcetines de 3 alturas, 6 zapatillas,
+      guantes. Solo est\xE9tica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182123
+    m_Localized: "Da forma al avatar y a tu aerodin\xE1mica. Sexo, altura y peso
+      son de tu perfil y valen para todos los ajustes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182124
+    m_Localized: Cascos, gafas, gorras, pelo y caras. Los cascos aero y de CRI reducen
+      la resistencia un 2 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182125
+    m_Localized: "El cuadro fija la posici\xF3n, el peso de la bici y los neum\xE1ticos
+      posibles. Una bici de CRI no aprovecha el rebufo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182126
+    m_Localized: "Las ruedas de perfil alto reducen algo la resistencia y pesan un
+      poco m\xE1s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182127
+    m_Localized: "El neum\xE1tico fija la resistencia a la rodadura en cada firme.
+      Los que tu cuadro no admite salen en gris."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182128
+    m_Localized: "Solo est\xE9tica. El ciclocomputador y los dorsales llegar\xE1n
+      m\xE1s adelante."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182129
+    m_Localized: Maillots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182130
+    m_Localized: Culotes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182131
+    m_Localized: Calcetines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182132
+    m_Localized: Zapatillas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182133
+    m_Localized: Guantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182134
+    m_Localized: Cascos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182135
+    m_Localized: Gafas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182136
+    m_Localized: Gorras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182137
+    m_Localized: Pelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182138
+    m_Localized: Cara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948703090667520
+    m_Localized: ML
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948703057113088
+    m_Localized: MC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182141
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376384
+    m_Localized: Chaleco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376385
+    m_Localized: Sexo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376386
+    m_Localized: Mujer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376387
+    m_Localized: Hombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376388
+    m_Localized: Altura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376389
+    m_Localized: Peso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376390
+    m_Localized: "Complexi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376391
+    m_Localized: Delgada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376392
+    m_Localized: "Atl\xE9tica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376393
+    m_Localized: Robusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376394
+    m_Localized: Tono de piel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376395
+    m_Localized: Color
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376396
+    m_Localized: Bidones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376397
+    m_Localized: Ninguno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376398
+    m_Localized: Uno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376399
+    m_Localized: Dos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376400
+    m_Localized: FRONTAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376401
+    m_Localized: LATERAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376402
+    m_Localized: TRASERA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376403
+    m_Localized: DETALLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376404
+    m_Localized: BICI ENTERA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376405
+    m_Localized: "GIRO AUTO S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376406
+    m_Localized: GIRO AUTO NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376407
+    m_Localized: "Arrastra para girar \xB7 rueda o pellizca para acercar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376408
+    m_Localized: "{0} \xB7 {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376409
+    m_Localized: '{0} / {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376410
+    m_Localized: Rendimiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681287
+    m_Localized: SIN REBUFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681286
+    m_Localized: "CdA {0} m\xB2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681285
+    m_Localized: "Aerodin\xE1mica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681284
+    m_Localized: '{0} en total'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681283
+    m_Localized: Ligereza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681282
+    m_Localized: '{0} al {1} %'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681281
+    m_Localized: Escalada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681280
+    m_Localized: '{0} a {1} W'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720681738240
+    m_Localized: Velocidad en llano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376420
+    m_Localized: "Cada barra va de la bici m\xE1s lenta a la m\xE1s r\xE1pida que
+      puedes montar en el Garaje con tu peso y altura. Equipaci\xF3n, pelo, gafas
+      y extras son est\xE9ticos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376421
+    m_Localized: "CdA {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376422
+    m_Localized: "Sin rebufo \xB7 CdA {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376423
+    m_Localized: "Aero {0} \xB7 +{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376424
+    m_Localized: Referencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376425
+    m_Localized: "Asfalto {0} \xB7 tierra {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376426
+    m_Localized: Aero {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376427
+    m_Localized: No en este cuadro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376428
+    m_Localized: Ocultas por la visera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376429
+    m_Localized: 'Cambiado para el cuadro: {0}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833146146816
+    m_Localized: "MAPA: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833196478464
+    m_Localized: 'MAPA: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833196478465
+    m_Localized: N
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257344
+    m_Localized: ZYCLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257345
+    m_Localized: "ID \u2026{0} \xB7 no es un dispositivo Zycle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257346
+    m_Localized: "ID \u2026{0} \xB7 sin servicio Fitness Machine"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257347
+    m_Localized: sin cambio virtual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257348
+    m_Localized: Sin cambio virtual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644831559680
+    m_Localized: "MODO PRUEBA: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891328
+    m_Localized: 'MODO PRUEBA: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891329
+    m_Localized: HERRAMIENTAS DE PRUEBA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302018
+    m_Localized: IMPULSO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302017
+    m_Localized: LASTRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891332
+    m_Localized: DRS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302016
+    m_Localized: REBUFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893911611928576
+    m_Localized: LIGERO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891335
+    m_Localized: USAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891336
+    m_Localized: "\u22121 KM"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891337
+    m_Localized: +1 KM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891338
+    m_Localized: SUBIDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891339
+    m_Localized: BAJADA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891340
+    m_Localized: IR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891341
+    m_Localized: "{0} km  \xB7  {1} %  \xB7  {2} m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891342
+    m_Localized: sin turbos en esta ruta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891343
+    m_Localized: no hay subida delante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891344
+    m_Localized: no hay bajada delante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891345
+    m_Localized: recibes {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891346
+    m_Localized: PRUEBA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5032635948888064
+    m_Localized: "{0} \xB7 hora dorada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5032635990831104
+    m_Localized: '{0} a la hora dorada te espera. Empareja tu dispositivo Zycle.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5719550327025664
+    m_Localized: "FPS: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5719550373163008
+    m_Localized: 'FPS: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5756092315627520
+    m_Localized: Construyendo el mundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413385
+    m_Localized: "\xBFHas probado a cambiar el tipo de perfil de la rueda? Te permite
+      mejorar la resistencia aerodin\xE1mica a cambio de aumentar ligeramente el
+      peso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413386
+    m_Localized: "\xBFQuieres un extra de velocidad? Equ\xEDpate un casco Aero o
+      contrarreloj individual (CRI) y tendr\xE1s menor resistencia al aire."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413387
+    m_Localized: "Rueda pegado a otro ciclista para ahorrar energ\xEDa: el panel
+      de ciclistas cercanos te indica cu\xE1ndo vas a rebufo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413388
+    m_Localized: "La bici de contrarreloj es la m\xE1s r\xE1pida en solitario, pero
+      no aprovecha el rebufo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413389
+    m_Localized: "Tu peso cuenta en las subidas: mantenlo al d\xEDa en tu perfil."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413390
+    m_Localized: Indica tu FTP en tu perfil para que las zonas de potencia y los
+      entrenamientos se ajusten a ti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413391
+    m_Localized: "\xBFNo conoces tu FTP? En Entrenamientos tienes un test de FTP
+      y un test en rampa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413392
+    m_Localized: "Toca CAM durante la ruta para cambiar entre las c\xE1maras trasera,
+      dron y manillar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413393
+    m_Localized: "\xBFDemasiados datos o muy pocos? Elige M\xEDnimo, Est\xE1ndar
+      o Detallado en Ajustes o en el men\xFA de pausa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413394
+    m_Localized: "\xBFPrefieres una pantalla m\xE1s despejada? Puedes desactivar
+      el minimapa en Ajustes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413395
+    m_Localized: "En un cruce, toca el camino que quieras; si no, seguir\xE1s el
+      marcado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413396
+    m_Localized: En una ruta o una contrarreloj, activa Contra mi mejor marca y persigue
+      a tu propio fantasma.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413397
+    m_Localized: "Las subidas y los sprints son tramos cronometrados: tus mejores
+      marcas se guardan para la pr\xF3xima vez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413398
+    m_Localized: 'Hasta cuatro ciclistas pueden compartir una pantalla: prueba Pantalla
+      dividida en el inicio.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413399
+    m_Localized: "En una carrera con turbos, cada arco te da uno. Ligero te quita
+      peso: gu\xE1rdalo para una subida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413400
+    m_Localized: "El DRS reduce tu resistencia al aire durante 15 segundos: \xFAsalo
+      en el llano."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413401
+    m_Localized: "El Rebufo solo ayuda a rueda: \xFAsalo cuando vayas detr\xE1s de
+      otro ciclista."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413402
+    m_Localized: "El Lastre te hace m\xE1s pesado en la bajada, as\xED que bajas
+      m\xE1s r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413403
+    m_Localized: "En modo ERG el entrenamiento ajusta la resistencia por ti: t\xFA
+      solo sigue pedaleando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413404
+    m_Localized: Crea tu propio entrenamiento, bloque a bloque, con el editor de
+      entrenamientos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413405
+    m_Localized: "\xBFTienes archivos de entrenamiento .zwo? Imp\xF3rtalos desde
+      Entrenamientos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413406
+    m_Localized: Cada ruta se guarda como archivo FIT que puedes subir a Strava o
+      intervals.icu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413407
+    m_Localized: Sal con una liebre para mantener un esfuerzo constante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413408
+    m_Localized: Si dejas de pedalear, tu tiempo en movimiento se detiene; vuelve
+      a pedalear para seguir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413409
+    m_Localized: Empareja una banda de pulso en Dispositivos para ver tus pulsaciones
+      mientras pedaleas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413410
+    m_Localized: "Los neum\xE1ticos importan: cada uno rueda distinto sobre asfalto,
+      adoqu\xEDn y tierra."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413411
+    m_Localized: "A\xF1ade tus rutas: los archivos GPX que copies en la carpeta de
+      rutas personalizadas aparecen en Personalizadas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413412
+    m_Localized: "El Garaje guarda varios ajustes: mant\xE9n pulsado uno para renombrarlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329791975424
+    m_Localized: Bluetooth desactivado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695680
+    m_Localized: Esperando el permiso de Bluetooth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695681
+    m_Localized: Permiso de Bluetooth denegado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695682
+    m_Localized: "Ubicaci\xF3n desactivada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695683
+    m_Localized: "Fall\xF3 la b\xFAsqueda Bluetooth"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695684
+    m_Localized: "B\xFAsqueda reiniciada \xB7 {0} cerca"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695685
+    m_Localized: "Fall\xF3 la b\xFAsqueda Bluetooth \xB7 reintentando"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695686
+    m_Localized: "Volver\xE1 a buscar en {0} s \xB7 Android permite 5 b\xFAsquedas
+      cada 30 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695687
+    m_Localized: "Android ha pausado la b\xFAsqueda un momento \xB7 reintentando"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695688
+    m_Localized: "A\xFAn no se oye nada \xB7 si sigue vac\xEDo, activa la ubicaci\xF3n
+      (algunas tabletas la necesitan)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695689
+    m_Localized: "Esperando para volver a buscar\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695690
+    m_Localized: "B\xFAsqueda reiniciada\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585674
+    m_Localized: 'No se ha podido guardar: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585675
+    m_Localized: 'No se ha podido compartir: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585676
+    m_Localized: 'No se han podido abrir los archivos: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585677
+    m_Localized: 'No importados: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585678
+    m_Localized: '{0} no es un archivo .zwo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585679
+    m_Localized: Guardar una copia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585680
+    m_Localized: Imagen PNG (*.png)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585681
+    m_Localized: Actividad FIT (*.fit)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585682
+    m_Localized: Compartir con
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585683
+    m_Localized: GUARDAR lo deja en {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585684
+    m_Localized: GUARDAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585685
+    m_Localized: COMPARTIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585686
+    m_Localized: RESUMEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585687
+    m_Localized: "GR\xC1FICA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585688
+    m_Localized: TIEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585689
+    m_Localized: DISTANCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585690
+    m_Localized: "POTENCIA  \xB7  media {0} W  \xB7  m\xE1x. {1} W"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585691
+    m_Localized: "CADENCIA  \xB7  media {0} rpm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585692
+    m_Localized: "PULSO  \xB7  media {0} ppm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585693
+    m_Localized: "Sombreado: el perfil de la subida  \xB7  discontinua: potencia
+      media  \xB7  bandas claras: vueltas o intervalos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585694
+    m_Localized: "No se ha podido leer el archivo FIT de esta salida, as\xED que
+      no hay gr\xE1fica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585695
+    m_Localized: REINTENTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585696
+    m_Localized: CONECTADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585697
+    m_Localized: "Conectando\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585698
+    m_Localized: "Conectando\u2026 intento {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585699
+    m_Localized: "No se pudo conectar. Enci\xE9ndelo y vuelve a intentarlo."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

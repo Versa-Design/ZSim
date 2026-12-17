@@ -1,0 +1,30 @@
+{
+    "name": "ZSim.Unity.Tests.Editor",
+    "rootNamespace": "ZSim.Unity.Tests.Editor",
+    "references": [
+        "ZSim.Core",
+        "ZSim.Unity.Runtime",
+        "ZSim.Unity.Editor",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.Localization",
+        "Unity.Localization.Editor",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

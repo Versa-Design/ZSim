@@ -1,0 +1,804 @@
+{
+  "version": 1,
+  "palettes": {
+    "skin": [
+      "#F5D6C6",
+      "#EDC1A4",
+      "#E0AC88",
+      "#C98E66",
+      "#A8714D",
+      "#8A5A3C",
+      "#6A422B",
+      "#4A2E1F"
+    ],
+    "hair": [
+      "#1C1410",
+      "#3B2417",
+      "#6A4127",
+      "#9A6A3E",
+      "#D8B26E",
+      "#A8432A",
+      "#8C8C8C",
+      "#E5E2DA"
+    ],
+    "frame": [
+      "#C8102E",
+      "#15161A",
+      "#F3F4F6",
+      "#3B82F6",
+      "#22C55E",
+      "#EAB308"
+    ]
+  },
+  "items": [
+    {
+      "id": "zycle_official",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "print": "KitZycleOfficial",
+      "colours": [
+        "#F7F7F7",
+        "#C8102E",
+        "#C8102E"
+      ]
+    },
+    {
+      "id": "zycle_red",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "plain",
+      "colours": [
+        "#C8102E",
+        "#0B0B0D",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "zycle_white",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "collar",
+      "colours": [
+        "#F3F4F6",
+        "#C8102E",
+        "#0B0B0D"
+      ]
+    },
+    {
+      "id": "zycle_black",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "sash",
+      "colours": [
+        "#15161A",
+        "#C8102E",
+        "#F3F4F6"
+      ]
+    },
+    {
+      "id": "zycle_aero",
+      "category": "jersey",
+      "cut": "aero",
+      "pattern": "yoke",
+      "colours": [
+        "#C8102E",
+        "#0B0B0D",
+        "#F3F4F6"
+      ]
+    },
+    {
+      "id": "azahar_orange",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "hoops",
+      "colours": [
+        "#F97316",
+        "#FFFFFF",
+        "#F97316"
+      ]
+    },
+    {
+      "id": "albufera_teal",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "fade",
+      "colours": [
+        "#0E9AA7",
+        "#0B3C49",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "calderona_green",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "chevron",
+      "colours": [
+        "#1F7A3A",
+        "#E8E3C8",
+        "#1F7A3A"
+      ]
+    },
+    {
+      "id": "alta_blue",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "block",
+      "colours": [
+        "#1E5BCC",
+        "#0B1B3A",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "pirineo_white",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "panels",
+      "colours": [
+        "#DCE6F5",
+        "#5B7BA8",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "costa_yellow",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "sash",
+      "colours": [
+        "#FACC15",
+        "#0B0B0D",
+        "#FACC15"
+      ]
+    },
+    {
+      "id": "velodromo_black",
+      "category": "jersey",
+      "cut": "aero",
+      "pattern": "pinstripe",
+      "colours": [
+        "#111216",
+        "#6B7280",
+        "#111216"
+      ]
+    },
+    {
+      "id": "levante_purple",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "chevron",
+      "colours": [
+        "#7E3AA8",
+        "#F5D0FE",
+        "#7E3AA8"
+      ]
+    },
+    {
+      "id": "meseta_ochre",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "block",
+      "colours": [
+        "#C9952F",
+        "#5A3A12",
+        "#F3E3B5"
+      ]
+    },
+    {
+      "id": "polder_teal",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "hoops",
+      "colours": [
+        "#14707E",
+        "#E2E8F0",
+        "#14707E"
+      ]
+    },
+    {
+      "id": "atlantico_green",
+      "category": "jersey",
+      "cut": "aero",
+      "pattern": "panels",
+      "colours": [
+        "#2FB872",
+        "#0B3B2A",
+        "#E8FFF2"
+      ]
+    },
+    {
+      "id": "sierra_grey",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "yoke",
+      "colours": [
+        "#6B7280",
+        "#1F2937",
+        "#E5E7EB"
+      ]
+    },
+    {
+      "id": "soto_red",
+      "category": "jersey",
+      "cut": "shortSleeve",
+      "pattern": "collar",
+      "colours": [
+        "#9F1D20",
+        "#E8DCC4",
+        "#3F5A2A"
+      ]
+    },
+    {
+      "id": "riu_blue",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "fade",
+      "colours": [
+        "#2B5D8A",
+        "#9CC7E8",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "brisa_gilet",
+      "category": "jersey",
+      "cut": "gilet",
+      "pattern": "panels",
+      "colours": [
+        "#E5E7EB",
+        "#94A3B8",
+        "#E5E7EB"
+      ]
+    },
+    {
+      "id": "escarcha_navy",
+      "category": "jersey",
+      "cut": "longSleeve",
+      "pattern": "pinstripe",
+      "colours": [
+        "#0F172A",
+        "#60A5FA",
+        "#0F172A"
+      ]
+    },
+    {
+      "id": "bib_black",
+      "category": "bib",
+      "colours": [
+        "#111216"
+      ]
+    },
+    {
+      "id": "bib_navy",
+      "category": "bib",
+      "colours": [
+        "#1B2A4A"
+      ]
+    },
+    {
+      "id": "bib_charcoal",
+      "category": "bib",
+      "colours": [
+        "#3A3D44"
+      ]
+    },
+    {
+      "id": "bib_white",
+      "category": "bib",
+      "colours": [
+        "#F3F4F6"
+      ]
+    },
+    {
+      "id": "bib_red",
+      "category": "bib",
+      "colours": [
+        "#C8102E"
+      ]
+    },
+    {
+      "id": "bib_kit",
+      "category": "bib",
+      "variant": "kit"
+    },
+    {
+      "id": "socks_mid_plain",
+      "category": "socks",
+      "pattern": "plain",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "mid"
+    },
+    {
+      "id": "socks_mid_stripe",
+      "category": "socks",
+      "pattern": "stripe",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "mid"
+    },
+    {
+      "id": "socks_mid_kit",
+      "category": "socks",
+      "pattern": "kit",
+      "variant": "mid"
+    },
+    {
+      "id": "socks_low_plain",
+      "category": "socks",
+      "pattern": "plain",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "low"
+    },
+    {
+      "id": "socks_low_stripe",
+      "category": "socks",
+      "pattern": "stripe",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "low"
+    },
+    {
+      "id": "socks_low_kit",
+      "category": "socks",
+      "pattern": "kit",
+      "variant": "low"
+    },
+    {
+      "id": "socks_high_plain",
+      "category": "socks",
+      "pattern": "plain",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "high"
+    },
+    {
+      "id": "socks_high_stripe",
+      "category": "socks",
+      "pattern": "stripe",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "high"
+    },
+    {
+      "id": "socks_high_kit",
+      "category": "socks",
+      "pattern": "kit",
+      "variant": "high"
+    },
+    {
+      "id": "shoes_white",
+      "category": "shoes",
+      "colours": [
+        "#F3F4F6"
+      ]
+    },
+    {
+      "id": "shoes_black",
+      "category": "shoes",
+      "colours": [
+        "#111216"
+      ]
+    },
+    {
+      "id": "shoes_red",
+      "category": "shoes",
+      "colours": [
+        "#C8102E"
+      ]
+    },
+    {
+      "id": "shoes_grey",
+      "category": "shoes",
+      "colours": [
+        "#9CA3AF"
+      ]
+    },
+    {
+      "id": "shoes_fluo",
+      "category": "shoes",
+      "colours": [
+        "#D9F99D"
+      ]
+    },
+    {
+      "id": "shoes_blue",
+      "category": "shoes",
+      "colours": [
+        "#1E5BCC"
+      ]
+    },
+    {
+      "id": "gloves_full",
+      "category": "gloves",
+      "colours": [
+        "#111216"
+      ],
+      "variant": "full"
+    },
+    {
+      "id": "gloves_none",
+      "category": "gloves",
+      "variant": "none",
+      "none": true
+    },
+    {
+      "id": "helmet_road",
+      "category": "helmet",
+      "variant": "road"
+    },
+    {
+      "id": "helmet_climber",
+      "category": "helmet",
+      "variant": "climber"
+    },
+    {
+      "id": "helmet_aero",
+      "category": "helmet",
+      "variant": "aero_road",
+      "aeroHelmet": true
+    },
+    {
+      "id": "helmet_tt_long",
+      "category": "helmet",
+      "variant": "tt_long",
+      "aeroHelmet": true
+    },
+    {
+      "id": "helmet_tt_short",
+      "category": "helmet",
+      "variant": "tt_short",
+      "aeroHelmet": true
+    },
+    {
+      "id": "helmet_trail",
+      "category": "helmet",
+      "variant": "trail"
+    },
+    {
+      "id": "helmet_gravel",
+      "category": "helmet",
+      "variant": "gravel"
+    },
+    {
+      "id": "helmet_hairnet",
+      "category": "helmet",
+      "variant": "hairnet"
+    },
+    {
+      "id": "helmet_none",
+      "category": "helmet",
+      "variant": "none",
+      "none": true
+    },
+    {
+      "id": "glasses_wrap_black",
+      "category": "glasses",
+      "colours": [
+        "#111216"
+      ],
+      "variant": "wrap"
+    },
+    {
+      "id": "glasses_wrap_mirror",
+      "category": "glasses",
+      "colours": [
+        "#7DD3FC"
+      ],
+      "variant": "wrap"
+    },
+    {
+      "id": "glasses_shield_red",
+      "category": "glasses",
+      "colours": [
+        "#C8102E"
+      ],
+      "variant": "shield"
+    },
+    {
+      "id": "glasses_shield_clear",
+      "category": "glasses",
+      "colours": [
+        "#E5E7EB"
+      ],
+      "variant": "shield"
+    },
+    {
+      "id": "glasses_half_white",
+      "category": "glasses",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "half"
+    },
+    {
+      "id": "glasses_round",
+      "category": "glasses",
+      "colours": [
+        "#5A3A12"
+      ],
+      "variant": "round"
+    },
+    {
+      "id": "glasses_none",
+      "category": "glasses",
+      "variant": "none",
+      "none": true
+    },
+    {
+      "id": "cap_none",
+      "category": "cap",
+      "variant": "none",
+      "none": true
+    },
+    {
+      "id": "cap_zycle",
+      "category": "cap",
+      "colours": [
+        "#C8102E"
+      ],
+      "variant": "cotton"
+    },
+    {
+      "id": "cap_white",
+      "category": "cap",
+      "colours": [
+        "#F3F4F6"
+      ],
+      "variant": "cotton"
+    },
+    {
+      "id": "cap_kit",
+      "category": "cap",
+      "variant": "kit"
+    },
+    {
+      "id": "hair_crop",
+      "category": "hair",
+      "variant": "crop"
+    },
+    {
+      "id": "hair_buzz",
+      "category": "hair",
+      "variant": "buzz"
+    },
+    {
+      "id": "hair_curly",
+      "category": "hair",
+      "variant": "curly"
+    },
+    {
+      "id": "hair_side_part",
+      "category": "hair",
+      "variant": "side_part"
+    },
+    {
+      "id": "hair_quiff",
+      "category": "hair",
+      "variant": "quiff"
+    },
+    {
+      "id": "hair_bald",
+      "category": "hair",
+      "variant": "bald"
+    },
+    {
+      "id": "hair_bun",
+      "category": "hair",
+      "variant": "bun"
+    },
+    {
+      "id": "hair_ponytail",
+      "category": "hair",
+      "variant": "ponytail"
+    },
+    {
+      "id": "hair_braid",
+      "category": "hair",
+      "variant": "braid"
+    },
+    {
+      "id": "hair_long",
+      "category": "hair",
+      "variant": "long"
+    },
+    {
+      "id": "face_1",
+      "category": "face",
+      "variant": "1"
+    },
+    {
+      "id": "face_2",
+      "category": "face",
+      "variant": "2"
+    },
+    {
+      "id": "face_3",
+      "category": "face",
+      "variant": "3"
+    },
+    {
+      "id": "face_4",
+      "category": "face",
+      "variant": "4"
+    },
+    {
+      "id": "face_5",
+      "category": "face",
+      "variant": "5"
+    },
+    {
+      "id": "face_6",
+      "category": "face",
+      "variant": "6"
+    },
+    {
+      "id": "frame_endurance",
+      "category": "frame",
+      "family": "endurance",
+      "position": "roadHoods",
+      "massKg": 8.0,
+      "allowedTyres": [
+        "tyre_slick28",
+        "tyre_slick25",
+        "tyre_semi32"
+      ],
+      "allowedWheels": [
+        "wheels_shallow",
+        "wheels_50",
+        "wheels_80",
+        "wheels_disc"
+      ]
+    },
+    {
+      "id": "frame_aero",
+      "category": "frame",
+      "family": "aero",
+      "position": "aeroRoad",
+      "massKg": 7.8,
+      "allowedTyres": [
+        "tyre_slick25",
+        "tyre_slick28",
+        "tyre_semi32"
+      ],
+      "allowedWheels": [
+        "wheels_shallow",
+        "wheels_50",
+        "wheels_80",
+        "wheels_disc"
+      ]
+    },
+    {
+      "id": "frame_tt",
+      "category": "frame",
+      "family": "timeTrial",
+      "position": "timeTrial",
+      "massKg": 8.8,
+      "allowedTyres": [
+        "tyre_slick25",
+        "tyre_slick28",
+        "tyre_semi32"
+      ],
+      "allowedWheels": [
+        "wheels_shallow",
+        "wheels_50",
+        "wheels_80",
+        "wheels_disc"
+      ]
+    },
+    {
+      "id": "frame_gravel",
+      "category": "frame",
+      "family": "gravel",
+      "position": "gravel",
+      "massKg": 9.4,
+      "allowedTyres": [
+        "tyre_gravel40",
+        "tyre_semi32"
+      ],
+      "allowedWheels": [
+        "wheels_shallow",
+        "wheels_50"
+      ]
+    },
+    {
+      "id": "frame_mtb",
+      "category": "frame",
+      "family": "mountain",
+      "position": "mountain",
+      "massKg": 12.0,
+      "allowedTyres": [
+        "tyre_knobby",
+        "tyre_gravel40"
+      ],
+      "allowedWheels": [
+        "wheels_shallow"
+      ]
+    },
+    {
+      "id": "frame_classic",
+      "category": "frame",
+      "family": "classic",
+      "position": "roadHoods",
+      "massKg": 10.2,
+      "allowedTyres": [
+        "tyre_slick25",
+        "tyre_slick28",
+        "tyre_semi32"
+      ],
+      "allowedWheels": [
+        "wheels_shallow"
+      ]
+    },
+    {
+      "id": "wheels_shallow",
+      "category": "wheels",
+      "variant": "25",
+      "wheels": "standard"
+    },
+    {
+      "id": "wheels_50",
+      "category": "wheels",
+      "variant": "50",
+      "massKg": 0.2,
+      "wheels": "aero50mm"
+    },
+    {
+      "id": "wheels_80",
+      "category": "wheels",
+      "variant": "80",
+      "massKg": 0.2,
+      "wheels": "aero80mm"
+    },
+    {
+      "id": "wheels_disc",
+      "category": "wheels",
+      "variant": "disc",
+      "massKg": 0.4,
+      "wheels": "disc"
+    },
+    {
+      "id": "tyre_slick25",
+      "category": "tyres",
+      "variant": "slick",
+      "tyre": "road",
+      "widthMm": 25
+    },
+    {
+      "id": "tyre_slick28",
+      "category": "tyres",
+      "variant": "slick",
+      "tyre": "road",
+      "widthMm": 28
+    },
+    {
+      "id": "tyre_semi32",
+      "category": "tyres",
+      "variant": "semi_slick",
+      "tyre": "road",
+      "widthMm": 32
+    },
+    {
+      "id": "tyre_gravel40",
+      "category": "tyres",
+      "variant": "gravel",
+      "tyre": "gravel",
+      "widthMm": 40
+    },
+    {
+      "id": "tyre_knobby",
+      "category": "tyres",
+      "variant": "knobby",
+      "tyre": "gravel",
+      "widthMm": 56
+    }
+  ]
+}

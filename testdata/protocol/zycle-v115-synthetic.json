@@ -1,0 +1,110 @@
+{
+  "title": "Zycle Command synthetic test vectors: masses",
+  "applies_to": "Bikes whose firmware has Set Masses and Get Masses (0x3008 / 0x3009). Older firmware answers CA.",
+  "source": "Synthetic frames written by the ZSim authors. Not captured from a bike.",
+  "byte_order": "Writes: command big-endian, then the parameters; masses are big-endian u16 in 0.01 kg. Answers: payload from octet 0, no command echo, zero-padded to 28 octets.",
+  "hex_format": "Space-separated octets in transmission order.",
+  "vectors": [
+    {
+      "id": "zycle_command_get_masses_write",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "write (without response)",
+      "hex": "30 09",
+      "length": 2,
+      "decoded": {
+        "command": "0x3009 Get masses"
+      }
+    },
+    {
+      "id": "zycle_command_set_masses_write",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "write (without response)",
+      "hex": "30 08 20 3A 03 20",
+      "length": 6,
+      "decoded": {
+        "command": "0x3008 Set masses",
+        "rider_mass_centikg": 8250,
+        "bike_mass_centikg": 800
+      },
+      "note": "Rider 82.50 kg (8250 = 0x203A), bike 8.00 kg (800 = 0x0320): the split-screen bike mass."
+    },
+    {
+      "id": "zycle_command_set_masses_keep_bike_write",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "write (without response)",
+      "hex": "30 08 1D 4C FF FF",
+      "length": 6,
+      "decoded": {
+        "command": "0x3008 Set masses",
+        "rider_mass_centikg": 7500,
+        "bike_mass_centikg": 65535
+      },
+      "note": "0xFFFF keeps the bike mass as it is; the rider becomes 75.00 kg."
+    },
+    {
+      "id": "zycle_command_masses_after_set_notification",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "20 3A 03 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "length": 28,
+      "decoded": {
+        "request": "0x3008 Set masses",
+        "rider_mass_kg": 82.5,
+        "bike_mass_kg": 8.0
+      },
+      "note": "A Set masses is answered like Get masses, with the masses in use."
+    },
+    {
+      "id": "zycle_command_masses_default_notification",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "1D 4C 03 E8 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "length": 28,
+      "decoded": {
+        "request": "0x3009 Get masses",
+        "rider_mass_kg": 75.0,
+        "bike_mass_kg": 10.0
+      },
+      "note": "The masses after power-up: 75.00 + 10.00 kg (not persisted)."
+    },
+    {
+      "id": "zycle_command_masses_rider_not_applied_notification",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "1D 4C 03 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "length": 28,
+      "decoded": {
+        "request": "0x3008 Set masses",
+        "rider_mass_kg": 75.0,
+        "bike_mass_kg": 8.0
+      },
+      "note": "Answer to 130.00 + 8.00 kg: the rider is outside 40-120 kg and not applied, the bike is."
+    },
+    {
+      "id": "zycle_command_set_masses_invalid_notification",
+      "service": "Zycle (db6dba4b-a18d-44ae-90f1-38d01dec8f51)",
+      "characteristic": "Command",
+      "uuid": "db6d0005-a18d-44ae-90f1-38d01dec8f51",
+      "direction": "notification",
+      "hex": "CA 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "length": 28,
+      "decoded": {
+        "request": "0x3008 Set masses",
+        "invalid_command": true
+      },
+      "note": "A firmware without the masses commands answers CA followed by zeros."
+    }
+  ]
+}

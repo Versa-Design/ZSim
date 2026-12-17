@@ -1,0 +1,1350 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Content_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 06dad2c2c89e2e346b90129c01746178, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 281309184
+    m_Localized: "Iniciaci\xF3n al tempo 30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086400
+    m_Localized: "\xA1Hola! Seis minutos suaves para calentar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086401
+    m_Localized: 'Primer esfuerzo de tempo: 4 minutos al 85 % del FTP. Duro pero
+      llevadero.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086402
+    m_Localized: Suave durante 2 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086403
+    m_Localized: "Segundo esfuerzo. Mant\xE9n una cadencia fluida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086404
+    m_Localized: Recupera.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086405
+    m_Localized: "El \xFAltimo. Cuatro minutos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086406
+    m_Localized: Hecho. Pedalea suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086407
+    m_Localized: "Vuelta a la calma. \xA1Bien rodado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086408
+    m_Localized: "Una primera sesi\xF3n corta: tres esfuerzos de tempo de 4 minutos
+      al 85 % del FTP con 2 minutos suaves entre ellos. Una buena forma de conocer
+      el modo ERG."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086409
+    m_Localized: TEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086410
+    m_Localized: PRINCIPIANTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086411
+    m_Localized: "Pir\xE1mide 40"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086412
+    m_Localized: "Calienta. La pir\xE1mide sube en escalones de 3 minutos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086413
+    m_Localized: "Escal\xF3n 1: 75 %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086414
+    m_Localized: "Escal\xF3n 2: 85 %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086415
+    m_Localized: "Escal\xF3n 3: 95 %. Respira con calma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086416
+    m_Localized: 'La cima: 105 % durante 3 minutos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086417
+    m_Localized: Queda un minuto en la cima.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086418
+    m_Localized: Cima superada. Bajamos al 95 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086419
+    m_Localized: "\xDAltimo escal\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086420
+    m_Localized: "Pir\xE1mide completada. Vuelta a la calma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086421
+    m_Localized: "Sube y baja una pir\xE1mide de escalones de 3 minutos del 75 %
+      al 105 % del FTP y vuelta. Desarrolla la resistencia en tempo y umbral sin
+      esfuerzos largos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086422
+    m_Localized: "PIR\xC1MIDE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086423
+    m_Localized: UMBRAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086424
+    m_Localized: Resistencia 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086425
+    m_Localized: "\xA1Hola! Pedalea suave y deja que las piernas se calienten."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086426
+    m_Localized: "Resistencia: 65 % del FTP. Deber\xEDas poder mantener una conversaci\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086427
+    m_Localized: "Mitad del camino. Bebe y mant\xE9n una cadencia fluida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086428
+    m_Localized: Vuelta a la calma. Pedalea suave hasta que acabe el tiempo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086429
+    m_Localized: "Una hora de rodaje constante de resistencia al 65 % del FTP, zona
+      2. Ritmo de conversaci\xF3n: si no puedes hablar, afloja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086430
+    m_Localized: RESISTENCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086431
+    m_Localized: ZONA2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086432
+    m_Localized: Sweet Spot 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086433
+    m_Localized: Calienta poco a poco. Vienen dos bloques largos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086434
+    m_Localized: 'Primer bloque de sweet spot: 20 minutos al 90 % del FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086435
+    m_Localized: "Mitad del primer bloque. Mant\xE9n la fluidez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086436
+    m_Localized: Recupera durante 5 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086437
+    m_Localized: 'Segundo bloque: 20 minutos al 90 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086438
+    m_Localized: Mitad del camino. Quedan diez minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086439
+    m_Localized: "\xA1Muy bien! Recupera."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086440
+    m_Localized: Dos bloques de 20 minutos al 90 % del FTP con 5 minutos entre ellos.
+      El sweet spot desarrolla la potencia sostenida con menos desgaste que el trabajo
+      de umbral.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086441
+    m_Localized: SWEET SPOT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086442
+    m_Localized: INTERVALOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086443
+    m_Localized: Umbral 3x10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086444
+    m_Localized: 'Umbral: 10 minutos al 100 % del FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086445
+    m_Localized: Segundo intervalo. Mismo esfuerzo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086446
+    m_Localized: "\xDAltimo intervalo. \xA1Que se note!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086447
+    m_Localized: "Tres esfuerzos de 10 minutos a tu FTP con 5 minutos de recuperaci\xF3n
+      entre ellos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086448
+    m_Localized: "VO2 m\xE1x 5x3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086449
+    m_Localized: "VO2 m\xE1x: cinco veces 3 minutos al 115 % del FTP. Respira."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086450
+    m_Localized: "El \xFAltimo. Vac\xEDa el dep\xF3sito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086451
+    m_Localized: Cinco esfuerzos de 3 minutos al 115 % del FTP, cada uno seguido
+      de 3 minutos de pedaleo suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086452
+    m_Localized: "VO2 M\xC1X"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086453
+    m_Localized: "Primer sprint en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086454
+    m_Localized: "\xA1Sprint! Todo lo que tengas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086455
+    m_Localized: Recupera y respira.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086456
+    m_Localized: Sprints 6x15s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086457
+    m_Localized: 'Seis sprints a tope de 15 segundos, cada uno seguido de casi 5
+      minutos de pedaleo suave. Los sprints no tienen objetivo de potencia: ve tan
+      fuerte como puedas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086458
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086459
+    m_Localized: "Recuperaci\xF3n 45"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086460
+    m_Localized: "Rodaje de recuperaci\xF3n: muy suave, 50 % del FTP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086461
+    m_Localized: Mitad del camino. Relajado, sin apretar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086462
+    m_Localized: "Un rodaje suave de 45 minutos a la mitad del FTP para soltar las
+      piernas entre d\xEDas duros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086463
+    m_Localized: "RECUPERACI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086464
+    m_Localized: 'Por debajo: 92 % del FTP.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086465
+    m_Localized: 'Por encima: 105 %. Aguanta.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086466
+    m_Localized: Over-Unders 3x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086467
+    m_Localized: "Tres series de 12 minutos alternando 2 minutos justo por debajo
+      del FTP (92 %) con 1 minuto justo por encima (105 %), con 5 minutos de recuperaci\xF3n
+      entre series. Ense\xF1a a las piernas a eliminar lactato mientras ruedas en
+      el umbral."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086468
+    m_Localized: OVER-UNDERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086469
+    m_Localized: "Test de rampa. Tras este calentamiento, el objetivo sube 20 W cada
+      minuto desde 100 W. Mant\xE9n la cadencia alta y pedalea hasta que no puedas
+      sostener el objetivo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086470
+    m_Localized: Vuelta a la calma. Pedalea suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086471
+    m_Localized: Test de rampa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086472
+    m_Localized: "El test de rampa: tras 5 minutos de calentamiento, 100 W durante
+      un minuto y luego 20 W m\xE1s cada minuto hasta que no puedas seguir. Tu FTP
+      es el 75 % de tu mejor potencia en un minuto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086473
+    m_Localized: FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086474
+    m_Localized: TEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086475
+    m_Localized: Test de FTP 20 min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086476
+    m_Localized: "Test de FTP. Primero calienta; el esfuerzo de 20 minutos llega
+      despu\xE9s de las activaciones."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086477
+    m_Localized: "Tres minutos de pedaleo r\xE1pido a 100 rpm o m\xE1s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086478
+    m_Localized: Pedaleo suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086479
+    m_Localized: "Cinco minutos a tope para vaciar el dep\xF3sito anaer\xF3bico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086480
+    m_Localized: Queda un minuto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086481
+    m_Localized: "Recupera durante 10 minutos. Bebe y rel\xE1jate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086482
+    m_Localized: El test empieza en un minuto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086483
+    m_Localized: 'Empieza el test: rueda tan fuerte como puedas sostener durante
+      20 minutos. Sal controlado y acaba fuerte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086484
+    m_Localized: Cinco minutos hechos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086485
+    m_Localized: Mitad del camino.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086486
+    m_Localized: Quedan cinco minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086487
+    m_Localized: "Un minuto. \xA1Dalo todo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086488
+    m_Localized: 'Hecho. Vuelta a la calma: deja que las piernas se suelten.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086489
+    m_Localized: "El test de FTP de 20 minutos: calentamiento, activaciones, un esfuerzo
+      de 5 minutos para quitar la chispa, 10 minutos de recuperaci\xF3n y luego 20
+      minutos tan fuerte como puedas sostener. Tu FTP es el 95 % de tu mejor potencia
+      media en 20 minutos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086490
+    m_Localized: Por libre 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086491
+    m_Localized: 'Por libre: sin objetivos. Rueda como quieras.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086492
+    m_Localized: "Una hora sin objetivos: la bici simula la carretera y t\xFA decides
+      el esfuerzo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086493
+    m_Localized: POR LIBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086494
+    m_Localized: "Sprint 2 en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086495
+    m_Localized: "Sprint 3 en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086496
+    m_Localized: "Sprint 4 en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086497
+    m_Localized: "Sprint 5 en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086498
+    m_Localized: "Sprint 6 en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086499
+    m_Localized: "Escal\xF3n 1: 100 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086500
+    m_Localized: "Escal\xF3n 6: 200 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086501
+    m_Localized: "Escal\xF3n 11: 300 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086502
+    m_Localized: "Escal\xF3n 16: 400 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086503
+    m_Localized: "Escal\xF3n 21: 500 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086504
+    m_Localized: "Escal\xF3n 26: 600 W."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086505
+    m_Localized: "Entrenamiento sin t\xEDtulo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086506
+    m_Localized: "Ruta original de ZSim creada por Zycle: una carretera sint\xE9tica
+      sobre un perfil de altitud dise\xF1ado, no basada en ninguna carretera real."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086507
+    m_Localized: Circuito del Casco Antiguo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086508
+    m_Localized: "Un circuito de 15 km entre las manzanas de un casco antiguo ficticio:
+      rectas cortas, una curva en \xE1ngulo recto en casi cada cruce y seis repechos
+      cortos del 2 al 4 %. Se rueda vuelta tras vuelta, como un crit\xE9rium."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086509
+    m_Localized: Sprint del Casco Antiguo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239683
+    m_Localized: Vuelta a los Valles del Norte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086511
+    m_Localized: "27 km por un puerto alpino ficticio: 4 km de aproximaci\xF3n por
+      el valle, una subida de 12 km al 6-9 % (7,6 % de media) entre curvas de herradura,
+      una breve meseta en la cima a 1.620 m y un descenso de 9 km con m\xE1s herraduras
+      hasta el valle siguiente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239682
+    m_Localized: "Toda la Costa Mediterr\xE1nea en una salida: una vuelta al pueblo,
+      la Vuelta al Marjal y la Vuelta a la Serra, con los dos premios de monta\xF1a
+      y todos los sprints."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086513
+    m_Localized: Un circuito llano de 20 km junto al mar, con curvas largas y suaves
+      y dos repechos cortos sobre los cabos (600 m al 4 % y 500 m al 3,6 %), que
+      termina con un sprint junto al puerto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086514
+    m_Localized: Subida del Cap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086515
+    m_Localized: Subida del Faro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086516
+    m_Localized: Sprint del Puerto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086517
+    m_Localized: Alpe d'Huez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086518
+    m_Localized: "Alpe d'Huez desde Le Bourg-d'Oisans: 13,8 km al 8,1 % por 21 curvas
+      de herradura numeradas, m\xE1s duro en los tres primeros kil\xF3metros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086519
+    m_Localized: Col du Tourmalet (Sainte-Marie-de-Campan)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086520
+    m_Localized: "Col du Tourmalet desde Sainte-Marie-de-Campan, la vertiente este:
+      17,2 km al 7,4 %, suave hasta Gripp y despu\xE9s un 8-10 % constante pasando
+      por La Mongie hasta los 2.115 m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086521
+    m_Localized: "Mont Ventoux (B\xE9doin)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086522
+    m_Localized: "Mont Ventoux desde B\xE9doin: 21,5 km al 7,5 %, suave entre vi\xF1edos
+      hasta Saint-Est\xE8ve, en torno al 9 % por el bosque hasta Chalet Reynard y
+      despu\xE9s las laderas peladas hasta la cima."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086523
+    m_Localized: Col du Galibier (Valloire)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086524
+    m_Localized: "Col du Galibier desde Valloire: 18,1 km al 6,9 %, constante valle
+      arriba hasta Plan Lachat y despu\xE9s unos 8 km de herraduras al 8 % hasta
+      los 2.642 m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086525
+    m_Localized: Passo dello Stelvio (Bormio)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086526
+    m_Localized: "Passo dello Stelvio desde Bormio: 21,5 km al 7,1 % entre t\xFAneles
+      y las herraduras del valle del Braulio hasta los 2.758 m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086527
+    m_Localized: Mortirolo (Mazzo di Valtellina)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086528
+    m_Localized: "Mortirolo desde Mazzo di Valtellina: 12,4 km al 10,5 %, nueve kil\xF3metros
+      por encima del 10 % con rampas del 18 %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086529
+    m_Localized: Passo di Gavia (Ponte di Legno)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086530
+    m_Localized: 'Passo di Gavia desde Ponte di Legno: 17,3 km al 7,9 %, una carretera
+      estrecha con rampas del 16 % pasado Sant''Apollonia, hasta los 2.621 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086531
+    m_Localized: Monte Zoncolan (Ovaro)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086532
+    m_Localized: "Monte Zoncolan desde Ovaro: 10,1 km al 11,9 %, m\xE1s f\xE1cil
+      los dos primeros kil\xF3metros y despu\xE9s seis kil\xF3metros en torno al
+      14 % con rampas del 22 % (se ruedan al l\xEDmite del 20 % del simulador)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086533
+    m_Localized: Alto de l'Angliru (La Vega de Riosa)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086534
+    m_Localized: "Alto de l'Angliru desde La Vega de Riosa: 12,5 km al 10,1 %, moderado
+      durante seis kil\xF3metros y despu\xE9s seis en torno al 13 % con la Cue\xF1a
+      les Cabres al 23,5 % (se rueda al l\xEDmite del 20 % del simulador)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086535
+    m_Localized: Lagos de Covadonga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086536
+    m_Localized: 'Lagos de Covadonga desde Covadonga: 12,6 km al 7,2 %, con las rampas
+      del 15 % de La Huesera y un breve descenso antes de la subida final a los lagos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086537
+    m_Localized: Alto de Velefique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086538
+    m_Localized: 'Alto de Velefique desde Velefique: 13,2 km al 7,4 %, una subida
+      regular por una ladera llena de herraduras en la Sierra de los Filabres.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086539
+    m_Localized: Puerto de Ancares
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086540
+    m_Localized: 'Puerto de Ancares: 11,6 km al 8,2 %, una subida irregular con rampas
+      del 15 % hasta unos 1.670 m.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086541
+    m_Localized: "Final estilo Campos El\xEDseos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086542
+    m_Localized: "Un circuito final de 7 km al estilo del final de Par\xEDs: una
+      larga avenida que sube al 1,5 %, un giro de 180\xB0 arriba, la bajada y una
+      vuelta llana junto al r\xEDo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086543
+    m_Localized: Final estilo Madrid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086544
+    m_Localized: "Un circuito final de 6 km al estilo del final de Madrid: un largo
+      bulevar que sube al 1,25 %, un giro de 180\xB0 arriba, la bajada y una vuelta
+      llana alrededor de una plaza."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 298086545
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Alpe d'Huez; el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280704
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Col du Tourmalet (Sainte-Marie-de-Campan); el trazado de la carretera
+      es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280705
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Mont Ventoux (B\xE9doin); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280706
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Col du Galibier (Valloire); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280707
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Passo dello Stelvio (Bormio); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280708
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Mortirolo (Mazzo di Valtellina); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280709
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Passo di Gavia (Ponte di Legno); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280710
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Monte Zoncolan (Ovaro); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280711
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Alto de l'Angliru (La Vega de Riosa); el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280712
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Lagos de Covadonga; el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280713
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Alto de Velefique; el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280714
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: pendientes aproximadas
+      por Zycle a partir de las cifras kil\xF3metro a kil\xF3metro publicadas habitualmente
+      para Puerto de Ancares; el trazado de la carretera es sint\xE9tico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280715
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: un circuito ficticio
+      al estilo de las \xFAltimas vueltas del Tour de Francia en los Campos El\xEDseos;
+      trazado y pendientes de Zycle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280716
+    m_Localized: "Aproximaci\xF3n del perfil, no la ruta oficial: un circuito ficticio
+      al estilo de las \xFAltimas vueltas de la Vuelta a Espa\xF1a en Madrid; trazado
+      y pendientes de Zycle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280717
+    m_Localized: "Ruta sint\xE9tica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280718
+    m_Localized: Ruta importada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280719
+    m_Localized: Circuito de la Costa (demo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280720
+    m_Localized: 'Un circuito de 2 km junto a la orilla con una suave subida hacia
+      el interior: la ruta que recorre la demo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280721
+    m_Localized: Ruta de prueba de ZSim.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280722
+    m_Localized: "Un GPX sint\xE9tico de los datos de prueba de ZSim, importado en
+      pasos de 5 m con la altitud suavizada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280723
+    m_Localized: "GPX sint\xE9tico de prueba (datos de prueba de ZSim), no una salida
+      grabada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280724
+    m_Localized: Circuito de la Costa (prueba)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280725
+    m_Localized: Vuelta al Circuito de la Costa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280726
+    m_Localized: KOM de la Colina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302280727
+    m_Localized: Sprint del Puerto Deportivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538043621376
+    m_Localized: "Crit\xE9rium de la Vila"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787200
+    m_Localized: "Un circuito de sentido \xFAnico de 2,6 km por las calles de la
+      Vila, con salida y meta en el Passeig, frente al mar. Llano y r\xE1pido, se
+      rueda vuelta tras vuelta como un crit\xE9rium, con el sprint del Passeig hasta
+      la l\xEDnea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787201
+    m_Localized: Subida a la Serra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787202
+    m_Localized: Desde el Passeig entre naranjos hasta Creu de l'Horta, y luego 6
+      km al 6 % con curvas de herradura hasta Alt de la Serra, a 420 m sobre el mar.
+      Termina en la cima.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787203
+    m_Localized: Vuelta al Marjal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787204
+    m_Localized: 'Llano y abierto: hacia el sur entre arrozales hasta el Marjal,
+      una vuelta a la laguna con el sprint del Marjal y de regreso al pueblo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787205
+    m_Localized: Vuelta por l'Horta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787206
+    m_Localized: "Hacia el interior entre naranjos, por el camino del medio hasta
+      la cala de Cap Blanc, subida al cabo (premio de monta\xF1a) y vuelta a casa
+      por la costa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787207
+    m_Localized: Vuelta a Cap Blanc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787208
+    m_Localized: "La Vuelta por l'Horta al rev\xE9s: hacia el norte por la playa
+      y los acantilados hasta Cap Blanc, y de vuelta por el interior entre naranjos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787209
+    m_Localized: Vuelta a la Serra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787210
+    m_Localized: 'La grande: los naranjos, la subida de 6 km a Alt de la Serra, las
+      herraduras de bajada hasta Cap Blanc, el cabo y la carretera de la costa de
+      vuelta.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787211
+    m_Localized: Costa i Marjal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787212
+    m_Localized: "La Vuelta al Marjal y despu\xE9s la Vuelta por l'Horta: la laguna
+      y los arrozales, los naranjos y la costa en una sola salida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239681
+    m_Localized: "Gran Fondo Costa Mediterr\xE1nea"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210727239680
+    m_Localized: Vuelta del Litoral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787215
+    m_Localized: Alt de la Serra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787216
+    m_Localized: Cap Blanc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787217
+    m_Localized: Passeig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787218
+    m_Localized: Platja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341538068787219
+    m_Localized: Marjal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326669443072
+    m_Localized: Resistencia 45 con cadencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414592
+    m_Localized: "Resistencia al 65 % del FTP con cinco tramos de 3 minutos a cadencia
+      alta. Pedalear suelto y r\xE1pido facilita todas las dem\xE1s sesiones."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414593
+    m_Localized: CADENCIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414594
+    m_Localized: Calienta poco a poco.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414595
+    m_Localized: Cinco veces 3 minutos a cadencia alta, de 100 a 110 rpm, y luego
+      3 minutos a tu cadencia habitual. La potencia no cambia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414596
+    m_Localized: "Mitad. Mant\xE9n quieto el tronco mientras pedaleas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414597
+    m_Localized: Resistencia 90
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414598
+    m_Localized: 'Hora y media constante en zona 2, al 65 % del FTP. La base del
+      entrenamiento de fondo: lo bastante suave para hablar y lo bastante largo para
+      que cuente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414599
+    m_Localized: Fondo largo 120
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414600
+    m_Localized: Dos horas constantes al 62 % del FTP para la resistencia de fondo.
+      Ten a mano comida y bebida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414601
+    m_Localized: LARGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414602
+    m_Localized: Dos horas constantes al 62 % del FTP. Come y bebe un poco cada 20
+      minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414603
+    m_Localized: Quedan diez minutos de la parte constante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414604
+    m_Localized: Resistencia con tempo 75
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414605
+    m_Localized: "Setenta y cinco minutos de resistencia con cinco cambios de ritmo
+      de 3 minutos al 82 % del FTP para que la salida no se haga mon\xF3tona."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414606
+    m_Localized: Resistencia al 65 % del FTP con 3 minutos de tempo al 82 % cada
+      11 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414607
+    m_Localized: 'Tempo: 3 minutos al 82 %.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414608
+    m_Localized: Tempo 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414609
+    m_Localized: Dos bloques de tempo de 20 minutos al 80 % del FTP con 5 minutos
+      suaves entre ellos. Construye el motor para esfuerzos largos y constantes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414610
+    m_Localized: Veinte minutos de tempo al 80 % del FTP. Exigente pero llevadero.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414611
+    m_Localized: Segundo bloque de tempo. El mismo esfuerzo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414612
+    m_Localized: Bloques de tempo 3x15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414613
+    m_Localized: Tres bloques de 15 minutos en lo alto de la zona de tempo, al 83
+      % del FTP, con 4 minutos de pedaleo suave entre ellos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414614
+    m_Localized: Tres bloques de 15 minutos al 83 % del FTP con 4 minutos suaves
+      entre ellos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414615
+    m_Localized: "\xDAltimo bloque. Pedalea fluido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414616
+    m_Localized: Sweet Spot 3x10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414617
+    m_Localized: 'Tres esfuerzos de 10 minutos al 90 % del FTP con 4 minutos entre
+      ellos: un primer paso en el entrenamiento sweet spot.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414618
+    m_Localized: Tres esfuerzos sweet spot de 10 minutos al 90 % del FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414619
+    m_Localized: "\xDAltimo esfuerzo. Que cuente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414620
+    m_Localized: Sweet Spot 3x15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414621
+    m_Localized: Tres esfuerzos sweet spot de 15 minutos al 89 % del FTP. Cuarenta
+      y cinco minutos de trabajo de calidad en una salida de una hora y veinte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414622
+    m_Localized: Tres esfuerzos de 15 minutos al 89 % del FTP con 5 minutos suaves
+      entre ellos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414623
+    m_Localized: Sweet Spot progresivo 4x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414624
+    m_Localized: "Cuatro esfuerzos de 12 minutos que suben por el sweet spot, del
+      86 % al 92 % del FTP, con 4 minutos de recuperaci\xF3n entre ellos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414625
+    m_Localized: "Cuatro esfuerzos de 12 minutos, cada uno algo m\xE1s duro: 86,
+      88, 90 y 92 % del FTP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414626
+    m_Localized: Recupera durante 4 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414627
+    m_Localized: "Esta vez un poco m\xE1s duro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414628
+    m_Localized: "\xDAltimo esfuerzo: 92 %. Que cuente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414629
+    m_Localized: Umbral 3x12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414630
+    m_Localized: "Tres esfuerzos de 12 minutos justo por debajo del FTP, al 98 %,
+      con 5 minutos de recuperaci\xF3n entre ellos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414631
+    m_Localized: "Tres esfuerzos de 12 minutos al 98 % del FTP. Asi\xE9ntate y respira
+      con calma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414632
+    m_Localized: Umbral 2x20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414633
+    m_Localized: "El cl\xE1sico: dos esfuerzos de 20 minutos al 95 % del FTP con
+      8 minutos entre ellos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414634
+    m_Localized: 'Veinte minutos al 95 % del FTP. Empieza con calma: lo duro es la
+      segunda mitad.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414635
+    m_Localized: Recupera durante 8 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414636
+    m_Localized: Segundo bloque. El mismo esfuerzo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414637
+    m_Localized: Intervalos de crucero 5x6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414638
+    m_Localized: 'Cinco esfuerzos de 6 minutos al 100 % del FTP con recuperaciones
+      cortas de 2 minutos: treinta minutos en el umbral en trozos llevaderos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414639
+    m_Localized: Cinco esfuerzos de 6 minutos al FTP con solo 2 minutos entre ellos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414640
+    m_Localized: "VO2 m\xE1x 5x4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414641
+    m_Localized: "Cinco esfuerzos de 4 minutos al 112 % del FTP con 4 minutos de
+      pedaleo suave despu\xE9s de cada uno."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414642
+    m_Localized: Cinco esfuerzos de 4 minutos al 112 % del FTP. Respira hondo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414643
+    m_Localized: "VO2 m\xE1x 30/30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414644
+    m_Localized: "Dos series de diez esfuerzos de 30 segundos al 125 % del FTP con
+      30 segundos suaves entre ellos. Trozos cortos y mucho tiempo cerca del VO2
+      m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414645
+    m_Localized: Diez veces 30 segundos fuerte al 125 % del FTP y 30 segundos suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414646
+    m_Localized: Recupera durante 6 minutos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414647
+    m_Localized: Segunda serie. Lo mismo otra vez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414648
+    m_Localized: "VO2 m\xE1x 40/20"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414649
+    m_Localized: Tres series de ocho esfuerzos de 40 segundos al 120 % del FTP con
+      solo 20 segundos entre ellos. Duro, y se acaba pronto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414650
+    m_Localized: Ocho veces 40 segundos al 120 % del FTP con 20 segundos suaves.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414651
+    m_Localized: "\xDAltima serie. Vac\xEDa el dep\xF3sito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414652
+    m_Localized: "Pir\xE1mide VO2 m\xE1x 2-3-4-3-2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414653
+    m_Localized: Esfuerzos de 2, 3, 4, 3 y 2 minutos al 112 % del FTP, cada uno seguido
+      de otro tanto de pedaleo suave.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414654
+    m_Localized: "Una pir\xE1mide de esfuerzos al 112 % del FTP: 2, 3, 4, 3 y 2 minutos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414655
+    m_Localized: Siguiente esfuerzo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414656
+    m_Localized: 'La cima: 4 minutos. Respira hondo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414657
+    m_Localized: "Anaer\xF3bico 8x1 min"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414658
+    m_Localized: "Ocho esfuerzos de 1 minuto al 140 % del FTP con 3 minutos de recuperaci\xF3n
+      despu\xE9s de cada uno: potencia para ataques y repechos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414659
+    m_Localized: "ANAER\xD3BICO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414660
+    m_Localized: "Ocho esfuerzos de 1 minuto al 140 % del FTP con 3 minutos para
+      recuperar despu\xE9s de cada uno."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414661
+    m_Localized: Escalera de sprints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414662
+    m_Localized: 'Siete sprints a tope que suben de 10 a 30 segundos y vuelven a
+      bajar, cada uno con unos 5 minutos de pedaleo suave. Los sprints no tienen
+      potencia objetivo: ve tan fuerte como puedas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414663
+    m_Localized: "Siguiente sprint en 10 segundos. Prep\xE1rate."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414664
+    m_Localized: "Recuperaci\xF3n 30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414665
+    m_Localized: "Media hora de pedaleo muy suave, por debajo de la mitad del FTP,
+      para el d\xEDa despu\xE9s de una sesi\xF3n dura."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414666
+    m_Localized: "Salida de recuperaci\xF3n: muy suave. Pedalea y deja que las piernas
+      se suelten."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414667
+    m_Localized: "Activaci\xF3n 30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414668
+    m_Localized: "Treinta minutos para prepararte para una carrera o un d\xEDa duro:
+      rodaje suave con tres esfuerzos de 1 minuto y tres sprints cortos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414669
+    m_Localized: "ACTIVACI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414670
+    m_Localized: "Activaci\xF3n: una salida corta para despertar las piernas el d\xEDa
+      antes de una carrera."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414671
+    m_Localized: Tres esfuerzos de 1 minuto al 105 % del FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414672
+    m_Localized: Cadencia suave 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414673
+    m_Localized: "Cuarenta minutos suaves al 55 % del FTP, cambiando de cadencia
+      cada 3 minutos. Recuperaci\xF3n que adem\xE1s trabaja tu pedalada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414674
+    m_Localized: "Potencia suave todo el rato: 3 minutos a cadencia r\xE1pida, de
+      95 a 105 rpm, y luego 3 minutos m\xE1s lenta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414675
+    m_Localized: Test de FTP 8 min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414676
+    m_Localized: "El test de FTP de 8 minutos: calentamiento, activaci\xF3n y dos
+      esfuerzos de 8 minutos lo m\xE1s fuerte que puedas mantener, con 10 minutos
+      de recuperaci\xF3n entre ellos. Tu FTP es el 90 % de la media de los dos esfuerzos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414677
+    m_Localized: "Test de FTP: dos esfuerzos de 8 minutos. Primero calienta; luego
+      viene la activaci\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414678
+    m_Localized: El primer esfuerzo empieza dentro de un minuto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414679
+    m_Localized: "Primer esfuerzo: pedalea lo m\xE1s fuerte que puedas mantener durante
+      8 minutos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414680
+    m_Localized: El segundo esfuerzo empieza dentro de un minuto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373326690414681
+    m_Localized: "Segundo esfuerzo: 8 minutos lo m\xE1s fuerte que puedas mantener."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893041696768
+    m_Localized: "Vuelta del R\xEDo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2453062207959040
+    m_Localized: "Una vuelta de 6,2 km por el fondo del valle: por la orilla oeste
+      del R\xEDu Mayor hasta el puente de La Ponte, de vuelta por la otra orilla
+      y por el puente viejo hasta Soto, con el sprint de Soto hasta la l\xEDnea.
+      Llana, se rueda vuelta tras vuelta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639809
+    m_Localized: El Puerto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639810
+    m_Localized: "De Soto a la Collada la Bra\xF1a: 12 km al 8 % entre hayas y casta\xF1os
+      y once curvas de herradura numeradas; despu\xE9s, los pastos altos y la orilla
+      del Llagu la Bra\xF1a antes de la \xFAltima rampa hasta la cima, a 1.210 m.
+      Termina en la cima."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743210702073856
+    m_Localized: Puerto de la Sierra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639812
+    m_Localized: "Toda la monta\xF1a: la subida a la Collada la Bra\xF1a junto al
+      lago, la bajada empinada hasta El Mol\xEDn y la carretera del r\xEDo de vuelta
+      a Soto, con el sprint de Soto al final."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639813
+    m_Localized: La Cara Dura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639814
+    m_Localized: "La vuelta al rev\xE9s: valle arriba hasta El Mol\xEDn, 9 km al
+      10 % hasta la Collada la Bra\xF1a, y despu\xE9s bajada junto al lago y por
+      las herraduras hasta Soto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639815
+    m_Localized: "Collada la Bra\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639816
+    m_Localized: "Collada la Bra\xF1a desde El Mol\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2185893083639817
+    m_Localized: Soto
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,844 @@
+key,en,es,note
+home.title,READY TO RIDE,A RODAR,"Home title over the menu column, 58 pt bold (auto-size to 40), 760 px"
+home.ride,Ride,Ruta,"Home Ride card title, upper case, 30 pt bold, 300 px"
+home.ride.sub,"Free ride, routes, races, time trials","Por libre, rutas, carreras, contrarrelojes","Home Ride card subtitle, right of the title, 14 pt, 380 px"
+home.workouts,Workouts,Entrenamientos,"Home entry title, 32 pt, 600 px"
+home.workouts.sub,"ERG, FTP tests, your own .zwo","ERG, tests FTP, tus .zwo","Home Workouts tile subtitle, 14 pt, 335 px, one line"
+home.garage,Garage,Garaje,Home entry title
+home.history,History,Historial,Home entry title
+home.hero.caption,Coast Loop · golden hour,Circuito de la Costa · hora dorada,"hero picture caption, 16 pt, 400 px right-aligned; route name as in content.csv"
+home.hero.caption.route,{0} · golden hour,{0} · hora dorada,"hero picture caption (top right, 16 pt, 520 px) with a chosen route; {0} the world (Mediterranean Coast, Northern Valleys...)"
+home.hero.continue,Continue,Continuar,"hero card label, 16 pt, 300 px"
+home.hero.route,Coast Loop,Circuito de la Costa,"hero route name, 40 pt bold, 700 px; same route name as content.csv 'Coast Loop (demo)'"
+home.hero.meta.fixture,Routes · Coast Loop · {0} · {1},Rutas · Circuito de la Costa · {0} · {1},"hero meta without a chosen route, 20 pt, 700 px; {0} distance, {1} app.climb"
+home.hero.ride,RIDE,RODAR,"Home Ride card primary button when no route is chosen, 550 px"
+home.hero.ride.route,RIDE {0},RODAR {0},"Home Ride card primary button, upper case; {0} = the chosen route's name; auto-size 20 to 14 pt, 550 px"
+home.hero.change,ROUTES,RUTAS,"Home Ride card button beside RIDE <route>, 16 pt, 156 px; opens the Ride menu"
+home.stat.week,This week,Esta semana,"stat card label, 15 pt bold, 222 px"
+home.stat.week.empty,No rides yet,Aún no hay rutas,"stat card meta, 222 px, wraps"
+home.stat.last,Last ride,Última ruta,"stat card label, 15 pt bold, 222 px"
+home.stat.last.empty,No rides yet,Aún no hay rutas,"stat card meta, 222 px, wraps"
+home.stat.last_workout,Last workout,Último entreno,"Home stats strip label, 13 pt, 225 px"
+home.stat.last_workout.empty,No workouts yet,Aún no hay entrenos,"Home stats strip meta, 12 pt, 225 px, one line"
+home.footer,ZSim V{0},ZSim V{0},"Home footer left, 16 pt, 900 px; {0} the app version without a zero patch (0.3)"
+home.footer.locale,{0} · {1},{0} · {1},"Home footer right, 300 px; {0} language code (EN/ES), {1} home.units.*"
+home.units.metric,metric,métrico,Home footer right
+home.units.imperial,imperial,imperial,Home footer right
+home.split,Split screen,Pantalla dividida,"Home tile title, upper case, 28 pt bold (auto-size to 20), 335 px"
+home.split.sub,2 to 4 riders on one screen,De 2 a 4 ciclistas en una pantalla,"Home Split screen tile subtitle, 14 pt, 335 px, one line"
+home.back,BACK,VOLVER,"Home panel button, 16 pt, 140 px"
+home.greeting.morning,Good morning.,Buenos días.,"greeting, first sentence"
+home.greeting.afternoon,Good afternoon.,Buenas tardes.,"greeting, first sentence (12:00-20:00)"
+home.greeting.evening,Good evening.,Buenas noches.,"greeting, first sentence (after 20:00)"
+home.greeting.body,Coast Loop at golden hour awaits you. Pair your Zycle trainer.,El Circuito de la Costa a la hora dorada te espera. Empareja tu dispositivo Zycle.,"greeting after home.greeting.*, 22 pt, 900 px, two lines"
+home.greeting.route,{0} at golden hour awaits you. Pair your Zycle trainer.,{0} a la hora dorada te espera. Empareja tu dispositivo Zycle.,"greeting after home.greeting.* with a chosen route; {0} the route's name; 22 pt, 900 px, two lines"
+home.chip.bike.ready,{0} · ready,{0} · lista,"header chip, 250 px; {0} bike name"
+home.chip.bike.demo,Demo bike · ready,Bici demo · lista,"header chip, 16 pt, 250 px"
+home.chip.bike.none,No device · pair in Devices,Sin dispositivo · empareja en Dispositivos,"header chip, 16 pt, sized to the text (point K)"
+home.chip.hr.name,Heart rate,Pulsómetro,"header chip, sensor without a name"
+home.chip.hr.none,No heart rate,Sin pulsómetro,"header chip, 16 pt, 200 px"
+quit.title,QUIT ZSIM?,¿SALIR DE ZSIM?,"quit dialog title, 34 pt, 460 px"
+quit.body,Your rides are saved.,Tus rutas están guardadas.,"quit dialog text, 460 px"
+quit.confirm,QUIT,SALIR,"quit dialog button, 210 px"
+quit.cancel,CANCEL,CANCELAR,"quit dialog button, 210 px"
+workouts.title,WORKOUTS,ENTRENAMIENTOS,"Workouts panel title, 40 pt bold, 420 px at run time (tight)"
+workouts.ftp,Your FTP,Tu FTP,"Workouts panel label, 15 pt, 110 px"
+workouts.start,START WORKOUT,EMPEZAR,"Workouts panel button, 18 pt, 230 px"
+workouts.page,Page {0} of {1},Página {0} de {1},"Workouts list pager, 232 px"
+workouts.kind.ftptest,FTP test,Test FTP,"workout meta line, kind"
+garage.title,GARAGE,GARAJE,"Garage panel title, 40 pt"
+ride.bike,<b>Bike</b>  ·  {0}  ·  {1},<b>Bici</b>  ·  {0}  ·  {1},"Routes card beside RIDE (280 px, 15 pt) and pause card (496 px, 17 pt); {0} preset name, {1} frame"
+garage.preset.1,Bike 1,Bici 1,Default name of garage preset 1 (the reference bike); preset chip
+garage.preset.2,Bike 2,Bici 2,Default name of garage preset 2 (race setup); preset chip
+garage.preset.3,Bike 3,Bici 3,Default name of garage preset 3 (gravel setup); preset chip
+garage.item.frame_endurance,Endurance,Endurance,"Frame name, item tile and bike line"
+garage.item.frame_aero,Aero,Aero,"Frame name, item tile and bike line"
+garage.item.frame_tt,TT,Contrarreloj,"Frame name (time trial), item tile and bike line"
+garage.item.frame_gravel,Gravel,Gravel,"Frame name, item tile and bike line"
+garage.item.frame_mtb,MTB,BTT,"Frame name (mountain bike), item tile and bike line"
+garage.item.frame_classic,Classic steel,Clásica de acero,"Frame name, item tile and bike line"
+history.title,HISTORY,HISTORIAL,"History panel title, 40 pt"
+history.open_folder,OPEN FOLDER,ABRIR CARPETA,"History panel button, 16 pt, 200 px (desktop only)"
+history.export_fit,.FIT,.FIT,"History row button, 64 px, 14 pt; that ride's FIT file out (SAVE or SHARE on Android, Save As on Windows)"
+history.empty,No rides yet.,Aún no hay rutas.,History body without rides
+history.empty.folder,Finished rides and workouts are saved as FIT files (with a summary.json) in,Las rutas y los entrenamientos terminados se guardan como archivos FIT (con un summary.json) en,"History body, dimmed; the folder path follows on the next line"
+settings.title,SETTINGS,AJUSTES,"Settings panel title, 40 pt"
+settings.quality,Quality tier,Nivel de calidad,"Settings label, 16 pt bold, 300 px"
+settings.quality.low,LOW,BAJA,"quality button, 176 px"
+settings.quality.medium,MEDIUM,MEDIA,"quality button, 176 px"
+settings.quality.high,HIGH,ALTA,"quality button, 176 px"
+settings.quality.ultra,ULTRA,ULTRA,"quality button, 176 px"
+settings.hud,HUD preset,Preajuste del HUD,"Settings label, 16 pt bold, 300 px"
+settings.hud.minimal,MINIMAL,MÍNIMO,"HUD preset button, 176 px"
+settings.hud.standard,STANDARD,ESTÁNDAR,"HUD preset button, 176 px"
+settings.hud.datarich,DATA-RICH,DETALLADO,"HUD preset button, 176 px"
+settings.map.on,MAP: ON,MAPA: SÍ,"minimap switch beside the HUD presets, while the map shows; 176 px"
+settings.map.off,MAP: OFF,MAPA: NO,"minimap switch beside the HUD presets, while the map is hidden; 176 px"
+settings.test.on,TEST TOOLS: ON,MODO PRUEBA: SÍ,"Settings switch of the test tools (builds with them only), while on; 240 px, 16 pt"
+settings.test.off,TEST TOOLS: OFF,MODO PRUEBA: NO,"Settings switch of the test tools (builds with them only), while off; 240 px, 16 pt"
+settings.fps.on,FPS: ON,FPS: SÍ,"Settings switch of the frame readout (builds with the test tools only), while on; 112 px, 16 pt"
+settings.fps.off,FPS: OFF,FPS: NO,"Settings switch of the frame readout (builds with the test tools only), while off; 112 px, 16 pt"
+settings.diagnostics,Diagnostics,Diagnóstico,"Settings label, 16 pt bold, 300 px"
+settings.open_data,OPEN DATA FOLDER,CARPETA DE DATOS,"Settings button, 16 pt, 240 px (desktop only)"
+settings.language,Language,Idioma,"Settings row label, 160 px"
+settings.language.en,ENGLISH,ENGLISH,Settings language button; always the language's own name
+settings.language.es,ESPAÑOL,ESPAÑOL,Settings language button; always the language's own name
+app.climb,{0} {1} up,{0} {1} de desnivel,"climb with unit (m/ft): Home hero, route list and detail, ride HUD route label, pause stats"
+app.rider.default,Rider,Ciclista,"default rider name, rider card 20 pt, 130 px and Garage"
+app.devices.title,DEVICES,DISPOSITIVOS,"Devices title, 72 pt bold, 600 px"
+app.devices.bike,Zycle device,Dispositivo Zycle,"Devices card title, 34 pt, 500 px"
+app.devices.bike.sub,Required,Necesario,"Devices card subtitle, 18 pt, 714 px"
+app.devices.demo.name,Demo bike (simulated),Bici demo (simulada),"demo bike row name, 24 pt, 400 px"
+app.devices.demo.badge,DEMO,DEMO,"demo bike row badge, 150 px"
+app.devices.demo.meta,Always available · no Bluetooth needed · rides are not saved to PBs,Siempre disponible · sin Bluetooth · sin récords,"demo bike row meta, 16 pt, 546 px (tight already in English)"
+app.devices.preview,Is this your device? Pedal and watch the numbers,¿Es tu dispositivo? Pedalea y mira los números,"bike panel label, 13 pt bold, 600 px"
+app.devices.reconnecting,RECONNECTING,RECONECTANDO,"bike and heart-rate panel pill, 13 pt, 160 px"
+app.devices.disconnect,DISCONNECT,DESCONECTAR,"bike and heart-rate panel button, 15 pt, 150 px"
+app.devices.forget,FORGET,OLVIDAR,"bike and heart-rate panel button, 15 pt, 120 px"
+app.devices.hr,Heart rate,Pulsómetro,"Devices card title, 34 pt, 500 px"
+app.devices.hr.sub,"Optional · chest strap, armband or watch","Opcional · banda de pecho, brazalete o reloj","Devices card subtitle, 18 pt, 542 px"
+app.devices.hr.hint,Any sensor that broadcasts standard Bluetooth heart rate works.,Sirve cualquier sensor que emita el pulso por Bluetooth estándar.,"heart-rate card hint, 16 pt, 774 px, wraps"
+app.devices.bpm,bpm,ppm,"unit beside the heart-rate number, 60 px"
+app.devices.footer,ZSim reconnects to these devices automatically at start and after a drop.,ZSim se reconecta solo a estos dispositivos al arrancar y tras un corte.,"Devices footer, 16 pt, 900 px"
+app.devices.permission.title,BLUETOOTH PERMISSION,PERMISO DE BLUETOOTH,"permission panel title, 30 pt, 696 px"
+app.devices.permission.retry,RETRY,REINTENTAR,"permission panel button, 18 pt, 200 px"
+app.devices.permission.skip,CONTINUE WITHOUT,SEGUIR SIN PERMISO,"permission panel button, 15 pt, 240 px"
+app.devices.diagnostics,DIAGNOSTICS,DIAGNÓSTICO,"Devices button, 14 pt, 190 px"
+app.devices.diagnostics.title,BLUETOOTH DIAGNOSTICS,DIAGNÓSTICO DE BLUETOOTH,"diagnostics panel title, 30 pt, 700 px"
+app.devices.diagnostics.close,CLOSE,CERRAR,"diagnostics panel button, 15 pt, 120 px"
+app.devices.rescan,RESCAN,BUSCAR,"bike and heart-rate card button, 15 pt, 150 px"
+app.routes.title,ROUTES,RUTAS,"Routes title, 72 pt bold, 600 px"
+app.routes.tab.all,ALL,TODAS,"Routes category tab, 15 pt, 220 px"
+app.routes.tab.w1,MEDITERRANEAN COAST,COSTA MEDITERRÁNEA,"Routes category tab, 15 pt, 220 px; world name (fictional world W1); match routes.category.w1"
+app.routes.tab.w2,NORTHERN VALLEYS,VALLES DEL NORTE,"Routes category tab, 15 pt, 220 px; world name (fictional world W2); match routes.category.w2"
+app.routes.tab.grandtours,FAMOUS CLIMBS,PUERTOS MÍTICOS,"Routes category tab, 15 pt, 220 px; match routes.category.grandtours"
+app.routes.tab.others,OTHERS,OTRAS,"Routes category tab, 15 pt, 220 px; the authored routes of their own roads; match routes.category.others"
+app.routes.tab.custom,CUSTOM,PERSONALIZADAS,"Routes category tab, 15 pt, 220 px; match routes.category.custom"
+app.routes.ride,RIDE,RODAR,"route row button (15 pt, 100 px) and detail button (400 px)"
+profile.title,PROFILE,PERFIL,Profile panel title
+profile.rider.new,NEW RIDER,NUEVO CICLISTA,"Profile button 170 px, 15 pt"
+profile.rider.delete,DELETE,ELIMINAR,"Profile button 150 px, 15 pt"
+profile.name,Name,Nombre,Profile caption 200 px
+profile.ftp,FTP (W),FTP (W),Profile caption 200 px
+profile.weight,Weight ({0}),Peso ({0}),Profile caption 200 px; {0} = KG or LB
+profile.units,Units,Unidades,Profile caption 200 px
+profile.units.metric,METRIC,MÉTRICO,"Profile button 168 px, 15 pt"
+profile.units.imperial,IMPERIAL,IMPERIAL,"Profile button 168 px, 15 pt"
+profile.zones,Power zones,Zonas de potencia,Profile caption 200 px
+profile.zones.automatic,AUTOMATIC,AUTOMÁTICAS,"Profile zones button 160 px, 14 pt"
+profile.zones.custom,CUSTOM,PERSONALIZADAS,"Profile zones button 160 px, 14 pt"
+profile.status.full,Up to {0} riders on one device.,Hasta {0} ciclistas por dispositivo.,"Profile status line 352 px, wraps; {0} = maximum riders"
+profile.status.added,"New rider added: give them a name, FTP and weight.","Nuevo ciclista añadido: ponle nombre, FTP y peso.","Profile status line 352 px, wraps"
+profile.status.last,The last rider cannot be deleted.,No se puede eliminar el último ciclista.,"Profile status line 352 px, wraps"
+profile.status.deleted,{0} deleted.,Se ha eliminado a {0}.,Profile status line; {0} = rider name
+profile.zones.error.count,Six zone limits are needed (zones 1 to 6; zone 7 has none).,Hacen falta seis límites de zona (zonas 1 a 6; la zona 7 no tiene).,"Profile status line 352 px, wraps"
+profile.zones.error.range,Zone {0} must end between {1} and {2} % of FTP.,La zona {0} debe terminar entre el {1} y el {2} % del FTP.,"Profile status line; {0} = zone 1-6, {1}/{2} = min/max percent (10, 400)"
+profile.zones.error.order,Zone {0} must end above zone {1}.,La zona {0} debe terminar por encima de la zona {1}.,"Profile status line; {0} = zone, {1} = the zone before"
+zones.name.1,Recovery,Recuperación activa,Zone 1 name: Profile zone list 120 px (auto-sizes 15 to 11 pt) and the ride HUD
+zones.name.2,Endurance,Resistencia,Zone 2 name: Profile zone list and the ride HUD
+zones.name.3,Tempo,Tempo,Zone 3 name: Profile zone list and the ride HUD
+zones.name.4,Threshold,Umbral,Zone 4 name: Profile zone list and the ride HUD
+zones.name.5,VO2max,VO2 máx,Zone 5 name: Profile zone list and the ride HUD
+zones.name.6,Anaerobic,Capacidad anaeróbica,Zone 6 name: Profile zone list 120 px (auto-sizes 15 to 11 pt) and the ride HUD
+zones.name.7,Neuromuscular,Neuromuscular,Zone 7 name: Profile zone list and the ride HUD
+workouts.shelf.all,ALL,TODOS,"Workouts shelf button, 14 pt bold, sized to the label (the row shrinks together to fit 766 px)"
+workouts.shelf.endurance,ENDURANCE,RESISTENCIA,Workouts shelf button
+workouts.shelf.tempo,TEMPO,TEMPO,Workouts shelf button
+workouts.shelf.sweetspot,SWEET SPOT,SWEET SPOT,"Workouts shelf button; training term, kept in Spanish"
+workouts.shelf.threshold,THRESHOLD,UMBRAL,Workouts shelf button
+workouts.shelf.vo2max,VO2 MAX,VO2 MÁX,Workouts shelf button
+workouts.shelf.sprint,SPRINT,SPRINT,Workouts shelf button
+workouts.shelf.recovery,RECOVERY,RECUPERACIÓN,Workouts shelf button
+workouts.shelf.tests,TESTS,TESTS,Workouts shelf button: the FTP tests
+builder.title,WORKOUT BUILDER,CREAR ENTRENAMIENTO,"Builder title, 40 pt bold, 420 px (shrinks to 26 pt)"
+builder.new_name,My workout,Mi entrenamiento,Name of a new workout in the builder
+builder.undo,UNDO,DESHACER,"Builder button, 18 pt, 160 px"
+builder.cancel,CANCEL,CANCELAR,"Builder button, 18 pt, 170 px"
+builder.save,SAVE,GUARDAR,"Builder button, 18 pt, 170 px"
+builder.save_ride,SAVE AND RIDE,GUARDAR Y RODAR,"Builder primary button, 18 pt, 260 px"
+builder.total.duration,Duration,Duración,"Builder totals label, 13 pt bold upper case, 130 px"
+builder.total.ftp,Your FTP,Tu FTP,Builder totals label
+builder.total.blocks,Blocks,Bloques,Builder totals label
+builder.estimate_note,IF and TSS estimated from the targets (free ride counted at 55 %).,IF y TSS estimados con los objetivos (rodaje libre al 55 %).,"Builder note beside the totals, 16 pt, two lines"
+builder.estimate_note_max,"IF and TSS estimated from the targets (free ride counted at 55 %, max effort at 120 %).","IF y TSS estimados con los objetivos (rodaje libre al 55 %, esfuerzo máximo al 120 %).",Builder note when the workout has a max effort block (from an imported file)
+builder.converted_note,Targets in watts converted to % FTP at {0} W.,Objetivos en vatios pasados a % del FTP con {0} W.,Builder note when a workout in watts was opened; {0} = FTP in W
+builder.save_failed,Could not save the workout: {0},No se ha podido guardar el entrenamiento: {0},Builder note after a failed save; {0} = the system error (English)
+builder.palette,"Add a block · drag it onto the timeline, or tap to add it after the selected block","Añadir un bloque · arrástralo a la línea de tiempo, o tócalo para añadirlo tras el bloque elegido","Builder palette label, 15 pt bold upper case, full width"
+builder.block.warmup,Warm-up,Calentamiento,"Builder block type (palette, tiles, editor title)"
+builder.block.steady,Steady,Constante,Builder block type
+builder.block.intervals,Intervals,Series,Builder block type
+builder.block.ramp,Ramp,Rampa,Builder block type
+builder.block.freeride,Free ride,Rodaje libre,Builder block type
+builder.block.maxeffort,Max effort,Esfuerzo máx.,Builder block type: only on blocks from imported .zwo files (not in the palette)
+builder.block.cooldown,Cool-down,Vuelta a la calma,Builder block type
+builder.block_of,block {0} of {1} · {2},bloque {0} de {1} · {2},"Builder editor title line; {0} block, {1} count, {2} time"
+builder.empty,"No blocks yet: drag a block from the palette onto the timeline, or tap one to add it.","Aún no hay bloques: arrastra uno de la paleta a la línea de tiempo, o tócalo para añadirlo.",Builder editor when the workout has no block
+builder.field.time,Time,Tiempo,"Builder field label, 14 pt bold upper case, 240 px"
+builder.field.power,Power,Potencia,Builder field label (steady block)
+builder.field.from,From,Desde,Builder field label: start power of a ramp
+builder.field.to,To,Hasta,Builder field label: end power of a ramp
+builder.field.cadence,Cadence,Cadencia,Builder field label
+builder.field.repeats,Repeats,Repeticiones,Builder field label (intervals)
+builder.field.on,On,Esfuerzo,Builder field label: time of the effort part of intervals
+builder.field.on_power,On power,Potencia esfuerzo,Builder field label
+builder.field.on_cadence,On cadence,Cadencia esfuerzo,Builder field label
+builder.field.off,Off,Recuperación,Builder field label: time of the recovery part of intervals
+builder.field.off_power,Off power,Potencia recuperación,Builder field label
+builder.field.off_cadence,Off cadence,Cadencia recuperación,Builder field label
+builder.field.message,Message,Mensaje,Builder field label: the coach message at the start of a block
+builder.off,OFF,NO,"Builder value of a cadence with no target, 28 pt bold, 124 px"
+builder.watts.free,No target: ride as you feel.,Sin objetivo: rueda como quieras.,Builder editor line for a free ride block
+builder.watts.max,No target: all out.,Sin objetivo: a tope.,Builder editor line for a max effort block (from an imported file)
+builder.hint,Watts are at your FTP of {0} W. Click a number to type it; hold − or + to repeat.,Los vatios son con tu FTP de {0} W. Haz clic en un número para escribirlo; mantén − o + para repetir.,"Builder editor hint, 16 pt; {0} = FTP in W"
+builder.move,MOVE,MOVER,"Builder button with < or >, 17 pt, 184 px"
+builder.duplicate,DUPLICATE,DUPLICAR,"Builder button, 17 pt, 184 px"
+builder.delete,DELETE,BORRAR,"Builder button: removes the selected block, 17 pt, 184 px"
+builder.drop.insert,Drop to insert as block {0},Suelta para insertar como bloque {0},"Builder drag hint chip, 16 pt, 300 px; {0} = position"
+builder.drop.move,Drop to move to place {0},Suelta para moverlo al puesto {0},Builder drag hint chip; {0} = position
+builder.leave.title,LEAVE WITHOUT SAVING?,¿SALIR SIN GUARDAR?,"Confirm card title, 32 pt bold, 596 px"
+builder.leave.body,Your changes to {0} will be lost.,Se perderán los cambios en {0}.,Confirm card line; {0} = workout name
+builder.leave.ok,LEAVE,SALIR,"Confirm card button, 200 px"
+builder.leave.keep,KEEP EDITING,SEGUIR EDITANDO,"Confirm card primary button, 250 px"
+workouts.new,+ NEW,+ NUEVO,"Workouts panel button under the list (opens the builder), 16 pt, 150 px"
+workouts.edit,EDIT,EDITAR,"Workouts panel button for the rider's own workout, 15 pt, 187 px"
+workouts.copy,COPY,COPIAR,"Workouts panel button for a built-in workout (an editable copy), 15 pt, 187 px"
+workouts.copy_name,{0} (copy),{0} (copia),Name of a copied workout; {0} = the original name
+workouts.delete,DELETE,BORRAR,"Workouts panel button for the rider's own workout or a failed file, 15 pt, 187 px"
+workouts.export,EXPORT .ZWO,EXPORTAR .ZWO,"Workouts panel button beside START, 15 pt, 144 px; SAVE or SHARE on Android, Save As on Windows"
+workouts.import.empty.phone,"No workouts of your own yet. Press + NEW to build one, or IMPORT .ZWO to bring workout files (.zwo) from Downloads, Drive or any app that keeps files.","Aún no tienes entrenamientos propios. Pulsa + NUEVO para crear uno, o IMPORTAR .ZWO para traer archivos de entrenamiento (.zwo) desde Descargas, Drive o cualquier app que guarde archivos.","Workouts panel, empty MY WORKOUTS shelf on a phone, 17 pt, 360 px"
+workouts.delete.title,DELETE THIS WORKOUT?,¿BORRAR ESTE ENTRENAMIENTO?,Confirm card title
+workouts.delete.body,{0} is removed from this device (the file {1}).,{0} se borra de este dispositivo (el archivo {1}).,"Confirm card line; {0} = name, {1} = file name"
+workouts.delete.ok,DELETE,BORRAR,Confirm card button
+workouts.delete.keep,KEEP,CONSERVAR,Confirm card primary button
+workouts.shelf.imported,MY WORKOUTS,MIS ENTRENOS,"Workouts shelf button: the rider's own workouts, built (stage F) and imported .zwo files, last in the row"
+workouts.import.pick,IMPORT .ZWO,IMPORTAR .ZWO,"Workouts panel, IMPORTED shelf, Windows only, 16 pt, 176 px; opens the Windows open-file dialog"
+workouts.import.empty,"No workouts of your own yet. Press + NEW to build one, or copy workout files (.zwo) into this folder:
+{0}","Aún no tienes entrenamientos propios. Pulsa + NUEVO para crear uno, o copia archivos de entrenamiento (.zwo) en esta carpeta:
+{0}","Workouts panel, empty MY WORKOUTS shelf, 17 pt, 360 x 308 px; {0} is the folder path"
+workouts.import.empty.pick,Or press IMPORT .ZWO to pick them.,O pulsa IMPORTAR .ZWO para elegirlos.,"Workouts panel, empty IMPORTED shelf, Windows; after workouts.import.empty"
+workouts.import.title,Your own workouts,Tus propios entrenamientos,"Workouts panel detail title when the IMPORTED shelf is empty, 28 pt, 382 px"
+workouts.import.about,"Build your own workouts with + NEW, or bring .zwo files made in other training apps. They ride in ERG mode at your FTP; their names and texts are shown as written.","Crea tus propios entrenamientos con + NUEVO, o trae archivos .zwo hechos en otras apps de entrenamiento. Se ruedan en modo ERG con tu FTP; sus nombres y textos se muestran tal cual.","Workouts panel detail text when MY WORKOUTS is empty, 17 pt, 382 x 100 px"
+workouts.import.failed,Not imported,No importado,"Workouts panel meta line of a file that failed, 17 pt"
+workouts.import.problem.too_large,The file is too large for a workout (more than 1 MB).,El archivo es demasiado grande para un entrenamiento (más de 1 MB).,"Workouts panel, why a .zwo file failed; the parser's English detail follows"
+workouts.import.problem.unreadable,The file could not be opened. Another app may be using it.,No se ha podido abrir el archivo. Puede que otra app lo esté usando.,"Workouts panel, why a .zwo file failed"
+workouts.import.problem.invalid,This is not a valid workout file.,No es un archivo de entrenamiento válido.,"Workouts panel, why a .zwo file failed; the detail below is in English"
+workouts.import.problem.duplicate,Another file gives the same workout name. Rename one of the two files.,Otro archivo da el mismo nombre de entrenamiento. Cambia el nombre de uno de los dos.,"Workouts panel, why a .zwo file failed"
+workouts.import.dialog,Import workout files,Importar archivos de entrenamiento,Title of the Windows open-file dialog
+workouts.import.filter,Workout files (*.zwo),Archivos de entrenamiento (*.zwo),File type in the Windows open-file dialog
+ride.junction.title,FORK AHEAD,CRUCE,"Junction card title, 30 pt bold, 400 px"
+ride.junction.your_route,YOUR ROUTE,TU RUTA,"Junction card tag on the tile that keeps the listed route, 13 pt bold, 130 px"
+ride.junction.default,DEFAULT,POR DEFECTO,"Junction card tag on the default tile of a single road, 13 pt bold, 130 px"
+ride.junction.hint_keys,<b>Left / Right</b>  choose  ·  or click a way,<b>Izquierda / Derecha</b>  elige  ·  o haz clic en un camino,"Junction card hint on a computer, 17 pt, 600 px"
+ride.junction.hint_touch,"Tap a way, or ride on for the highlighted one","Toca un camino; si no, seguirás el marcado","Junction card hint on a phone or tablet, 17 pt, 600 px"
+ride.junction.now_on,Now on {0},Ahora en: {0},Toast title after a turn; {0} = road or route name (a proper name)
+ride.junction.towards,towards {0},hacia {0},Toast line after a turn; {0} = place name
+ride.junction.off_route,off your route,fuera de tu ruta,"Toast line after a turn, after the place"
+ride.junction.on_route,back on your route,de nuevo en tu ruta,Toast line after a turn that rejoined the listed route
+routes.category.w1,Mediterranean Coast,Costa Mediterránea,"Route category (fictional world W1): list row meta, Home route summary"
+routes.category.w2,Northern Valleys,Valles del Norte,"Route category (fictional world W2): list row meta, Home route summary"
+routes.category.grandtours,Famous Climbs,Puertos Míticos,"Route category: list row meta, Home route summary"
+routes.category.others,Others,Otras,"Route category (the authored routes of their own roads): list row meta, Home route summary"
+routes.category.custom,Custom,Personalizadas,"Route category: list row meta, Home route summary"
+routes.theme.city,City world,Mundo urbano,Routes detail card: world theme
+routes.theme.mountain,Mountain world,Mundo de montaña,Routes detail card: world theme
+routes.theme.coast,Coast world,Mundo costero,Routes detail card: world theme
+routes.source.authored,Authored route,Ruta original,Routes list row source label and detail card
+routes.source.approximation,Profile approximation,Aproximación del perfil,Routes list row source label and detail card
+routes.source.gpx,GPX import,Importación GPX,Routes list row source label and detail card
+routes.page,{0}–{1} of {2},{0}–{1} de {2},"Routes list pager; {0}-{1} = shown rows, {2} = total"
+routes.count.one,{0} route,{0} ruta,Routes list count (one route)
+routes.count.many,{0} routes,{0} rutas,Routes list count
+routes.empty.custom,Drop GPX or route.json files into {0}; they are listed here the next time this screen opens.,Copia archivos GPX o route.json en {0}; aparecerán aquí la próxima vez que abras esta pantalla.,"Routes empty list, Custom tab; {0} = folder path"
+routes.empty,No routes in this category yet.,Todavía no hay rutas en esta categoría.,Routes empty list
+routes.folder,Custom routes: GPX or route.json files dropped into {0} are listed under Custom,Rutas personalizadas: los archivos GPX o route.json que copies en {0} aparecen en Personalizadas,Routes footer line under the list; {0} = folder path
+routes.folder.failed.one,{0} file could not be read: {1},No se pudo leer {0} archivo: {1},"Routes footer, after a separator; {0} = 1, {1} = file name"
+routes.folder.failed.many,{0} files could not be read: {1},No se pudieron leer {0} archivos: {1},"Routes footer, after a separator; {0} = count, {1} = file names"
+routes.detail.source,Source: {0}  ·  {1},Fuente: {0}  ·  {1},"Routes detail card; {0} = source label, {1} = attribution"
+routes.length.loop,{0} loop,{0} en circuito,Routes list row and detail meta; {0} = distance with unit
+routes.style.free,FREE RIDE,POR LIBRE,"Routes card mode button, 220 px"
+routes.style.route,ROUTE,RUTA,"Routes card mode button, 220 px"
+routes.style.wattlock,WATT LOCK,WATT LOCK,"Routes card mode button, 220 px; product term, not translated"
+routes.style.pacer,PACER,LIEBRE,"Routes card mode button, 220 px"
+routes.pacer.line,{0} · {1} · a group of {2} riders,{0} · {1} · un grupo de {2} ciclistas,"Routes card, the chosen pacer: {0} name, {1} country code, {2} riders with it; 696 px"
+routes.pacer.band_on,RUBBER BAND: ON,GOMA ELÁSTICA: SÍ,"Routes card switch, 220 px"
+routes.pacer.band_off,RUBBER BAND: OFF,GOMA ELÁSTICA: NO,"Routes card switch, 220 px"
+routes.pacer.within,Keep me within,Tenme a menos de,"Routes card, before the gap stepper, 200 px, right-aligned"
+routes.style.race,RACE,CARRERA,"Routes card mode button, 220 px"
+routes.race.riders,Riders,Corredores,"Routes card race options, before the field stepper, 96 px"
+routes.race.laps,Laps,Vueltas,"Routes card race options, before the laps stepper, 76 px"
+routes.race.truth_on,RACE OF TRUTH: ON,SIN REBUFO: SÍ,"Routes card switch: no drafting for anyone, 220 px"
+routes.race.truth_off,RACE OF TRUTH: OFF,SIN REBUFO: NO,"Routes card switch: no drafting for anyone, 220 px"
+routes.race.yours,Your category: {0} ({1} W/kg),Tu categoría: {0} ({1} W/kg),"Routes card race options; {0} the letter, {1} the rider's FTP in W/kg; 236 px"
+routes.style.tt,TIME TRIAL,CONTRARRELOJ,"Routes card mode button, 220 px"
+routes.ghost.on,RIDE AGAINST MY BEST: ON,CONTRA MI MEJOR MARCA: SÍ,"Routes card switch (time trial and route), 300 px"
+routes.ghost.off,RIDE AGAINST MY BEST: OFF,CONTRA MI MEJOR MARCA: NO,"Routes card switch (time trial and route), 300 px"
+routes.ghost.best,Ghost of your best: {0},Fantasma de tu mejor marca: {0},"Routes card, beside the switch; {0} the best's time; 384 px"
+routes.ghost.none,No ghost yet: set a best on this route first (not on the demo bike),Aún sin fantasma: marca primero un récord en esta ruta (no con la bici demo),"Routes card, time trial without a ghost, 696 px"
+routes.option.laps,Laps,Vueltas,"Routes card stepper label, 300 px"
+routes.option.to_end,To the end of the route,Hasta el final de la ruta,"Routes card, Route style on a point-to-point route, 300 px"
+routes.option.target,Target,Objetivo,"Routes card Watt Lock stepper label, 300 px"
+routes.option.free_loop,No finish line,Sin meta,"Routes card, free ride on a loop, 300 px"
+routes.option.free_road,To the end of the road,Hasta el final de la carretera,"Routes card, free ride on a point-to-point route, 300 px"
+routes.records.route,Your best: {0},Tu récord: {0},Routes card records line; {0} time
+routes.records.route_laps,Your best for {1} laps: {0},Tu récord a {1} vueltas: {0},"Routes card records line; {0} time, {1} laps (2 or more)"
+routes.records.none,No best on this route yet,Aún sin récord en esta ruta,Routes card records line
+routes.records.segments,segment bests: {0} of {1},récords de segmento: {0} de {1},"Routes card records line, after the route best"
+hud.caption,ZSim demo ride · virtual rider on the demo bike,Rodada demo de ZSim · ciclista virtual en la bici demo,"HUD caption bottom-left, 560 px, 17 pt"
+hud.unit.bpm,bpm,ppm,"power card unit under heart rate, 130 px"
+hud.unit.time,time,tiempo,"power card unit under ride time, 130 px"
+hud.unit.lap,lap,vuelta,"power card unit under lap time (Data-rich), 130 px"
+hud.unit.elevation,{0} elev,{0} altitud,"road panel unit under elevation; {0} = m or ft; 90 px, 15 pt"
+hud.unit.ascent,{0} up,{0} desnivel,"road panel unit under total climb; {0} = m or ft; 90 px, 15 pt"
+hud.road.next500,Next 500 m,Próximos 500 m,"road panel, under the profile strip, 160 px"
+hud.gear.ring1,RING 1,PLATO 1,"gear panel, under the chainring icon, 76 px (hidden in the compact gear tile)"
+hud.gear.tile,Gear,Marcha,"small caption above the gear number in the gear tile, 164 px"
+hud.gear.number,Gear {0} / {1},Marcha {0} / {1},"full gear panel (not shown by default), 200 px"
+hud.gear.sprocket,Sprocket <b>{0}</b> · {1} T,Piñón <b>{0}</b> · {1} T,full gear panel (not shown by default); T = teeth; 270 px
+hud.button.pause,PAUSE,PAUSA,"HUD pause button, 110 px, 15 pt"
+hud.button.resume,RESUME,CONTINUAR,"HUD pause button while paused, 110 px, 15 pt"
+hud.avg,Avg,Media,small caption before average power on the power card
+hud.route,Route,Ruta,route profile caption (Data-rich)
+hud.route.summary,Route · {0} · {1},Ruta · {0} · {1},"route profile caption; {0} distance, {1} climb; 392 px"
+pause.title,PAUSED,EN PAUSA,"pause card title, 480 px, 40 pt"
+pause.hint,Space or Esc continues · H shows the controls,Espacio o Esc para continuar · H muestra los controles,"pause card hint, 496 px, 15 pt"
+pause.preset.minimal,MINIMAL,MÍNIMO,"HUD preset button, 130 px, 14 pt"
+pause.preset.standard,STANDARD,ESTÁNDAR,"HUD preset button, 130 px, 14 pt"
+pause.preset.datarich,DATA-RICH,DETALLADO,"HUD preset button, 130 px, 14 pt"
+pause.continue,CONTINUE,CONTINUAR,"pause card primary button, 240 px"
+pause.exit,EXIT TO MENU,SALIR AL MENÚ,"pause card button, 220 px, 16 pt"
+pause.stats,{0}  ·  {1}  ·  {2} W avg  ·  {3},{0}  ·  {1}  ·  media {2} W  ·  {3},"pause card stats; {0} distance, {1} time, {2} average watts, {3} climb; 496 px"
+pause.help.title,CONTROLS,CONTROLES,controls help title
+pause.help.keyboard,Keyboard,Teclado,controls help column caption
+pause.help.keyboard_keys,"<b>Space</b>  pause / continue
+<b>1 · 5 · 7</b>  camera: rear, drone, handlebar
+<b>2–4, 6, 8–9</b>  the nearest of those
+<b>C</b>  next camera
+<b>Up / Down</b>  shift up / down
+<b>H</b>  this help
+<b>Esc</b>  pause menu","<b>Espacio</b>  pausa / continuar
+<b>1 · 5 · 7</b>  cámara: trasera, dron, manillar
+<b>2–4, 6, 8–9</b>  la más cercana de esas
+<b>C</b>  siguiente cámara
+<b>Arriba / Abajo</b>  subir / bajar marcha
+<b>H</b>  esta ayuda
+<b>Esc</b>  menú de pausa","controls help, keyboard column, 440 × 300 px, 20 pt, wraps; keep the key names in <b>"
+pause.help.phone,Phone and tablet,Móvil y tablet,controls help column caption
+pause.help.phone_keys,"<b>PAUSE</b>  pause / continue
+<b>CAM</b>  next camera
+<b>?</b>  this help","<b>PAUSA</b>  pausa / continuar
+<b>CAM</b>  siguiente cámara
+<b>?</b>  esta ayuda","controls help, touch column, 440 × 300 px, 20 pt, wraps; PAUSE must match hud.button.pause"
+pause.help.close,CLOSE,CERRAR,"controls help button, 160 px"
+ride.segment.kom,KOM,KOM,"segment chip, 84 px"
+ride.segment.sprint,SPRINT,SPRINT,"segment chip, 84 px"
+ride.map.north,N,N,"minimap north mark, 24 px"
+ride.nearby.title,Riders nearby,Ciclistas cerca,"riders-nearby panel header, 300 px"
+ride.nearby.you,You,Tú,"riders-nearby panel, the player's row, 176 px"
+ride.nearby.draft,draft {0} %,rebufo {0} %,"riders-nearby panel, the player's row while drafting; {0} the aero saving in %, 96 px"
+ride.pacer.with,With the group,Con el grupo,"riders-nearby panel, pace-partner ride, 404 px"
+ride.pacer.ahead,Group {0} ahead,Grupo {0} delante,"riders-nearby panel, pace-partner ride; {0} a distance such as 35 m, 404 px"
+ride.pacer.behind,Group {0} behind,Grupo {0} detrás,"riders-nearby panel, pace-partner ride; {0} a distance such as 35 m, 404 px"
+race.card.ahead,Ahead,Delante,"race card: the rider just ahead, before the name"
+race.card.behind,Behind,Detrás,"race card: the rider just behind, before the name"
+race.card.to_go,To go,Para meta,"race card: under the distance to the finish, 200 px"
+race.card.sprint,SPRINT,SPRINT,"race card and results: the sprint jersey chip, 92 px"
+race.card.kom,KOM,MONTAÑA,"race card and results: the KOM jersey chip, 92 px"
+race.pen.go,GO!,¡YA!,"start pen: the start, huge"
+race.pen.pedal,Pedal to start: the field waits in the pen,Pedalea para salir: el pelotón espera en la salida,"start pen, 820 px"
+race.pen.title,Race · {0} · {1}{2} riders · Category {3},Carrera · {0} · {1}{2} corredores · Categoría {3},"start pen: {0} route, {1} the laps part (race.pen.laps and a separator) or empty, {2} riders, {3} category; 820 px"
+race.pen.laps,{0} laps,{0} vueltas,"start pen, the laps part"
+race.results.title,Results · {0},Clasificación · {0},"results board title, {0} the route; upper-cased"
+race.results.sub,Category {0} · {1} · {2} riders · you finished {3},Categoría {0} · {1} · {2} corredores · has acabado {3},"results board: {0} category, {1} distance, {2} riders, {3} the rider's place (1st / 1.º)"
+race.results.rider,Rider,Corredor,results board column
+race.results.time,Time,Tiempo,results board column
+race.results.gap,Gap,Dif.,results board column
+race.results.done,DONE,LISTO,"results board button, 240 px"
+race.results.points,{0} pts,{0} pts,results board: jersey points
+race.results.points_plus,+{0} pts,+{0} pts,segment toast in a race: the points earned
+tt.card.vs_best,VS YOUR BEST,VS TU MEJOR MARCA,"time-trial card title against a ghost, 260 px"
+tt.card.title,TIME TRIAL,CONTRARRELOJ,"time-trial card title without a ghost, 260 px"
+tt.card.best,Best {0},Mejor marca {0},"time-trial card: {0} the ghost's time, 180 px"
+tt.card.hint,"Splits at every lap, sprint, KOM and 5 km","Parciales en cada vuelta, sprint, puerto y cada 5 km","time-trial card before the first split, 404 px"
+tt.split,Split {0} · {1},Parcial {0} · {1},"time-trial card: {0} the split number, {1} where (a lap, a segment, a km)"
+tt.split.lap,lap {0},vuelta {0},time-trial split place
+tt.split.km,km {0},km {0},time-trial split place
+ride.segment.no_best,No best yet,Aún sin récord,"segment panel, 280 px"
+ride.segment.best,Best {0},Récord {0},"segment panel, 280 px; {0} time"
+ride.segment.left,{0} to go,faltan {0},"segment panel, 280 px; {0} distance"
+ride.segment.demo,demo bike: not a best,bici demo: no cuenta como récord,segment toast
+ride.segment.new_best,NEW BEST!,¡NUEVO RÉCORD!,segment toast and finish card
+ride.segment.off_best,+{0} on your best,+{0} sobre tu récord,segment toast; {0} time difference
+ride.lap.done,LAP {0},VUELTA {0},lap toast title
+ride.finish.title,FINISH,META,"finish card title, 576 px, 44 pt"
+ride.finish.summit,SUMMIT,CIMA,finish card title of a climb
+ride.finish.vam,VAM {0} m/h,VAM {0} m/h,finish card of a climb; VAM = metres climbed per hour
+ride.finish.previous,(previous {0}),(antes {0}),finish card after NEW BEST
+ride.finish.best,Your best: {0},Tu récord: {0},finish card
+ride.wattlock,WATT LOCK,WATT LOCK,"Watt Lock tile title, 160 px"
+ride.wattlock.hint,"+ / - keys, 5 W","teclas + / -, 5 W","Watt Lock tile hint, 160 px, two lines"
+workout.you,You,Tú,"workout panel, before the rider's 3 s power"
+workout.on_target,on target,en objetivo,"workout panel, power within the target band"
+workout.cadence.faster,faster,más rápido,"workout panel, cadence below the target range"
+workout.cadence.slower,slower,más lento,"workout panel, cadence above the target range"
+workout.next,Next,Siguiente,"workout panel, before the next interval"
+workout.next.finish,finish,fin,"workout panel, after NEXT when no interval follows"
+workout.target.free,free,libre,"workout panel target value without a power target, 220 px, 46 pt"
+workout.left_in_interval,Left in interval,Queda del intervalo,"caption under the interval countdown, 220 px, 14 pt bold"
+workout.target,Target,Objetivo,"caption above the target power, 200 px"
+workout.finished,Workout finished,Entrenamiento terminado,workout panel interval line after the last interval
+workout.start_hint,Start pedalling to begin · {0},Pedalea para empezar · {0},"workout panel interval line before the start; {0} = first interval name; 420 px, 21 pt"
+workout.paused,{0}  ·  PAUSED,{0}  ·  EN PAUSA,workout panel interval line while paused; {0} = interval name
+workout.total_left,Total  {0} left  ·  {1} %,Total: quedan {0} · {1} %,"workout panel bottom line; {0} time left, {1} percent done; 220 px, 16 pt"
+workout.block.warmup,Warm-up,Calentamiento,interval name (also shown lower-case after NEXT)
+workout.block.cooldown,Cool-down,Vuelta a la calma,interval name (also shown lower-case after NEXT)
+workout.block.ramp,Ramp,Rampa,interval name (also shown lower-case after NEXT)
+workout.block.freeride,Free ride,Por libre,interval name (also shown lower-case after NEXT)
+workout.block.maxeffort,Max effort,Esfuerzo máximo,interval name (also shown lower-case after NEXT)
+workout.block.recover_n,Recover {0} of {1},Recuperación {0} de {1},"rest part of a repeated interval; {0} repeat, {1} count"
+workout.block.effort_n,Effort {0} of {1},Esfuerzo {0} de {1},"on part of a repeated interval; {0} repeat, {1} count"
+workout.block.steady,Steady,Constante,interval name of a steady block (also shown lower-case after NEXT)
+summary.ftp_estimate,Estimated FTP  <b>{0} W</b>  <color=#FFFFFF7A>(now {1} W)</color>,FTP estimado  <b>{0} W</b>  <color=#FFFFFF7A>(ahora {1} W)</color>,"FTP test summary; {0} new FTP, {1} current FTP; 400 px, 22 pt"
+summary.use_ftp,USE {0} W,USAR {0} W,"FTP test summary button, 190 px"
+summary.saved_as,<color=#FFFFFF7A>Saved as</color> {0},<color=#FFFFFF7A>Guardado como</color> {0},workout summary; {0} = file path
+summary.not_saved,<color=#FFFFFF7A>Not saved: the ride was under {0} s or recorded nothing.</color>,<color=#FFFFFF7A>No guardado: la ruta duró menos de {0} s o no registró nada.</color>,"workout summary; {0} = minimum seconds; 612 px, wraps"
+summary.done,DONE,LISTO,"workout summary primary button, 240 px"
+summary.open_folder,OPEN FOLDER,ABRIR CARPETA,"workout summary button (desktop), 220 px"
+summary.untitled,Ride,Ruta,summary title when a ride has no name
+summary.mode.free_ride,Free ride,Por libre,"summary header, after the date"
+summary.mode.route,Route,Ruta,summary header
+summary.mode.watt_lock,Watt Lock,Watt Lock,summary header
+summary.mode.workout,Workout,Entrenamiento,summary header
+summary.mode.test,FTP test,Test de FTP,summary header
+summary.mode.race,Race,Carrera,summary header
+summary.mode.pace_partner,Pace partner,Con liebre,summary header
+summary.mode.time_trial,Time trial,Contrarreloj,summary header
+summary.race.place,{0} of {1},{0} de {1},"summary header: {0} the place (9th / 9.º), {1} the riders"
+summary.race.category,Category {0},Categoría {0},summary header
+summary.race.sprint_jersey,Sprint jersey,Maillot de sprint,summary header
+summary.race.kom_jersey,KOM jersey,Maillot de la montaña,summary header
+summary.stat.time,Time,Tiempo,"summary figure label, 272 px"
+summary.stat.distance,Distance,Distancia,"summary figure label, 272 px"
+summary.stat.climb,Climb,Desnivel,"summary figure label, 272 px"
+summary.stat.avg_power,Avg power,Potencia media,"summary figure label, 272 px"
+summary.stat.np,Normalized power,Potencia normalizada,"summary figure label, 272 px"
+summary.stat.max_power,Max power,Potencia máx.,"summary figure label, 272 px"
+summary.stat.if,Intensity (IF),Intensidad (IF),"summary figure label, 272 px"
+summary.stat.tss,TSS,TSS,summary figure label
+summary.stat.work,Work,Trabajo,"summary figure label, 272 px"
+summary.stat.cadence,Avg cadence,Cadencia media,"summary figure label, 272 px"
+summary.stat.heart_rate,Avg heart rate,Pulso medio,"summary figure label, 272 px"
+summary.stat.speed,Avg speed,Velocidad media,"summary figure label, 272 px"
+summary.zones,Time in zones,Tiempo en zonas,summary section title
+summary.zones.custom,Time in zones (your custom zones),Tiempo en zonas (tus zonas personalizadas),"summary section title, 860 px"
+summary.zones.none,No power data,Sin datos de potencia,"summary, when the ride has no power"
+summary.power_curve,"Power curve (best average, W)","Curva de potencia (mejor media, W)","summary section title, 860 px"
+summary.segments,Segments,Segmentos,summary section title
+summary.best_mark,BEST!,¡RÉCORD!,"summary segment row mark, 170 px"
+summary.more,+{0} more,+{0} más,"summary list, rows not shown"
+summary.intervals,Intervals,Intervalos,summary section title
+summary.laps,Laps,Vueltas,summary section title
+summary.lap_n,Lap {0},Vuelta {0},summary lap row
+summary.save_image,SAVE IMAGE,GUARDAR IMAGEN,"summary button, 220 px; on Android puts the picture in Pictures/ZSim, on Windows opens Save As"
+summary.share_image,SHARE IMAGE,COMPARTIR IMAGEN,"summary button (Android), 220 px, 16 pt; opens the share menu with the summary picture"
+summary.save_fit,SAVE .FIT,GUARDAR .FIT,"summary button, 220 px, 16 pt; the ride's FIT file to Download/ZSim (Android) or Save As (Windows)"
+summary.share_fit,SHARE .FIT,COMPARTIR .FIT,"summary button (Android), 220 px, 16 pt; opens the share menu with the ride's FIT file"
+files.saved,Saved to {0},Guardado en {0},one-line message after SAVE; {0} = Download/ZSim/<file> on Android or the chosen path on Windows
+files.save_failed,Could not save: {0},No se ha podido guardar: {0},one-line message; {0} = the reason (system text)
+files.share_failed,Could not share: {0},No se ha podido compartir: {0},one-line message; {0} = the reason (system text)
+files.pick_failed,Could not open the files: {0},No se han podido abrir los archivos: {0},"one-line message, Workouts panel; {0} = the reason (system text)"
+files.pick_some_failed,Not imported: {0},No importados: {0},"one-line message, Workouts panel; {0} = the files and their reasons, separated by ;"
+files.not_zwo,{0} is not a .zwo file,{0} no es un archivo .zwo,part of files.pick_some_failed; {0} = file name
+files.dialog.save,Save a copy,Guardar una copia,Windows Save As window title
+files.filter.png,PNG image (*.png),Imagen PNG (*.png),Windows Save As file type
+files.filter.fit,FIT activity (*.fit),Actividad FIT (*.fit),Windows Save As file type
+files.share_title,Share with,Compartir con,Android share menu title
+files.choice.where,SAVE puts it in {0},GUARDAR lo deja en {0},"export choice (Android), 14 pt, 340 px; {0} = Download/ZSim or Pictures/ZSim"
+files.choice.save,SAVE,GUARDAR,"export choice button (Android), 164 px, 16 pt"
+files.choice.share,SHARE,COMPARTIR,"export choice button (Android), 164 px, 16 pt"
+summary.tab.overview,OVERVIEW,RESUMEN,"summary tab, 160 px, 15 pt"
+summary.tab.chart,CHART,GRÁFICA,"summary tab, 160 px, 15 pt; power, cadence and heart rate over the whole ride"
+summary.chart.time,TIME,TIEMPO,"summary chart x-axis switch, 160 px, 15 pt"
+summary.chart.distance,DISTANCE,DISTANCIA,"summary chart x-axis switch, 160 px, 15 pt"
+summary.chart.power,POWER  ·  average {0} W  ·  max {1} W,POTENCIA  ·  media {0} W  ·  máx. {1} W,"summary chart, power strip label, 15 pt bold, 700 px"
+summary.chart.cadence,CADENCE  ·  average {0} rpm,CADENCIA  ·  media {0} rpm,"summary chart, cadence strip label, 15 pt bold, 700 px"
+summary.chart.heart_rate,HEART RATE  ·  average {0} bpm,PULSO  ·  media {0} ppm,"summary chart, heart-rate strip label, 15 pt bold, 700 px"
+summary.chart.legend,Shaded: the climb profile  ·  dashed: average power  ·  light bands: laps or intervals,Sombreado: el perfil de la subida  ·  discontinua: potencia media  ·  bandas claras: vueltas o intervalos,"summary chart, line over the strips, 15 pt, 900 px"
+summary.chart.none,"This ride's FIT file could not be read, so there is no chart.","No se ha podido leer el archivo FIT de esta salida, así que no hay gráfica.","summary chart, in place of the strips, 20 pt, 900 px, two lines"
+summary.delete,DELETE,ELIMINAR,"summary button (History), 200 px"
+summary.delete.title,DELETE THIS RIDE?,¿ELIMINAR ESTA RUTA?,"delete confirmation title, 500 px, 30 pt"
+summary.delete.body,Its FIT file and summary are removed from this device.,Se borran de este dispositivo su archivo FIT y su resumen.,"delete confirmation body, 500 px, two lines"
+summary.delete.confirm,DELETE,ELIMINAR,"delete confirmation button, 220 px"
+summary.interval.on,Effort {0},Esfuerzo {0},summary interval row
+summary.interval.off,Recovery {0},Recuperación {0},summary interval row
+devices.bt.on,Bluetooth on,Bluetooth activado,"Devices: Bluetooth chip (380 px, 16 pt); lobby status line"
+devices.bt.bridge_ready,Bluetooth on · bridge ready,Bluetooth activado · puente listo,Devices: Bluetooth chip on Windows (380 px)
+devices.bt.bridge_starting,Bluetooth · bridge starting…,Bluetooth · iniciando el puente…,Devices: Bluetooth chip on Windows (380 px)
+devices.bt.bridge_failed,Bluetooth bridge failed · see the log,Falló el puente Bluetooth · mira el registro,Devices: Bluetooth chip on Windows (380 px)
+devices.bt.bridge_state,Bluetooth bridge {0},Puente Bluetooth: {0},"Devices: Bluetooth chip; {0} = internal state name (English, lower case)"
+devices.bt.no_stack,Bluetooth not available on this build yet,Bluetooth aún no disponible en esta versión,"Devices chip and bike status; lobby status (build without Bluetooth, e.g. iOS)"
+devices.bt.bridge_missing,Bluetooth bridge missing from this Windows build,Falta el puente Bluetooth en esta versión para Windows,Devices chip and bike status (developer build without the bridge)
+devices.bt.android_editor,Android Bluetooth is not available in the editor,El Bluetooth de Android no está disponible en el editor,Devices: diagnostics (editor only)
+devices.bt.android_only,Android Bluetooth exists only in Android builds,El Bluetooth de Android solo existe en las versiones para Android,Devices: diagnostics
+devices.bt.no_le,This phone has no Bluetooth LE,Este móvil no tiene Bluetooth LE,Devices: Bluetooth chip on Android (380 px)
+devices.bt.off,Bluetooth is off · turn it on to find your device,El Bluetooth está desactivado · actívalo para encontrar tu dispositivo,"Devices: Bluetooth chip on Android (380 px, may be tight)"
+devices.bt.turning_on,Bluetooth is turning on…,Activando el Bluetooth…,Devices: Bluetooth chip on Android
+devices.bt.allow_nearby,Allow Nearby devices to find your device,Permite Dispositivos cercanos para encontrar tu dispositivo,Devices: Bluetooth chip on Android; 'Nearby devices' is Android's permission name (es: Dispositivos cercanos)
+devices.bt.allow_location,Allow location to find your device (Android 10 and 11 need it for Bluetooth),Permite la ubicación para encontrar tu dispositivo (Android 10 y 11 la necesitan para el Bluetooth),Devices: Bluetooth chip on Android 10/11 (already too long in English for 380 px)
+devices.bt.location_off,Turn on Location to find your device (Android 10 and 11 need it for Bluetooth),Activa la ubicación para encontrar tu dispositivo (Android 10 y 11 la necesitan para el Bluetooth),Devices: Bluetooth chip on Android 10/11 (already too long in English for 380 px)
+devices.bt.unavailable,Bluetooth unavailable: {0},Bluetooth no disponible: {0},Devices: Bluetooth chip; {0} = reason (a plugin error may stay English)
+devices.chip.off,Bluetooth off,Bluetooth desactivado,"Devices: Bluetooth chip (380 px, 16 pt) and heart-rate status when the radio is off (M7 I.14)"
+devices.chip.permission_pending,Waiting for the Bluetooth permission,Esperando el permiso de Bluetooth,"Devices: Bluetooth chip (380 px, 16 pt) and heart-rate status while the system prompt is up (M7 I.14)"
+devices.chip.permission_refused,Bluetooth permission refused,Permiso de Bluetooth denegado,"Devices: Bluetooth chip (380 px, 16 pt) and heart-rate status (M7 I.14)"
+devices.chip.location_off,Location off,Ubicación desactivada,"Devices: Bluetooth chip (380 px, 16 pt) and heart-rate status, Android 10 and 11 (M7 I.14)"
+devices.chip.scan_failed,Bluetooth search failed,Falló la búsqueda Bluetooth,"Devices: Bluetooth chip (380 px, 16 pt) and heart-rate status (M7 I.14)"
+devices.state.idle,Not connected,No conectado,Devices / lobby: connection state
+devices.state.scanning,Scanning,Buscando,Devices / lobby: connection state
+devices.state.connecting,Connecting…,Conectando…,Devices / lobby: connection state
+devices.state.discovering,Reading services…,Leyendo servicios…,Devices / lobby: connection state
+devices.state.configuring,Configuring…,Configurando…,Devices / lobby: connection state
+devices.state.ready,Ready,Listo,Devices / lobby: connection state (bike or heart-rate sensor)
+devices.state.lost,Connection lost · reconnecting,Conexión perdida · reconectando,Devices / lobby: connection state
+devices.state.disconnected,Disconnected,Desconectado,Devices / lobby: connection state
+devices.status.denied,Bluetooth permission denied · RETRY in the panel or allow it in the Android settings,Permiso de Bluetooth denegado · pulsa REINTENTAR en el panel o permítelo en los ajustes de Android,Devices: smart bike card status; RETRY = the permission panel's button label
+devices.status.scanning,Scanning · {0} devices nearby,Buscando · {0} dispositivos cerca,Devices: smart bike card status; {0} = count
+devices.status.scanning_nobike,"Scanning · {0} nearby, no Zycle device yet","Buscando · {0} cerca, aún sin dispositivo",Devices: smart bike card status; {0} = count
+devices.status.restarted,Search restarted · {0} nearby,Búsqueda reiniciada · {0} cerca,Devices: bike card status for 3 s after RESCAN; {0} = count (M7 I.14)
+devices.status.scan_failed,Bluetooth search failed · retrying,Falló la búsqueda Bluetooth · reintentando,"Devices: bike card status, the stack refused the scan; retried every 2 s (M7 I.14)"
+devices.status.waiting,Searching again in {0} s · Android allows 5 searches every 30 s,Volverá a buscar en {0} s · Android permite 5 búsquedas cada 30 s,Devices: bike card status while the scan-start throttle waits; {0} = seconds (M7 I.14)
+devices.status.waiting_android,Android paused the search for a moment · retrying,Android ha pausado la búsqueda un momento · reintentando,"Devices: bike card status, Android's own too-frequent-scans refusal (M7 I.14)"
+devices.status.location_hint,"Nothing heard yet · if it stays empty, turn on Location (some tablets need it)","Aún no se oye nada · si sigue vacío, activa la ubicación (algunas tabletas la necesitan)","Devices: bike card status, Android 12+ with Location off and no advertiser heard for 10 s (M7 I.14)"
+devices.bike.hint,Not listed? Switch the device on and close other apps that use it.,¿No aparece? Enciende el dispositivo y cierra otras apps que la usen.,"Devices: smart bike card hint, 946 px, wraps"
+devices.bike.hint_nostack,"Zycle devices appear here once this build has a Bluetooth stack (Windows bridge, Android/iOS plugin).","Los dispositivos Zycle aparecerán aquí cuando esta versión tenga Bluetooth (puente de Windows, plugin de Android/iOS).","Devices: smart bike card hint, 946 px, wraps"
+devices.badge.trainer,TRAINER,RODILLO,"Devices: model badge of a trainer not yet connected, 150 px pill"
+devices.badge.zycle,ZYCLE,ZYCLE,"Devices: model badge of a connected Zycle trainer other than the ZBikes, 150 px pill"
+devices.row.meta,ID …{0} · FTMS,ID …{0} · FTMS,Devices: scan row detail; {0} = end of the address
+devices.row.meta_limited,ID …{0} · FTMS · limited features,ID …{0} · FTMS · funciones limitadas,Devices: scan row detail for a ZBike 2.0; {0} = end of the address
+devices.row.not_zycle,ID …{0} · not a Zycle device,ID …{0} · no es un dispositivo Zycle,Devices: scan row detail of a refused trainer (row greyed out); {0} = end of the address
+devices.row.no_ftms,ID …{0} · no Fitness Machine service,ID …{0} · sin servicio Fitness Machine,Devices: scan row detail of a refused Zycle unit; {0} = end of the address
+devices.connect,CONNECT,CONECTAR,"Devices: scan row button, 130 px, 14 pt"
+devices.try_again,TRY AGAIN,REINTENTAR,"Devices: scan row button after a failed connection, 130 px, 14 pt"
+devices.connected,CONNECTED,CONECTADO,"Devices: tag in place of the button on the connected device's row, 130 px, 14 pt bold"
+devices.row.connecting,Connecting…,Conectando…,Devices: scan row detail while the device connects; the button shows moving dots
+devices.row.retrying,Connecting… attempt {0},Conectando… intento {0},Devices: scan row detail while a connection retries; {0} = attempt number
+devices.row.failed,Could not connect. Switch it on and try again.,No se pudo conectar. Enciéndelo y vuelve a intentarlo.,"Devices: scan row detail after a failed connection, amber"
+devices.demo.use,USE DEMO,USAR DEMO,"Devices: demo bike row button, 130 px, 14 pt"
+devices.demo.in_use,IN USE,EN USO,"Devices: demo bike row button, 130 px, 14 pt"
+devices.demo.name,Demo bike (simulated),Bici demo (simulada),"Devices: connected bike panel title, 600 px"
+devices.demo.meta,Always available · no Bluetooth needed · rides are not saved to PBs,Siempre disponible · sin Bluetooth · sin récords,"Devices: connected bike panel detail, 620 px, 16 pt"
+devices.demo.state,"Ready · {0} virtual gears, {1} W steady rider","Lista · {0} marchas virtuales, ciclista constante a {1} W","Devices: connected bike panel state; {0} = gears, {1} = watts"
+devices.bike.meta,Firmware {0} · serial {1} · {2},Firmware {0} · n.º de serie {1} · {2},"Devices: connected bike panel detail; {0} firmware, {1} serial, {2} model number"
+devices.bike.no_shifting,no virtual shifting,sin cambio virtual,"Devices: after the connected bike's state when it has no gears (ZPro, ZDrive)"
+devices.hr.unavailable,Not available on this build yet,Aún no disponible en esta versión,Devices: heart-rate card status
+devices.hr.scanning,Scanning…,Buscando…,Devices: heart-rate card status
+devices.hr.waiting,Waiting to search again…,Esperando para volver a buscar…,Devices: heart-rate card status while the scan-start throttle waits (M7 I.14)
+devices.hr.restarted,Search restarted…,Búsqueda reiniciada…,Devices: heart-rate card status for 3 s after its RESCAN (M7 I.14)
+devices.hr.sensor,Heart rate sensor,Pulsómetro,Devices: heart-rate row/panel name when the sensor has none
+devices.hr.battery,Battery {0} % · {1},Batería {0} % · {1},"Devices: heart-rate panel detail; {0} = percent, {1} = connection state"
+devices.permission.nearby,Nearby devices,Dispositivos cercanos,"Devices: permission panel, Android's permission name"
+devices.permission.body,"ZSim needs the Bluetooth permission ({0}) to find your Zycle device and your heart-rate sensor. Tap RETRY to ask again, or allow it under Android Settings → Apps → ZSim → Permissions.",ZSim necesita el permiso de Bluetooth ({0}) para encontrar tu dispositivo Zycle y tu pulsómetro. Pulsa REINTENTAR para volver a pedirlo o permítelo en Ajustes de Android → Aplicaciones → ZSim → Permisos.,"Devices: permission panel body, 696 x 92 px, 17 pt, wraps; {0} = permission names; RETRY = the panel's button label"
+devices.diag.status,{0} · {1} devices nearby · Zycle device {2} · {3} log entries,{0} · {1} dispositivos cerca · dispositivo Zycle: {2} · {3} entradas de registro,"Devices: diagnostics status, 774 px, wraps; {0} Bluetooth state, {1} count, {2} bike state, {3} count"
+devices.diag.no_events,No Bluetooth events yet.,Aún no hay eventos de Bluetooth.,Devices: diagnostics log (empty)
+devices.diag.no_log,The Android Bluetooth log fills on a phone. This build: {0},El registro de Bluetooth de Android se llena en un móvil. Esta versión: {0},Devices: diagnostics log (not Android); {0} = what this build has
+devices.diag.windows_bridge,Windows bridge.,puente de Windows.,"Devices: diagnostics, ends devices.diag.no_log"
+devices.diag.no_stack,no Bluetooth stack.,sin Bluetooth.,"Devices: diagnostics, ends devices.diag.no_log"
+devices.setup.gears.title,Gears,Marchas,"Devices: bike setup page title, 600 px"
+devices.setup.gears.intro,"Chainrings and sprockets as the bike reports them, every combination sorted into one ladder.","Platos y piñones tal como los comunica la bici, con todas las combinaciones ordenadas en una sola escala.","Devices: bike setup, Gears page body"
+devices.setup.gears.ring,<b>Gear ladder</b>   ·   {0} gears,<b>Escala de marchas</b>   ·   {0} marchas,"Devices: bike setup, Gears page; {0} = gear count"
+devices.setup.gears.sprocket,S,P,"Devices: bike setup, Gears page; one-letter prefix of each sprocket number (S1, S2... / P1 = piñón 1)"
+devices.setup.gears.note,Read-only: ZSim shows the gears the bike has and does not change them.,Solo lectura: ZSim muestra las marchas que tiene la bici y no las cambia.,"Devices: bike setup, Gears page footnote (dimmed)"
+split.seat,P{0},J{0},"Split: seat tag (lobby chip 120 px, HUD chip 76 px, standings, results); {0} = 1..4; P = player / J = jugador"
+split.title,SPLIT SCREEN,PANTALLA DIVIDIDA,"Split lobby: title, 900 px, 64 pt"
+split.subtitle,"Pedal to join · up to four riders on one screen · free ride, nothing is recorded","Pedalea para unirte · hasta cuatro ciclistas en una pantalla · ruta libre, no se guarda nada","Split lobby: subtitle, 1400 px, 26 pt, one line"
+split.card.demo,Demo rider,Ciclista demo,"Split lobby: seat card title, 360 px, 30 pt"
+split.card.demo_detail,"Simulated bike, steady power","Bici simulada, potencia constante","Split lobby: seat card detail, 360 x 80 px, 22 pt"
+split.card.demo_detail_boosts,"Simulated bike, steady power
+Uses its boosts by itself","Bici simulada, potencia constante
+Usa sus turbos solo","Split lobby: seat card detail with boosts, two lines, 360 px, 22 pt"
+split.card.button,Boost button ready,Botón de turbo listo,"Split lobby: seat card detail second line, 360 px"
+split.card.auto,Boosts start by themselves,Los turbos se activan solos,"Split lobby: seat card detail second line, 360 px"
+split.card.no_shifting,No virtual shifting,Sin cambio virtual,"Split lobby: seat card detail second line for a trainer without gears, 360 px"
+split.card.key,Boost: key F{0},Turbo: tecla F{0},Split lobby: seat card detail second line; {0} = 1..4
+split.card.joining,Joining…,Uniéndose…,Split lobby: next free seat card title while a bike is pedalled
+split.card.free,Free seat,Plaza libre,Split lobby: empty seat card title
+split.card.pedal,Pedal a bike for a moment to take this seat,Pedalea un momento en una bici para ocupar esta plaza,"Split lobby: next free seat card detail, 360 x 80 px, 22 pt, wraps"
+split.bike,Bike,Bici,Split lobby: seat card title when the bike has no advertised name
+split.weight,Weight,Peso,"Split lobby: seat card label, 140 px, 18 pt"
+split.remove,REMOVE,QUITAR,"Split lobby: seat card button, 180 px, 18 pt"
+split.status.denied,Bluetooth permission denied: only demo riders can join,Permiso de Bluetooth denegado: solo pueden unirse ciclistas demo,"Split lobby: status line, 1752 px"
+split.status.nobt,{0} · demo riders can still join,{0} · los ciclistas demo pueden unirse igualmente,Split lobby: status line; {0} = why there is no Bluetooth
+split.status.line,{0} · bikes heard {1} · ready {2},{0} · bicis detectadas {1} · listas {2},"Split lobby: status line; {0} = Bluetooth state, {1} {2} = counts"
+split.status.connecting,connecting {0},conectando {0},"Split lobby: status line, appended after ' · '; {0} = count"
+split.status.switch_on,Switch the bikes on.,Enciende las bicis.,"Split lobby: status second line, 1752 px"
+split.status.two_riders,Two riders or more start a split-screen ride.,Con dos ciclistas o más empieza una ruta en pantalla dividida.,Split lobby: status second line
+split.route,Route,Ruta,"Split lobby: row label, 120 px, 20 pt"
+split.route.demo,{0} · {1:0.0} km,{0} · {1:0.0} km,"Split lobby: route row for the demo route; {0} = route name, {1} = km"
+split.route.line,{0} · {1:0.0} km · {2:0} m up,{0} · {1:0.0} km · {2:0} m de desnivel,"Split lobby: route row, 1300 px; {0} = route name, {1} = km, {2} = climb in m"
+split.race,Race,Carrera,"Split lobby: row label, 120 px, 20 pt"
+split.race.free,FREE RIDE,POR LIBRE,"Split lobby: race mode button, 190 px, 20 pt"
+split.race.distance,DISTANCE,DISTANCIA,"Split lobby: race mode button, 190 px, 20 pt"
+split.race.time,TIME,TIEMPO,"Split lobby: race mode button, 150 px, 20 pt"
+split.race.hint_free,No finish line: ride as long as you like,Sin meta: rueda todo lo que quieras,"Split lobby: race hint, 316 x 56 px, 18 pt, two lines max"
+split.race.hint_time,Then the line appears 500 m ahead of the leader,Luego la meta aparece 500 m por delante del líder,"Split lobby: race hint, 316 x 56 px, 18 pt, two lines max"
+split.race.hint_road_ends,This road ends first: the finish is at its end,Esta carretera acaba antes: la meta está al final,"Split lobby: race hint, 316 x 56 px, 18 pt, two lines max"
+split.race.hint_distance,First to the line; the rest have 2 minutes,Gana el primero en llegar; el resto tiene 2 minutos,"Split lobby: race hint, 316 x 56 px, 18 pt, two lines max"
+split.boosts.on,BOOSTS ON,TURBOS: SÍ,"Split lobby: toggle button, 240 px, 20 pt"
+split.boosts.off,BOOSTS OFF,TURBOS: NO,"Split lobby: toggle button, 240 px, 20 pt"
+split.auto.on,AUTO-USE ON,USO AUTO: SÍ,"Split lobby: toggle button, 200 px, 20 pt"
+split.auto.off,AUTO-USE OFF,USO AUTO: NO,"Split lobby: toggle button, 200 px, 20 pt"
+split.start,START RIDE,EMPEZAR,"Split lobby: primary button, 420 px, 28 pt"
+split.add_demo,ADD DEMO RIDER,AÑADIR CICLISTA DEMO,"Split lobby: button, 340 px, 22 pt"
+split.back,BACK,VOLVER,"Split lobby: button, 220 px, 22 pt"
+split.place.1,1st,1.º,"Split HUD: place in the pane tag (176 px, 46 pt) and results (120 px)"
+split.place.2,2nd,2.º,Split HUD: place
+split.place.3,3rd,3.º,Split HUD: place
+split.place.4,4th,4.º,Split HUD: place
+split.leading,leading,en cabeza,"Split HUD: gap line under the place, 176 px, 21 pt"
+split.nodata,no bike data,bici sin datos,"Split HUD: gap line warning, 176 px, 21 pt"
+split.unit.gear,gear,marcha,"Split HUD: strip cell unit, 160 px, 17 pt"
+split.togo.km,{0:1} km to go,faltan {0:1} km,"Split HUD race chip, 300 px, 24 pt; TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.togo.mi,{0:1} mi to go,faltan {0:1} mi,"Split HUD race chip (imperial), 300 px, 24 pt; TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.finish.m,FINISH {0:0} m,META {0:0} m,"Split HUD race chip, last kilometre, 300 px; TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.finish.ft,FINISH {0:0} ft,META {0:0} ft,"Split HUD race chip, last mile (imperial), 300 px; TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.clock.ends,ends in {0}:{1:00},acaba en {0}:{1:00},"Split HUD clock chip in a race (196 px, 22 pt) or standings clock (200 px, 30 pt); TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.clock.left,{0}:{1:00} left,quedan {0}:{1:00},"Split HUD clock chip in a time race (196 px, 22 pt) or standings clock (200 px, 30 pt); TextMeshPro SetText format: {0:1} = one decimal, {1:00} = two digits; keep the placeholders exactly"
+split.finished,FINISHED,EN META,"Split HUD: pane banner, 420 px, 34 pt"
+split.finished.time,FINISHED · {0},EN META · {0},"Split HUD: pane banner, 420 px, 34 pt; {0} = finish time"
+split.boost.none,NO BOOST,SIN TURBO,"Split HUD: boost slot name, 194 px, 22 pt (shrinks to 14 pt)"
+split.boost.lightweight,LIGHTWEIGHT,LIGERO,"Split HUD: boost name, 194 px, auto-size 22-14 pt"
+split.boost.slipstream,SLIPSTREAM,REBUFO,"Split HUD: boost name (a stronger draft on a wheel), 194 px, auto-size"
+split.boost.drs,DRS,DRS,"Split HUD: boost name (F1 drag reduction system), 194 px"
+split.boost.ballast,BALLAST,LASTRE,"Split HUD: boost name, 194 px, auto-size"
+split.boost.turbo,TURBO,IMPULSO,"Split HUD: boost name, 194 px, auto-size 22-14 pt"
+split.hint.flags,ride through the flags,cruza las banderas,"Split HUD: boost hint, 194 px, 17 pt, one line"
+split.hint.auto,starts by itself,se activa solo,"Split HUD: boost hint when auto-use is on, 194 px, 17 pt"
+split.hint.descent,needs a descent,necesita bajada,"Split HUD: boost hint (ballast refused off a descent), 194 px, 17 pt"
+split.hint.shifter,hold shifter button 3,mantén el botón 3,"Split HUD: boost hint, 194 px, 17 pt, one line"
+split.hint.key,press F{0},pulsa F{0},Split HUD: boost hint; {0} = 1..4 (keyboard key)
+split.standings,STANDINGS,CLASIFICACIÓN,"Split HUD: standings title in the spare pane, 300 px, 30 pt"
+split.results,RESULTS,RESULTADOS,"Split results card title, 620 px, 40 pt"
+split.results.cutoff,time limit after the winner,tiempo límite tras el ganador,"Split results card subtitle, appended after route and time, 620 px, 20 pt"
+split.results.back,BACK TO MENU,VOLVER AL MENÚ,"Split results card button, 320 px, 22 pt"
+garage.item.zycle_official,Zycle Official,Zycle Oficial,"Garage tile name, 140 px, 16 pt"
+garage.item.zycle_red,Zycle Red,Zycle Rojo,"Garage tile name, 140 px, 16 pt"
+garage.item.zycle_white,Zycle White,Zycle Blanco,"Garage tile name, 140 px, 16 pt"
+garage.item.zycle_black,Zycle Black,Zycle Negro,"Garage tile name, 140 px, 16 pt"
+garage.item.zycle_aero,Zycle Team Aero,Zycle Team Aero,"Garage tile name, 140 px, 16 pt"
+garage.item.azahar_orange,Azahar,Azahar,"Garage tile name, 140 px, 16 pt"
+garage.item.albufera_teal,Albufera,Albufera,"Garage tile name, 140 px, 16 pt"
+garage.item.calderona_green,Calderona,Calderona,"Garage tile name, 140 px, 16 pt"
+garage.item.alta_blue,Alta,Alta,"Garage tile name, 140 px, 16 pt"
+garage.item.pirineo_white,Pirineo,Pirineo,"Garage tile name, 140 px, 16 pt"
+garage.item.costa_yellow,Costa,Costa,"Garage tile name, 140 px, 16 pt"
+garage.item.velodromo_black,Velodrome,Velódromo,"Garage tile name, 140 px, 16 pt"
+garage.item.levante_purple,Levante,Levante,"Garage tile name, 140 px, 16 pt"
+garage.item.meseta_ochre,Meseta,Meseta,"Garage tile name, 140 px, 16 pt"
+garage.item.polder_teal,Polder,Polder,"Garage tile name, 140 px, 16 pt"
+garage.item.atlantico_green,Atlántico,Atlántico,"Garage tile name, 140 px, 16 pt"
+garage.item.sierra_grey,Sierra,Sierra,"Garage tile name, 140 px, 16 pt"
+garage.item.soto_red,Soto,Soto,"Garage tile name, 140 px, 16 pt"
+garage.item.riu_blue,Ríu Mayor,Ríu Mayor,"Garage tile name, 140 px, 16 pt"
+garage.item.brisa_gilet,Brisa,Brisa,"Garage tile name, 140 px, 16 pt"
+garage.item.escarcha_navy,Escarcha,Escarcha,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_black,Black,Negro,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_navy,Navy,Azul marino,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_charcoal,Charcoal,Gris marengo,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_white,White,Blanco,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_red,Red,Rojo,"Garage tile name, 140 px, 16 pt"
+garage.item.bib_kit,Kit colour,Color del maillot,"Garage tile name, 140 px, 16 pt"
+garage.item.socks_mid_plain,"Mid, plain","Media, lisa","Garage tile name, 140 px, 16 pt"
+garage.item.socks_mid_stripe,"Mid, stripe","Media, raya","Garage tile name, 140 px, 16 pt"
+garage.item.socks_mid_kit,"Mid, kit","Media, maillot","Garage tile name, 140 px, 16 pt"
+garage.item.socks_low_plain,"Low, plain","Baja, lisa","Garage tile name, 140 px, 16 pt"
+garage.item.socks_low_stripe,"Low, stripe","Baja, raya","Garage tile name, 140 px, 16 pt"
+garage.item.socks_low_kit,"Low, kit","Baja, maillot","Garage tile name, 140 px, 16 pt"
+garage.item.socks_high_plain,"High, plain","Alta, lisa","Garage tile name, 140 px, 16 pt"
+garage.item.socks_high_stripe,"High, stripe","Alta, raya","Garage tile name, 140 px, 16 pt"
+garage.item.socks_high_kit,"High, kit","Alta, maillot","Garage tile name, 140 px, 16 pt"
+garage.item.shoes_white,White,Blancas,"Garage tile name, 140 px, 16 pt"
+garage.item.shoes_black,Black,Negras,"Garage tile name, 140 px, 16 pt"
+garage.item.shoes_red,Red,Rojas,"Garage tile name, 140 px, 16 pt"
+garage.item.shoes_grey,Grey,Grises,"Garage tile name, 140 px, 16 pt"
+garage.item.shoes_fluo,Fluo,Flúor,"Garage tile name, 140 px, 16 pt"
+garage.item.shoes_blue,Blue,Azules,"Garage tile name, 140 px, 16 pt"
+garage.item.gloves_full,Full finger,Dedo completo,"Garage tile name, 140 px, 16 pt"
+garage.item.gloves_none,None,Sin guantes,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_road,Road vented,Carretera,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_climber,Climber,Escalador,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_aero,Aero road,Aero,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_tt_long,TT long tail,CRI cola larga,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_tt_short,TT short tail,CRI cola corta,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_trail,"Trail, peak",Trail con visera,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_gravel,Gravel,Gravel,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_hairnet,Classic hairnet,Chichonera,"Garage tile name, 140 px, 16 pt"
+garage.item.helmet_none,None,Sin casco,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_wrap_black,"Wrap, black",Envolvente negra,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_wrap_mirror,"Wrap, mirror",Envolvente espejo,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_shield_red,"Shield, red",Pantalla roja,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_shield_clear,"Shield, clear",Pantalla clara,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_half_white,"Half-rim, white",Media montura,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_round,Round,Redondas,"Garage tile name, 140 px, 16 pt"
+garage.item.glasses_none,None,Sin gafas,"Garage tile name, 140 px, 16 pt"
+garage.item.cap_none,None,Sin gorra,"Garage tile name, 140 px, 16 pt"
+garage.item.cap_zycle,Zycle red,Zycle roja,"Garage tile name, 140 px, 16 pt"
+garage.item.cap_white,White,Blanca,"Garage tile name, 140 px, 16 pt"
+garage.item.cap_kit,Kit colour,Color del maillot,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_crop,Crop,Corto,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_buzz,Buzz cut,Rapado,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_curly,Curly,Rizado,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_side_part,Side part,Raya al lado,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_quiff,Quiff,Tupé,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_bald,Bald,Calvo,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_bun,Bun,Moño,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_ponytail,Ponytail,Coleta,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_braid,Braid,Trenza,"Garage tile name, 140 px, 16 pt"
+garage.item.hair_long,Long,Largo,"Garage tile name, 140 px, 16 pt"
+garage.item.face_1,Face 1,Cara 1,"Garage tile name, 140 px, 16 pt"
+garage.item.face_2,Face 2,Cara 2,"Garage tile name, 140 px, 16 pt"
+garage.item.face_3,Face 3,Cara 3,"Garage tile name, 140 px, 16 pt"
+garage.item.face_4,Face 4,Cara 4,"Garage tile name, 140 px, 16 pt"
+garage.item.face_5,Face 5,Cara 5,"Garage tile name, 140 px, 16 pt"
+garage.item.face_6,Face 6,Cara 6,"Garage tile name, 140 px, 16 pt"
+garage.item.wheels_shallow,Shallow,Perfil bajo,"Garage tile name, 140 px, 16 pt"
+garage.item.wheels_50,50 mm,50 mm,"Garage tile name, 140 px, 16 pt"
+garage.item.wheels_80,80 mm,80 mm,"Garage tile name, 140 px, 16 pt"
+garage.item.wheels_disc,Disc rear,Lenticular,"Garage tile name, 140 px, 16 pt"
+garage.item.tyre_slick25,Slick 25,Slick 25,"Garage tile name, 140 px, 16 pt"
+garage.item.tyre_slick28,Slick 28,Slick 28,"Garage tile name, 140 px, 16 pt"
+garage.item.tyre_semi32,Semi-slick 32,Semislick 32,"Garage tile name, 140 px, 16 pt"
+garage.item.tyre_gravel40,Gravel 40,Gravel 40,"Garage tile name, 140 px, 16 pt"
+garage.item.tyre_knobby,Knobby 2.2 in,"Tacos 2,2""","Garage tile name, 140 px, 16 pt"
+garage.randomise,RANDOMISE,ALEATORIO,"Garage top bar button, 190 px, 16 pt"
+garage.reset,RESET,RESTABLECER,"Garage top bar button, 150 px, 16 pt"
+garage.done,DONE,LISTO,"Garage top bar primary button, 160 px, 18 pt"
+garage.rename,Long-press a preset to rename it,Mantén pulsado un ajuste para renombrarlo,"Garage hint under the preset chips, 590 px, 13 pt"
+garage.preset.renamed,Name,Nombre,"Garage preset rename field placeholder, 190 px"
+garage.cat.kit,Kit,Equipación,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.body,Body,Cuerpo,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.head,Head,Cabeza,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.bike,Bike,Bici,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.wheels,Wheels,Ruedas,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.tyres,Tyres,Neumáticos,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.cat.extras,Extras,Extras,"Garage category rail button and panel heading, 112 px at 14 pt (rail), 36 pt (heading)"
+garage.help.kit,"21 jerseys, 6 bibs, socks in 3 lengths, 6 shoes, gloves. Cosmetic only.","21 maillots, 6 culotes, calcetines de 3 alturas, 6 zapatillas, guantes. Solo estética.","Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.body,"Shapes the avatar and your aerodynamics. Sex, height and weight belong to your profile and are the same in every preset.","Da forma al avatar y a tu aerodinámica. Sexo, altura y peso son de tu perfil y valen para todos los ajustes.","Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.head,"Helmets, glasses, caps, hair and faces. The aero and TT helmets cut drag by 2 %.","Cascos, gafas, gorras, pelo y caras. Los cascos aero y de CRI reducen la resistencia un 2 %.","Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.bike,"The frame sets the riding position, the bike mass and the tyres you can fit. A TT bike gets no draft.","El cuadro fija la posición, el peso de la bici y los neumáticos posibles. Una bici de CRI no aprovecha el rebufo.","Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.wheels,Deeper wheels cut drag a little and weigh a little more.,Las ruedas de perfil alto reducen algo la resistencia y pesan un poco más.,"Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.tyres,The tyre sets rolling resistance on every surface. Tyres your frame cannot take are greyed out.,El neumático fija la resistencia a la rodadura en cada firme. Los que tu cuadro no admite salen en gris.,"Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.help.extras,Cosmetic. The bar computer and race numbers come later.,Solo estética. El ciclocomputador y los dorsales llegarán más adelante.,"Garage panel help line under the heading, 672 px, 16 pt, two lines at most"
+garage.tab.jerseys,Jerseys,Maillots,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.bibs,Bibs,Culotes,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.socks,Socks,Calcetines,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.shoes,Shoes,Zapatillas,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.gloves,Gloves,Guantes,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.helmets,Helmets,Cascos,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.glasses,Glasses,Gafas,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.caps,Caps,Gorras,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.hair,Hair,Pelo,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tab.face,Face,Cara,"Garage sub-tab chip, 126 px, 15 pt"
+garage.tag.short,SS,MC,"Garage jersey tile tag (sleeve cut), 56 px, 12 pt"
+garage.tag.long,LS,ML,"Garage jersey tile tag (sleeve cut), 56 px, 12 pt"
+garage.tag.aero,Aero,Aero,"Garage jersey tile tag (sleeve cut), 56 px, 12 pt"
+garage.tag.gilet,Gilet,Chaleco,"Garage jersey tile tag (sleeve cut), 56 px, 12 pt"
+garage.sex,Sex,Sexo,"Garage body row label, 170 px, 17 pt"
+garage.sex.female,Female,Mujer,"Garage body segment button, 200 px, 16 pt"
+garage.sex.male,Male,Hombre,"Garage body segment button, 200 px, 16 pt"
+garage.height,Height,Altura,"Garage body row label, 170 px, 17 pt"
+garage.weight,Weight,Peso,"Garage body row label, 170 px, 17 pt"
+garage.build,Build,Complexión,"Garage body row label, 170 px, 17 pt"
+garage.build.slim,Slim,Delgada,"Garage body segment button, 150 px, 16 pt"
+garage.build.athletic,Athletic,Atlética,"Garage body segment button, 150 px, 16 pt"
+garage.build.heavy,Heavy,Robusta,"Garage body segment button, 150 px, 16 pt"
+garage.skin,Skin tone,Tono de piel,"Garage body row label, 170 px, 17 pt"
+garage.colour,Colour,Color,"Garage swatch row label (frame and hair colour), 120 px, 15 pt"
+garage.bottles,Bottles,Bidones,"Garage extras row label, 170 px, 17 pt"
+garage.bottles.0,None,Ninguno,"Garage extras segment button, 150 px, 16 pt"
+garage.bottles.1,One,Uno,"Garage extras segment button, 150 px, 16 pt"
+garage.bottles.2,Two,Dos,"Garage extras segment button, 150 px, 16 pt"
+garage.view.front,FRONT,FRONTAL,"Garage viewer button, 120 px, 14 pt"
+garage.view.side,SIDE,LATERAL,"Garage viewer button, 120 px, 14 pt"
+garage.view.rear,REAR,TRASERA,"Garage viewer button, 120 px, 14 pt"
+garage.view.close,CLOSE-UP,DETALLE,"Garage viewer button (toggles the close-up), 130 px, 14 pt"
+garage.view.whole,WHOLE BIKE,BICI ENTERA,"Garage viewer button while in the close-up, 130 px, 14 pt"
+garage.rotate.on,AUTO-ROTATE ON,GIRO AUTO SÍ,"Garage viewer toggle, 190 px, 14 pt"
+garage.rotate.off,AUTO-ROTATE OFF,GIRO AUTO NO,"Garage viewer toggle, 190 px, 14 pt"
+garage.drag,Drag to rotate · scroll or pinch to zoom,Arrastra para girar · rueda o pellizca para acercar,"Garage viewer hint, 600 px, 14 pt"
+garage.caption,{0} · {1} · {2},{0} · {1} · {2},"Garage viewer caption; {0} preset name, {1} frame, {2} jersey"
+garage.page,{0} / {1},{0} / {1},"Garage tile pager; {0} page, {1} pages"
+garage.effects,Performance,Rendimiento,"Garage bars card title, 400 px, 17 pt"
+garage.bars.flat,Flat speed,Velocidad en llano,"Garage bar label, 190 px, 15 pt"
+garage.bars.flat.value,{0} at {1} W,{0} a {1} W,"Garage bar figure, right, 190 px, 14 pt; {0} speed with unit, {1} power"
+garage.bars.climb,Climbing,Escalada,"Garage bar label, 190 px, 15 pt"
+garage.bars.climb.value,{0} on {1} %,{0} al {1} %,"Garage bar figure, right, 190 px, 14 pt; {0} speed with unit, {1} gradient"
+garage.bars.light,Lightness,Ligereza,"Garage bar label, 190 px, 15 pt"
+garage.bars.mass.value,{0} in all,{0} en total,"Garage bar figure, right, 190 px, 14 pt; {0} rider and bike mass with unit"
+garage.bars.aero,Aero,Aerodinámica,"Garage bar label, 190 px, 15 pt"
+garage.bars.aero.value,CdA {0} m²,CdA {0} m²,"Garage bar figure, right, 190 px, 14 pt; {0} drag area"
+garage.bars.nodraft,NO DRAFT,SIN REBUFO,"tag on the bars card for a time-trial bike, 130 px, 13 pt bold"
+garage.effects.note,"Each bar runs from the slowest to the fastest bike the Garage can build for your weight and height. Kit, hair, glasses and extras are cosmetic.","Cada barra va de la bici más lenta a la más rápida que puedes montar en el Garaje con tu peso y altura. Equipación, pelo, gafas y extras son estéticos.","Garage bars footnote, 640 px, 12 pt, two lines at most"
+garage.tile.frame,CdA {0} · {1},CdA {0} · {1},"Garage frame tile line; {0} base CdA, {1} bike mass with unit"
+garage.tile.nodraft,No draft · CdA {0} · {1},Sin rebufo · CdA {0} · {1},"Garage TT frame tile line; {0} base CdA, {1} bike mass"
+garage.tile.wheels,Aero {0} · +{1},Aero {0} · +{1},"Garage wheel tile line; {0} drag change in percent, {1} added mass with unit"
+garage.tile.baseline,Baseline,Referencia,Garage wheel tile line for the shallow wheels
+garage.tile.tyre,Road {0} · gravel {1},Asfalto {0} · tierra {1},"Garage tyre tile line; {0} Crr on asphalt, {1} on gravel"
+garage.tile.aero,Aero {0},Aero {0},Garage helmet tile line; {0} drag change in percent
+garage.tile.notframe,Not on this frame,No en este cuadro,Garage greyed tile line (wheels or tyres the frame cannot take)
+garage.tile.visor,Hidden by the TT visor,Ocultas por la visera,Garage greyed glasses tile line under a TT helmet
+garage.repaired,Changed to fit the frame: {0}.,Cambiado para el cuadro: {0}.,Garage help line after a frame change; {0} the wheels and tyres now fitted
+test.title,TEST TOOLS,HERRAMIENTAS DE PRUEBA,"TEST card under the pause menu, title; 300 px, 22 pt"
+test.boost.lightweight,LIGHT,LIGERO,"TEST card: gives this boost; 80 px, 12 pt"
+test.boost.slipstream,SLIP,REBUFO,"TEST card: gives this boost (the stronger draft); 80 px, 12 pt"
+test.boost.drs,DRS,DRS,"TEST card: gives this boost; 80 px, 12 pt"
+test.boost.ballast,BALLAST,LASTRE,"TEST card: gives this boost; 80 px, 12 pt"
+test.boost.turbo,TURBO,IMPULSO,"TEST card: gives this boost; 80 px, 12 pt"
+test.use,USE,USAR,"TEST card: uses the boost held and continues; 64 px, 13 pt"
+test.minus_km,−1 KM,−1 KM,"TEST card: moves the jump marker back 1 km; 90 px, 13 pt"
+test.plus_km,+1 KM,+1 KM,"TEST card: moves the jump marker on 1 km; 90 px, 13 pt"
+test.next_climb,CLIMB,SUBIDA,"TEST card: marker to the next climb (3 % over 300 m); 90 px, 13 pt"
+test.next_descent,DESCENT,BAJADA,"TEST card: marker to the next descent; 90 px, 13 pt"
+test.go,GO,IR,"TEST card: jumps to the marker and continues; 96 px, 16 pt"
+test.at,{0} km  ·  {1} %  ·  {2} m,{0} km  ·  {1} %  ·  {2} m,"TEST card: the marker's point; {0} km along, {1} grade, {2} altitude; 496 px, 15 pt"
+test.no_boosts,no boosts in this ride,sin turbos en esta ruta,"TEST card, after the point: the mode has no boosts (only free ride, route and race)"
+test.none_climb,no climb ahead,no hay subida delante,"TEST card, after the point: CLIMB found nothing"
+test.none_descent,no descent ahead,no hay bajada delante,"TEST card, after the point: DESCENT found nothing"
+test.given,{0} given,recibes {0},"TEST card, after the point; {0} the boost's name"
+test.chip,TEST,PRUEBA,"ride summary chip of a test ride (not saved); 84 px, 14 pt"
+loading.status,Building the world,Construyendo el mundo,"loading screen, under the route's world, above the red bar; 760 px, 20 pt"
+home.greeting.body.paired,Coast Loop at golden hour awaits you.,El Circuito de la Costa a la hora dorada te espera.,Home greeting body with a Zycle device ready (no pairing sentence)
+home.greeting.route.paired,{0} at golden hour awaits you.,{0} a la hora dorada te espera.,Home greeting body with a chosen route and a Zycle device ready; {0} the route name
+home.stat.week.none,No rides this week yet,Aún ninguna ruta esta semana,"stat card meta when there are older rides but none this week, 222 px"
+home.stat.week.one,1 ride · {0},1 ruta · {0},"stat card meta, This week with one ride; {0} the moving time (1 h 05 min)"
+home.stat.week.many,{0} rides · {1},{0} rutas · {1},"stat card meta, This week; {0} rides, {1} the moving time"
+settings.demo.on,DEMO BIKE: ON,BICI DEMO: SÍ,"Settings switch of the demo bike (builds with the test tools only), while on; 176 px, 16 pt"
+settings.demo.off,DEMO BIKE: OFF,BICI DEMO: NO,"Settings switch of the demo bike (builds with the test tools only), while off; 176 px, 16 pt"
+loading.tip,TIP,CONSEJO,"loading screen, small label above the tip, 14 pt bold"
+loading.tip.01,Game not running smoothly? Try another graphics quality level in Settings.,¿El juego no va fluido? Prueba a cambiar el nivel de calidad de los gráficos desde el menú Ajustes.,"loading screen tip, 900 px, 22 pt, two lines at most"
+loading.tip.02,Customise your avatar's look in the Garage.,Personaliza la apariencia de tu avatar desde el menú Garaje.,loading screen tip
+loading.tip.03,Tried another wheel profile? Deeper wheels cut aerodynamic drag in exchange for a little more weight.,¿Has probado a cambiar el tipo de perfil de la rueda? Te permite mejorar la resistencia aerodinámica a cambio de aumentar ligeramente el peso.,loading screen tip
+loading.tip.04,Want extra speed? Fit an aero or time-trial (TT) helmet and you'll have less air resistance.,¿Quieres un extra de velocidad? Equípate un casco Aero o contrarreloj individual (CRI) y tendrás menor resistencia al aire.,loading screen tip
+loading.tip.05,Ride close behind another rider to save energy: Riders nearby shows when you are in the draft.,Rueda pegado a otro ciclista para ahorrar energía: el panel de ciclistas cercanos te indica cuándo vas a rebufo.,loading screen tip
+loading.tip.06,"The time-trial bike is the fastest on your own, but it gets no draft.","La bici de contrarreloj es la más rápida en solitario, pero no aprovecha el rebufo.",loading screen tip
+loading.tip.07,Your weight counts on the climbs: keep it up to date in your profile.,Tu peso cuenta en las subidas: mantenlo al día en tu perfil.,loading screen tip
+loading.tip.08,Set your FTP in your profile so the power zones and workouts fit you.,Indica tu FTP en tu perfil para que las zonas de potencia y los entrenamientos se ajusten a ti.,loading screen tip
+loading.tip.09,Don't know your FTP? Workouts has an FTP test and a ramp test.,¿No conoces tu FTP? En Entrenamientos tienes un test de FTP y un test en rampa.,loading screen tip
+loading.tip.10,"Tap CAM during a ride to switch between the rear, drone and handlebar cameras.","Toca CAM durante la ruta para cambiar entre las cámaras trasera, dron y manillar.",loading screen tip
+loading.tip.11,"Too much or too little on screen? Pick Minimal, Standard or Data-rich in Settings or in the pause menu.","¿Demasiados datos o muy pocos? Elige Mínimo, Estándar o Detallado en Ajustes o en el menú de pausa.",loading screen tip
+loading.tip.12,Prefer a clearer screen? The minimap can be turned off in Settings.,¿Prefieres una pantalla más despejada? Puedes desactivar el minimapa en Ajustes.,loading screen tip
+loading.tip.13,"At a fork, tap the way you want; otherwise you follow the highlighted one.","En un cruce, toca el camino que quieras; si no, seguirás el marcado.",loading screen tip
+loading.tip.14,"On a route or a time trial, turn on Ride against my best and chase your own ghost.","En una ruta o una contrarreloj, activa Contra mi mejor marca y persigue a tu propio fantasma.",loading screen tip
+loading.tip.15,Climbs and sprints are timed segments: your bests are kept for next time.,Las subidas y los sprints son tramos cronometrados: tus mejores marcas se guardan para la próxima vez.,loading screen tip
+loading.tip.16,Up to four riders can share one screen: try Split screen on Home.,Hasta cuatro ciclistas pueden compartir una pantalla: prueba Pantalla dividida en el inicio.,loading screen tip
+loading.tip.17,"In a race with boosts, every gate gives you one. Lightweight makes you lighter: save it for a climb.","En una carrera con turbos, cada arco te da uno. Ligero te quita peso: guárdalo para una subida.",loading screen tip
+loading.tip.18,DRS cuts your air resistance for 15 seconds: best on the flat.,El DRS reduce tu resistencia al aire durante 15 segundos: úsalo en el llano.,loading screen tip
+loading.tip.19,Slipstream only helps on a wheel: use it when you are behind another rider.,El Rebufo solo ayuda a rueda: úsalo cuando vayas detrás de otro ciclista.,loading screen tip
+loading.tip.20,"Ballast makes you heavier on a descent, so you go faster downhill.","El Lastre te hace más pesado en la bajada, así que bajas más rápido.",loading screen tip
+loading.tip.21,In ERG mode the workout sets the resistance for you: just keep pedalling.,En modo ERG el entrenamiento ajusta la resistencia por ti: tú solo sigue pedaleando.,loading screen tip
+loading.tip.22,"Make your own workout, block by block, in the workout builder.","Crea tu propio entrenamiento, bloque a bloque, con el editor de entrenamientos.",loading screen tip
+loading.tip.23,Have .zwo workout files? Import them from Workouts.,¿Tienes archivos de entrenamiento .zwo? Impórtalos desde Entrenamientos.,loading screen tip
+loading.tip.24,Every ride is saved as a FIT file you can upload to Strava or intervals.icu.,Cada ruta se guarda como archivo FIT que puedes subir a Strava o intervals.icu.,loading screen tip
+loading.tip.25,Ride with a pace partner to hold a steady effort.,Sal con una liebre para mantener un esfuerzo constante.,loading screen tip
+loading.tip.26,Stop pedalling and your moving time stops too; pedal again to carry on.,"Si dejas de pedalear, tu tiempo en movimiento se detiene; vuelve a pedalear para seguir.",loading screen tip
+loading.tip.27,Pair a heart-rate strap in Devices to see your pulse while you ride.,Empareja una banda de pulso en Dispositivos para ver tus pulsaciones mientras pedaleas.,loading screen tip
+loading.tip.28,"Tyres matter: each one rolls differently on asphalt, cobbles and gravel.","Los neumáticos importan: cada uno rueda distinto sobre asfalto, adoquín y tierra.",loading screen tip
+loading.tip.29,Add your own routes: GPX files copied into the custom routes folder appear under Custom.,Añade tus rutas: los archivos GPX que copies en la carpeta de rutas personalizadas aparecen en Personalizadas.,loading screen tip
+loading.tip.30,The Garage keeps several presets: hold one to rename it.,El Garaje guarda varios ajustes: mantén pulsado uno para renombrarlo.,loading screen tip

@@ -1,0 +1,26 @@
+# ZSim NPC personalities, read by ZSim.Core.Npc.NpcPersonalityCsv.
+# One rider per line, invariant-culture numbers, no commas inside fields; '#' lines and blank lines are ignored.
+# Units: ftpWkg and targetWkg W/kg, weightKg kg, heightCm cm, wPrimeKj kJ, rubberBandMaxGapM m (empty = no band).
+# The six pacers must match NpcCatalog.Pacers exactly (a test checks it). All names are fictional.
+id,name,country,kit,bikeType,role,ftpWkg,weightKg,heightCm,wPrimeKj,steadiness,aggression,draftSeeking,climber,sprinter,sociability,fatigueResistance,targetWkg,rubberBandMaxGapM
+pacer_marta,Marta R.,ES,zycle_white,road,pacer,2.0,61,164,13,0.95,0.1,0.3,0.5,0.2,0.9,0.7,1.5,30
+pacer_lukas,Lukas B.,DE,alta_blue,road,pacer,2.6,74,180,15,0.92,0.15,0.4,0.4,0.3,0.7,0.65,2.0,35
+pacer_carmen,Carmen V.,ES,zycle_red,road,pacer,3.2,58,165,18,0.9,0.2,0.7,0.8,0.2,0.8,0.6,2.5,40
+pacer_giulia,Giulia M.,IT,azahar_orange,road,pacer,3.8,57,167,17,0.9,0.25,0.5,0.7,0.3,0.75,0.7,3.0,40
+pacer_noah,Noah K.,NL,polder_teal,aero,pacer,4.4,75,184,21,0.9,0.3,0.5,0.4,0.5,0.6,0.75,3.5,45
+pacer_ines,Ines F.,PT,atlantico_green,aero,pacer,5.0,62,170,20,0.92,0.3,0.4,0.75,0.35,0.6,0.85,4.0,50
+
+# Companions for group rides
+companion_alba,Alba S.,ES,costa_yellow,road,companion,2.8,63,168,15,0.8,0.2,0.8,0.5,0.3,0.9,0.6,,
+companion_tom,Tom H.,GB,sierra_grey,classic,companion,2.6,80,182,16,0.7,0.3,0.6,0.3,0.5,0.8,0.5,,
+companion_freja,Freja N.,DK,albufera_teal,road,companion,3.0,60,170,15,0.85,0.25,0.7,0.6,0.3,0.7,0.65,,
+
+# Racers
+racer_rocio,Rocio M.,ES,zycle_red,aero,racer,4.1,59,166,19,0.6,0.85,0.9,0.85,0.25,0.4,0.7,,
+racer_bram,Bram D.,BE,levante_purple,aero,racer,3.9,78,185,26,0.55,0.7,0.95,0.2,0.9,0.3,0.6,,
+racer_hugo,Hugo L.,FR,calderona_green,road,racer,3.6,68,176,18,0.7,0.5,0.8,0.6,0.5,0.5,0.8,,
+
+# Traffic
+traffic_jorge,Jorge P.,ES,meseta_ochre,gravel,traffic,2.2,82,178,14,0.5,0.1,0.2,0.4,0.3,0.7,0.4,,
+traffic_hanna,Hanna W.,DE,pirineo_white,road,traffic,2.7,64,171,15,0.7,0.2,0.4,0.6,0.3,0.5,0.6,,
+traffic_reto,Reto K.,CH,velodromo_black,tt,traffic,3.4,72,181,17,0.8,0.3,0.0,0.5,0.4,0.2,0.7,,

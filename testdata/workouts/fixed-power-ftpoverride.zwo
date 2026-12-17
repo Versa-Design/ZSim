@@ -1,0 +1,18 @@
+<workout_file>
+    <author>ZSim test corpus</author>
+    <name>Fixed Power With ftpOverride (corpus)</name>
+    <description>A fixed-power workout in the way the format makes one: ftpOverride is 100 W, so each fraction is its own power in hundreds of watts and the targets do not depend on the rider's FTP. Written by hand for the ZSim test corpus.</description>
+    <sportType>bike</sportType>
+    <ftpOverride>100</ftpOverride>
+    <tags>
+        <tag name="FIXED POWER"/>
+    </tags>
+    <workout>
+        <Warmup Duration="300" PowerLow="0.6" PowerHigh="1"/>
+        <SteadyState Duration="60" Power="1"/>
+        <SteadyState Duration="60" Power="1.2"/>
+        <SteadyState Duration="60" Power="1.4"/>
+        <IntervalsT Repeat="2" OnDuration="30" OffDuration="30" OnPower="2" OffPower="1"/>
+        <Cooldown Duration="120" PowerLow="1" PowerHigh="0.5"/>
+    </workout>
+</workout_file>

@@ -1,0 +1,80 @@
+# ZSim ignore list (Unity project under UnityProject/, .NET under core/ and tools/)
+
+# --- Unity ---
+UnityProject/[Ll]ibrary/
+UnityProject/[Tt]emp/
+UnityProject/[Oo]bj/
+UnityProject/[Bb]uild/
+UnityProject/[Bb]uilds/
+UnityProject/[Ll]ogs/
+UnityProject/[Uu]ser[Ss]ettings/
+UnityProject/[Mm]emoryCaptures/
+UnityProject/[Rr]ecordings/
+UnityProject/.utmp/
+# generated at build time by com.unity.test-framework.performance
+UnityProject/Assets/Resources/PerformanceTestRun*
+UnityProject/Assets/Resources.meta
+# scenes the Unity test runner creates during a PlayMode run and normally deletes
+UnityProject/Assets/InitTestScene*
+UnityProject/Assets/AddressableAssetsData/*/*.bin*
+UnityProject/Assets/StreamingAssets/aa/
+# ZSim.BleBridge.exe, published from tools/ble-bridge by publish.ps1 before a Windows build (rebuilt, never committed)
+UnityProject/Assets/StreamingAssets/BleBridge/
+UnityProject/Assets/StreamingAssets/BleBridge.meta
+UnityProject/Assets/Plugins/Editor/JetBrains*
+UnityProject/.vs/
+UnityProject/.gradle/
+UnityProject/.consulo/
+UnityProject/ExportedObj/
+UnityProject/*.csproj
+UnityProject/*.unityproj
+UnityProject/*.sln
+UnityProject/*.slnx
+UnityProject/*.suo
+UnityProject/*.tmp
+UnityProject/*.user
+UnityProject/*.userprefs
+UnityProject/*.pidb
+UnityProject/*.booproj
+UnityProject/*.svd
+UnityProject/*.pdb
+UnityProject/*.mdb
+UnityProject/*.opendb
+UnityProject/*.VC.db
+UnityProject/*.pidb.meta
+UnityProject/*.pdb.meta
+UnityProject/*.mdb.meta
+UnityProject/sysinfo.txt
+UnityProject/*.apk
+UnityProject/*.aab
+UnityProject/*.unitypackage
+UnityProject/*.app
+UnityProject/crashlytics-build.properties
+
+# --- .NET (core/, tools/) ---
+bin/
+obj/
+core/artifacts/
+TestResults/
+*.user
+*.suo
+.vs/
+.idea/
+*.swp
+*~
+
+# --- Build outputs, downloads and captures ---
+builds/
+
+# --- Personal settings of coding agents and editors ---
+.claude/settings.local.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Poly Haven hero models are optional and large: tools/import-cc0-assets.py --models light|all copies them here
+# from builds/downloads, and nothing committed refers to them
+UnityProject/Assets/ZSim/ThirdParty/PolyHaven/Models/
+UnityProject/Assets/ZSim/ThirdParty/PolyHaven/Models.meta

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    ZSim.Core: physics, protocol codecs, gear model, NPC brains, session logic.
+    These sources are also compiled by Unity 6.3 through an assembly definition that points at this folder,
+    so: netstandard2.1, C# 9, no UnityEngine, nothing that needs a newer runtime. The only NuGet package is
+    Newtonsoft.Json, which Unity supplies as com.unity.nuget.newtonsoft-json.
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace>ZSim.Core</RootNamespace>
+    <AssemblyName>ZSim.Core</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>

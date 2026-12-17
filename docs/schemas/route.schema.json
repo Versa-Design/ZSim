@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zycle:zsim:route:1",
+  "title": "ZSim route (route.json)",
+  "description": "Runtime route format shared by hand-made worlds and Any-Route worlds. See docs/route-format.md for the semantics and the validator rules that JSON Schema cannot express.",
+  "type": "object",
+  "required": ["id", "name", "world", "version", "lengthM", "ascentM", "samples"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema": { "const": "zsim-route/1" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "world": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "lengthM": { "type": "number", "exclusiveMinimum": 0, "maximum": 300000 },
+    "ascentM": { "type": "number", "minimum": 0 },
+    "direction": { "enum": ["forward", "reverse"], "default": "forward" },
+    "loop": { "type": "boolean", "default": false },
+    "laps": { "type": "integer", "minimum": 1, "default": 1 },
+    "roadDefaults": { "$ref": "#/$defs/roadProps" },
+    "samples": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/sample" } },
+    "segments": { "type": "array", "default": [], "items": { "$ref": "#/$defs/segment" } },
+    "junctions": { "type": "array", "default": [], "items": { "$ref": "#/$defs/junction" } },
+    "spawns": { "type": "array", "default": [0], "minItems": 1, "items": { "type": "number", "minimum": 0 } },
+    "cameras": { "type": "array", "default": [], "items": { "$ref": "#/$defs/camera" } },
+    "defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "timeOfDay": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$", "default": "17:30" },
+        "weather": { "enum": ["clear", "scattered", "overcast", "rain", "fog"], "default": "clear" }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": { "enum": ["authored", "gpx", "fit", "library", "drawn"] },
+        "sourceId": { "type": "string", "maxLength": 128 },
+        "generator": { "type": "string", "maxLength": 64 },
+        "seed": { "type": "string", "maxLength": 64 },
+        "biome": { "enum": ["mediterranean", "alpine", "gravel", "desert"] },
+        "createdUtc": { "type": "string", "maxLength": 32 }
+      }
+    }
+  },
+  "$defs": {
+    "roadProps": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "surface": { "enum": ["asphalt", "cobbles", "gravel", "dirt", "wood"], "default": "asphalt" },
+        "width": { "type": "number", "minimum": 2, "maximum": 20, "default": 6.0 },
+        "bank": { "type": "number", "minimum": -45, "maximum": 45, "default": 0 },
+        "lanes": { "enum": [1, 3, 5], "default": 5 },
+        "cover": { "enum": ["open", "tunnel", "bridge", "covered"], "default": "open" }
+      }
+    },
+    "sample": {
+      "type": "object",
+      "required": ["s", "x", "y", "z", "grade"],
+      "additionalProperties": false,
+      "properties": {
+        "s": { "type": "number", "minimum": 0 },
+        "x": { "type": "number" },
+        "y": { "type": "number", "minimum": -500, "maximum": 9000 },
+        "z": { "type": "number" },
+        "grade": { "type": "number", "minimum": -20, "maximum": 20 },
+        "surface": { "enum": ["asphalt", "cobbles", "gravel", "dirt", "wood"] },
+        "width": { "type": "number", "minimum": 2, "maximum": 20 },
+        "bank": { "type": "number", "minimum": -45, "maximum": 45 },
+        "lanes": { "enum": [1, 3, 5] },
+        "cover": { "enum": ["open", "tunnel", "bridge", "covered"] }
+      }
+    },
+    "segment": {
+      "type": "object",
+      "required": ["id", "type", "startS", "endS", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+        "type": { "enum": ["sprint", "kom", "lap"] },
+        "startS": { "type": "number", "minimum": 0 },
+        "endS": { "type": "number", "minimum": 0 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "category": { "enum": ["4", "3", "2", "1", "HC"] }
+      }
+    },
+    "junction": {
+      "type": "object",
+      "required": ["s", "branches", "default"],
+      "additionalProperties": false,
+      "properties": {
+        "s": { "type": "number", "minimum": 0 },
+        "branches": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["route", "lane"],
+            "additionalProperties": false,
+            "properties": {
+              "route": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+              "lane": { "type": "integer", "minimum": -2, "maximum": 2 },
+              "toS": { "type": "number", "minimum": 0, "default": 0 },
+              "turn": { "enum": ["left", "right", "straight"] },
+              "label": { "type": "string", "maxLength": 60 }
+            }
+          }
+        },
+        "default": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "prompt": { "type": "number", "minimum": 50, "maximum": 500, "default": 150 }
+      }
+    },
+    "camera": {
+      "type": "object",
+      "required": ["s", "type", "pos"],
+      "additionalProperties": false,
+      "properties": {
+        "s": { "type": "number", "minimum": 0 },
+        "type": { "enum": ["landmark", "drone"] },
+        "pos": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+        "lookAt": {
+          "oneOf": [
+            { "const": "rider" },
+            { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } }
+          ]
+        },
+        "fov": { "type": "number", "minimum": 20, "maximum": 90 },
+        "duration": { "type": "number", "minimum": 1, "maximum": 60 }
+      }
+    }
+  }
+}

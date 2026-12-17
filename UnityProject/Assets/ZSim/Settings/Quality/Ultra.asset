@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 919e9c73e5aee304db9e34ab1e61f9fb, type: 3}
+  m_Name: Ultra
+  m_EditorClassIdentifier: ZSim.Unity.Runtime::ZSim.Unity.QualityTierAsset
+  tier: 3
+  minRenderScale: 0.67
+  maxRenderScale: 1
+  spatialTemporalUpscaling: 1
+  shadowCascades: 4
+  shadowResolution: 4096
+  shadowDistanceM: 150
+  softShadows: 1
+  drawDistanceM: 3000
+  vegetationDensity: 1
+  screenSpaceAmbientOcclusion: 1
+  screenSpaceReflections: 1
+  volumetrics: 2
+  postProcessing: 3
+  water: 3
+  visibleNpcCrowd: 60
+  targetFps: 60

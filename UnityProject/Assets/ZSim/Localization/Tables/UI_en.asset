@@ -1,0 +1,3379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: cb11af88991490f499cad19086e9ca51, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1015312384
+    m_Localized: READY TO RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449728
+    m_Localized: Ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449729
+    m_Localized: Free ride, routes, races, time trials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1061449730
+    m_Localized: Workouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644032
+    m_Localized: ERG, FTP tests, your own .zwo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644033
+    m_Localized: Garage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585673
+    m_Localized: Saved to {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644035
+    m_Localized: History
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585672
+    m_Localized: SHARE .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585671
+    m_Localized: SAVE .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585670
+    m_Localized: SHARE IMAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585669
+    m_Localized: No workouts of your own yet. Press + NEW to build one, or IMPORT
+      .ZWO to bring workout files (.zwo) from Downloads, Drive or any app that keeps
+      files.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585668
+    m_Localized: EXPORT .ZWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644044
+    m_Localized: "Coast Loop \xB7 golden hour"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644045
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644046
+    m_Localized: Coast Loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644047
+    m_Localized: "Routes \xB7 Coast Loop \xB7 {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413384
+    m_Localized: Customise your avatar's look in the Garage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413383
+    m_Localized: Game not running smoothly? Try another graphics quality level in
+      Settings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413382
+    m_Localized: TIP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644051
+    m_Localized: RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644052
+    m_Localized: ROUTES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644053
+    m_Localized: This week
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644054
+    m_Localized: No rides yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644055
+    m_Localized: Last ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644056
+    m_Localized: No rides yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585667
+    m_Localized: .FIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644058
+    m_Localized: ZSim V{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644059
+    m_Localized: "{0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644060
+    m_Localized: metric
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644061
+    m_Localized: imperial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644062
+    m_Localized: Split screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585666
+    m_Localized: 2 to 4 riders on one screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644064
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644065
+    m_Localized: Good morning.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644066
+    m_Localized: Good afternoon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644067
+    m_Localized: Good evening.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644068
+    m_Localized: Coast Loop at golden hour awaits you. Pair your Zycle trainer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644069
+    m_Localized: "{0} \xB7 ready"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644070
+    m_Localized: "Demo bike \xB7 ready"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644071
+    m_Localized: "No device \xB7 pair in Devices"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644072
+    m_Localized: Heart rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644073
+    m_Localized: No heart rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644074
+    m_Localized: QUIT ZSIM?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644075
+    m_Localized: Your rides are saved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644076
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644077
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644078
+    m_Localized: WORKOUTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644079
+    m_Localized: Your FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644080
+    m_Localized: START WORKOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644081
+    m_Localized: Page {0} of {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644083
+    m_Localized: FTP test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644084
+    m_Localized: GARAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987779
+    m_Localized: Azahar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987778
+    m_Localized: Zycle Team Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987777
+    m_Localized: Zycle Black
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987776
+    m_Localized: Zycle White
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414749044736
+    m_Localized: Zycle Red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644090
+    m_Localized: HISTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644091
+    m_Localized: OPEN FOLDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644092
+    m_Localized: No rides yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644093
+    m_Localized: Finished rides and workouts are saved as FIT files (with a summary.json)
+      in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644094
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644095
+    m_Localized: Quality tier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644096
+    m_Localized: LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644097
+    m_Localized: MEDIUM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644098
+    m_Localized: HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644099
+    m_Localized: ULTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644100
+    m_Localized: HUD preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644101
+    m_Localized: MINIMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644102
+    m_Localized: STANDARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644103
+    m_Localized: DATA-RICH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644104
+    m_Localized: Diagnostics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644105
+    m_Localized: OPEN DATA FOLDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644106
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644107
+    m_Localized: ENGLISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644108
+    m_Localized: "ESPA\xD1OL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644109
+    m_Localized: '{0} {1} up'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644110
+    m_Localized: Rider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644111
+    m_Localized: DEVICES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644112
+    m_Localized: Zycle device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644113
+    m_Localized: Required
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644114
+    m_Localized: Demo bike (simulated)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644115
+    m_Localized: DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644116
+    m_Localized: "Always available \xB7 no Bluetooth needed \xB7 rides are not saved
+      to PBs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644117
+    m_Localized: Is this your device? Pedal and watch the numbers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644118
+    m_Localized: RECONNECTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413381
+    m_Localized: 'DEMO BIKE: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644120
+    m_Localized: DISCONNECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644121
+    m_Localized: FORGET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413380
+    m_Localized: 'DEMO BIKE: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413379
+    m_Localized: "{0} rides \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413378
+    m_Localized: "1 ride \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413377
+    m_Localized: No rides this week yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413376
+    m_Localized: '{0} at golden hour awaits you.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644127
+    m_Localized: Heart rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644128
+    m_Localized: "Optional \xB7 chest strap, armband or watch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644129
+    m_Localized: Any sensor that broadcasts standard Bluetooth heart rate works.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644130
+    m_Localized: bpm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644131
+    m_Localized: ZSim reconnects to these devices automatically at start and after
+      a drop.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644132
+    m_Localized: BLUETOOTH PERMISSION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644133
+    m_Localized: RETRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644134
+    m_Localized: CONTINUE WITHOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644135
+    m_Localized: DIAGNOSTICS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644136
+    m_Localized: BLUETOOTH DIAGNOSTICS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644137
+    m_Localized: CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644138
+    m_Localized: RESCAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644139
+    m_Localized: ROUTES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969903276032
+    m_Localized: Coast Loop at golden hour awaits you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644141
+    m_Localized: ALL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644145
+    m_Localized: FAMOUS CLIMBS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644146
+    m_Localized: CUSTOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644147
+    m_Localized: RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644148
+    m_Localized: PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644149
+    m_Localized: NEW RIDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644150
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644151
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644152
+    m_Localized: FTP (W)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644153
+    m_Localized: Weight ({0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644154
+    m_Localized: Units
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644155
+    m_Localized: METRIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644156
+    m_Localized: IMPERIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644157
+    m_Localized: Power zones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644158
+    m_Localized: AUTOMATIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644159
+    m_Localized: CUSTOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644160
+    m_Localized: Up to {0} riders on one device.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644161
+    m_Localized: 'New rider added: give them a name, FTP and weight.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644162
+    m_Localized: The last rider cannot be deleted.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644163
+    m_Localized: '{0} deleted.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644164
+    m_Localized: Six zone limits are needed (zones 1 to 6; zone 7 has none).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644165
+    m_Localized: Zone {0} must end between {1} and {2} % of FTP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644166
+    m_Localized: Zone {0} must end above zone {1}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644167
+    m_Localized: Recovery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644168
+    m_Localized: Endurance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644169
+    m_Localized: Tempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644170
+    m_Localized: Threshold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644171
+    m_Localized: VO2max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644172
+    m_Localized: Anaerobic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644173
+    m_Localized: Neuromuscular
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644177
+    m_Localized: Famous Climbs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644178
+    m_Localized: Custom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644179
+    m_Localized: City world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644180
+    m_Localized: Mountain world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644181
+    m_Localized: Coast world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644182
+    m_Localized: Authored route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644183
+    m_Localized: Profile approximation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644184
+    m_Localized: GPX import
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644185
+    m_Localized: "{0}\u2013{1} of {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644186
+    m_Localized: '{0} route'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644187
+    m_Localized: '{0} routes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644188
+    m_Localized: Drop GPX or route.json files into {0}; they are listed here the
+      next time this screen opens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644189
+    m_Localized: No routes in this category yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644190
+    m_Localized: 'Custom routes: GPX or route.json files dropped into {0} are listed
+      under Custom'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644191
+    m_Localized: '{0} file could not be read: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644192
+    m_Localized: '{0} files could not be read: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644193
+    m_Localized: "Source: {0}  \xB7  {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644194
+    m_Localized: '{0} loop'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644195
+    m_Localized: "ZSim demo ride \xB7 virtual rider on the demo bike"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743211733872640
+    m_Localized: Others
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743211666763776
+    m_Localized: OTHERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644198
+    m_Localized: bpm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644199
+    m_Localized: time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644200
+    m_Localized: lap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644201
+    m_Localized: '{0} elev'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644202
+    m_Localized: '{0} up'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644203
+    m_Localized: Next 500 m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644204
+    m_Localized: RING 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644205
+    m_Localized: Gear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644206
+    m_Localized: Gear {0} / {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644207
+    m_Localized: "Sprocket <b>{0}</b> \xB7 {1} T"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644208
+    m_Localized: PAUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644209
+    m_Localized: RESUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644210
+    m_Localized: Avg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644211
+    m_Localized: Route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644212
+    m_Localized: "Route \xB7 {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644213
+    m_Localized: PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644214
+    m_Localized: "Space or Esc continues \xB7 H shows the controls"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644215
+    m_Localized: MINIMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644216
+    m_Localized: STANDARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644217
+    m_Localized: DATA-RICH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644218
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644219
+    m_Localized: EXIT TO MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644220
+    m_Localized: "{0}  \xB7  {1}  \xB7  {2} W avg  \xB7  {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644221
+    m_Localized: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644222
+    m_Localized: Keyboard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644223
+    m_Localized: "<b>Space</b>  pause / continue\n<b>1 \xB7 5 \xB7 7</b>  camera:
+      rear, drone, handlebar\n<b>2\u20134, 6, 8\u20139</b>  the nearest of those\n<b>C</b> 
+      next camera\n<b>Up / Down</b>  shift up / down\n<b>H</b>  this help\n<b>Esc</b> 
+      pause menu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644224
+    m_Localized: Phone and tablet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644225
+    m_Localized: '<b>PAUSE</b>  pause / continue
+
+      <b>CAM</b>  next camera
+
+      <b>?</b> 
+      this help'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644226
+    m_Localized: CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644227
+    m_Localized: You
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644228
+    m_Localized: on target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644229
+    m_Localized: faster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644230
+    m_Localized: slower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644231
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644232
+    m_Localized: finish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644233
+    m_Localized: free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644234
+    m_Localized: Left in interval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644235
+    m_Localized: Target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644236
+    m_Localized: Workout finished
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644237
+    m_Localized: "Start pedalling to begin \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644238
+    m_Localized: "{0}  \xB7  PAUSED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644239
+    m_Localized: "Total  {0} left  \xB7  {1} %"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644240
+    m_Localized: Warm-up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644241
+    m_Localized: Cool-down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644242
+    m_Localized: Ramp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644243
+    m_Localized: Free ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644244
+    m_Localized: Max effort
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644245
+    m_Localized: Recover {0} of {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644246
+    m_Localized: Effort {0} of {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644247
+    m_Localized: Steady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565896
+    m_Localized: Climb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565895
+    m_Localized: Distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565894
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565893
+    m_Localized: Race
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565892
+    m_Localized: FTP test
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565891
+    m_Localized: Workout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565890
+    m_Localized: Watt Lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644255
+    m_Localized: Estimated FTP  <b>{0} W</b>  <color=#FFFFFF7A>(now {1} W)</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644256
+    m_Localized: USE {0} W
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644257
+    m_Localized: <color=#FFFFFF7A>Saved as</color> {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644258
+    m_Localized: '<color=#FFFFFF7A>Not saved: the ride was under {0} s or recorded
+      nothing.</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644259
+    m_Localized: DONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644260
+    m_Localized: OPEN FOLDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644261
+    m_Localized: Bluetooth on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644262
+    m_Localized: "Bluetooth on \xB7 bridge ready"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644263
+    m_Localized: "Bluetooth \xB7 bridge starting\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644264
+    m_Localized: "Bluetooth bridge failed \xB7 see the log"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644265
+    m_Localized: Bluetooth bridge {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644266
+    m_Localized: Bluetooth not available on this build yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644267
+    m_Localized: Bluetooth bridge missing from this Windows build
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644268
+    m_Localized: Android Bluetooth is not available in the editor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644269
+    m_Localized: Android Bluetooth exists only in Android builds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644270
+    m_Localized: This phone has no Bluetooth LE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644271
+    m_Localized: "Bluetooth is off \xB7 turn it on to find your device"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644272
+    m_Localized: "Bluetooth is turning on\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644273
+    m_Localized: Allow Nearby devices to find your device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644274
+    m_Localized: Allow location to find your device (Android 10 and 11 need it for
+      Bluetooth)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644275
+    m_Localized: Turn on Location to find your device (Android 10 and 11 need it
+      for Bluetooth)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644276
+    m_Localized: 'Bluetooth unavailable: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644277
+    m_Localized: Not connected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644278
+    m_Localized: Scanning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644279
+    m_Localized: "Connecting\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644280
+    m_Localized: "Reading services\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644281
+    m_Localized: "Configuring\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644282
+    m_Localized: Ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644283
+    m_Localized: "Connection lost \xB7 reconnecting"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644284
+    m_Localized: Disconnected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644285
+    m_Localized: "Bluetooth permission denied \xB7 RETRY in the panel or allow it
+      in the Android settings"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644286
+    m_Localized: "Scanning \xB7 {0} devices nearby"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644287
+    m_Localized: "Scanning \xB7 {0} nearby, no Zycle device yet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644288
+    m_Localized: Not listed? Switch the device on and close other apps that use it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644289
+    m_Localized: Zycle devices appear here once this build has a Bluetooth stack
+      (Windows bridge, Android/iOS plugin).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418893508608
+    m_Localized: TRAINER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644291
+    m_Localized: "ID \u2026{0} \xB7 FTMS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644292
+    m_Localized: "ID \u2026{0} \xB7 FTMS \xB7 limited features"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644293
+    m_Localized: CONNECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644294
+    m_Localized: USE DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644295
+    m_Localized: IN USE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644296
+    m_Localized: Demo bike (simulated)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644297
+    m_Localized: "Always available \xB7 no Bluetooth needed \xB7 rides are not saved
+      to PBs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644298
+    m_Localized: "Ready \xB7 {0} virtual gears, {1} W steady rider"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644299
+    m_Localized: "Firmware {0} \xB7 serial {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644300
+    m_Localized: Not available on this build yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644301
+    m_Localized: "Scanning\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644302
+    m_Localized: Heart rate sensor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644303
+    m_Localized: "Battery {0} % \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644304
+    m_Localized: Nearby devices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644305
+    m_Localized: "ZSim needs the Bluetooth permission ({0}) to find your Zycle device
+      and your heart-rate sensor. Tap RETRY to ask again, or allow it under Android
+      Settings \u2192 Apps \u2192 ZSim \u2192 Permissions."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644306
+    m_Localized: "{0} \xB7 {1} devices nearby \xB7 Zycle device {2} \xB7 {3} log
+      entries"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644307
+    m_Localized: No Bluetooth events yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644308
+    m_Localized: 'The Android Bluetooth log fills on a phone. This build: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644309
+    m_Localized: Windows bridge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644310
+    m_Localized: no Bluetooth stack.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644311
+    m_Localized: Gears
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644315
+    m_Localized: Chainrings and sprockets as the bike reports them, every combination
+      sorted into one ladder.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644316
+    m_Localized: "<b>Gear ladder</b>   \xB7   {0} gears"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644317
+    m_Localized: S
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644318
+    m_Localized: 'Read-only: ZSim shows the gears the bike has and does not change
+      them.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644322
+    m_Localized: P{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644323
+    m_Localized: SPLIT SCREEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644324
+    m_Localized: "Pedal to join \xB7 up to four riders on one screen \xB7 free ride,
+      nothing is recorded"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644325
+    m_Localized: Demo rider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644326
+    m_Localized: Simulated bike, steady power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644327
+    m_Localized: 'Simulated bike, steady power
+
+      Uses its boosts by itself'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644328
+    m_Localized: Boost button ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644329
+    m_Localized: Boosts start by themselves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644330
+    m_Localized: 'Boost: key F{0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644331
+    m_Localized: "Joining\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644332
+    m_Localized: Free seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644333
+    m_Localized: Pedal a bike for a moment to take this seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644334
+    m_Localized: Bike
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644335
+    m_Localized: Weight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644336
+    m_Localized: REMOVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644337
+    m_Localized: 'Bluetooth permission denied: only demo riders can join'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644338
+    m_Localized: "{0} \xB7 demo riders can still join"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644339
+    m_Localized: "{0} \xB7 bikes heard {1} \xB7 ready {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644340
+    m_Localized: connecting {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644341
+    m_Localized: Switch the bikes on.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644342
+    m_Localized: Two riders or more start a split-screen ride.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644343
+    m_Localized: Route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644344
+    m_Localized: "{0} \xB7 {1:0.0} km"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644345
+    m_Localized: "{0} \xB7 {1:0.0} km \xB7 {2:0} m up"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644346
+    m_Localized: Race
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644347
+    m_Localized: FREE RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644348
+    m_Localized: DISTANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644349
+    m_Localized: TIME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644350
+    m_Localized: 'No finish line: ride as long as you like'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644351
+    m_Localized: Then the line appears 500 m ahead of the leader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644352
+    m_Localized: 'This road ends first: the finish is at its end'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644353
+    m_Localized: First to the line; the rest have 2 minutes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644354
+    m_Localized: BOOSTS ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644355
+    m_Localized: BOOSTS OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644356
+    m_Localized: AUTO-USE ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644357
+    m_Localized: AUTO-USE OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644358
+    m_Localized: START RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644359
+    m_Localized: ADD DEMO RIDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644360
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644361
+    m_Localized: 1st
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644362
+    m_Localized: 2nd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644363
+    m_Localized: 3rd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644364
+    m_Localized: 4th
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644365
+    m_Localized: leading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644366
+    m_Localized: no bike data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644367
+    m_Localized: gear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644368
+    m_Localized: '{0:1} km to go'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644369
+    m_Localized: '{0:1} mi to go'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644370
+    m_Localized: FINISH {0:0} m
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644371
+    m_Localized: FINISH {0:0} ft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644372
+    m_Localized: ends in {0}:{1:00}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644373
+    m_Localized: '{0}:{1:00} left'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644374
+    m_Localized: FINISHED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644375
+    m_Localized: "FINISHED \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644376
+    m_Localized: NO BOOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302022
+    m_Localized: TURBO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302021
+    m_Localized: BALLAST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644379
+    m_Localized: DRS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302020
+    m_Localized: SLIP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302019
+    m_Localized: LIGHT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644382
+    m_Localized: ride through the flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644383
+    m_Localized: starts by itself
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644384
+    m_Localized: needs a descent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644385
+    m_Localized: hold shifter button 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644386
+    m_Localized: press F{0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644387
+    m_Localized: STANDINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644388
+    m_Localized: RESULTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644389
+    m_Localized: time limit after the winner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1065644390
+    m_Localized: BACK TO MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360862146560
+    m_Localized: FREE RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700992
+    m_Localized: ROUTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700993
+    m_Localized: WATT LOCK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700994
+    m_Localized: Laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700995
+    m_Localized: To the end of the route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700996
+    m_Localized: Target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700997
+    m_Localized: No finish line
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700998
+    m_Localized: To the end of the road
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895700999
+    m_Localized: 'Your best: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701000
+    m_Localized: 'Your best for {1} laps: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701001
+    m_Localized: No best on this route yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701002
+    m_Localized: 'segment bests: {0} of {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701003
+    m_Localized: KOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701004
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701005
+    m_Localized: No best yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701006
+    m_Localized: Best {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701007
+    m_Localized: '{0} to go'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701008
+    m_Localized: 'demo bike: not a best'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701009
+    m_Localized: NEW BEST!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701010
+    m_Localized: +{0} on your best
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701011
+    m_Localized: LAP {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701012
+    m_Localized: FINISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701013
+    m_Localized: SUMMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565889
+    m_Localized: Route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701015
+    m_Localized: VAM {0} m/h
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565888
+    m_Localized: Free ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701017
+    m_Localized: (previous {0})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701018
+    m_Localized: 'Your best: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701019
+    m_Localized: WATT LOCK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 257360895701020
+    m_Localized: + / - keys, 5 W
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048745205760
+    m_Localized: Ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565897
+    m_Localized: Avg power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565898
+    m_Localized: Normalized power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565899
+    m_Localized: Max power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565900
+    m_Localized: Intensity (IF)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565901
+    m_Localized: TSS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565902
+    m_Localized: Work
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565903
+    m_Localized: Avg cadence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565904
+    m_Localized: Avg heart rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565905
+    m_Localized: Avg speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565906
+    m_Localized: Time in zones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565907
+    m_Localized: Time in zones (your custom zones)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565908
+    m_Localized: No power data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565909
+    m_Localized: Power curve (best average, W)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565910
+    m_Localized: Segments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565911
+    m_Localized: BEST!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565912
+    m_Localized: +{0} more
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565913
+    m_Localized: Intervals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565914
+    m_Localized: Laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565915
+    m_Localized: Lap {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565916
+    m_Localized: SAVE IMAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585665
+    m_Localized: No workouts yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565918
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565919
+    m_Localized: DELETE THIS RIDE?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565920
+    m_Localized: Its FIT file and summary are removed from this device.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282048774565921
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288616412901376
+    m_Localized: Effort {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288616454844416
+    m_Localized: Recovery {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341539020894208
+    m_Localized: MEDITERRANEAN COAST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 341539075420160
+    m_Localized: Mediterranean Coast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079037960192
+    m_Localized: FORK AHEAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903232
+    m_Localized: YOUR ROUTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903233
+    m_Localized: DEFAULT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903234
+    m_Localized: "<b>Left / Right</b>  choose  \xB7  or click a way"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903235
+    m_Localized: Tap a way, or ride on for the highlighted one
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903236
+    m_Localized: Now on {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903237
+    m_Localized: towards {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903238
+    m_Localized: off your route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 366079079903239
+    m_Localized: back on your route
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327684464640
+    m_Localized: ALL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407680
+    m_Localized: ENDURANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407681
+    m_Localized: TEMPO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407682
+    m_Localized: SWEET SPOT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407683
+    m_Localized: THRESHOLD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407684
+    m_Localized: VO2 MAX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407685
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407686
+    m_Localized: RECOVERY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 373327726407687
+    m_Localized: TESTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165141553152
+    m_Localized: MY WORKOUTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662016
+    m_Localized: IMPORT .ZWO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458256932864
+    m_Localized: WORKOUT BUILDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585664
+    m_Localized: Last workout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662019
+    m_Localized: 'No workouts of your own yet. Press + NEW to build one, or copy
+      workout files (.zwo) into this folder:
+
+      {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662020
+    m_Localized: Or press IMPORT .ZWO to pick them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900431642624
+    m_Localized: RIDE {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662022
+    m_Localized: Your own workouts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662023
+    m_Localized: Build your own workouts with + NEW, or bring .zwo files made in
+      other training apps. They ride in ERG mode at your FTP; their names and texts
+      are shown as written.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662024
+    m_Localized: Not imported
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662025
+    m_Localized: The file is too large for a workout (more than 1 MB).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662026
+    m_Localized: The file could not be opened. Another app may be using it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662027
+    m_Localized: This is not a valid workout file.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662028
+    m_Localized: Another file gives the same workout name. Rename one of the two
+      files.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662029
+    m_Localized: Import workout files
+    m_Metadata:
+      m_Items: []
+  - m_Id: 629165208662030
+    m_Localized: Workout files (*.zwo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847424
+    m_Localized: My workout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847425
+    m_Localized: UNDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847426
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847427
+    m_Localized: SAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847428
+    m_Localized: SAVE AND RIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847429
+    m_Localized: Duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847430
+    m_Localized: Your FTP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847431
+    m_Localized: Blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847432
+    m_Localized: IF and TSS estimated from the targets (free ride counted at 55 %).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847433
+    m_Localized: Targets in watts converted to % FTP at {0} W.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847434
+    m_Localized: 'Could not save the workout: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847435
+    m_Localized: "Add a block \xB7 drag it onto the timeline, or tap to add it after
+      the selected block"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847436
+    m_Localized: Warm-up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847437
+    m_Localized: Steady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847438
+    m_Localized: Intervals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847439
+    m_Localized: Ramp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847440
+    m_Localized: Free ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847441
+    m_Localized: Max effort
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847442
+    m_Localized: Cool-down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847443
+    m_Localized: "block {0} of {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847444
+    m_Localized: 'No blocks yet: drag a block from the palette onto the timeline,
+      or tap one to add it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847445
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847446
+    m_Localized: Power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847447
+    m_Localized: From
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847448
+    m_Localized: To
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847449
+    m_Localized: Cadence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847450
+    m_Localized: Repeats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847451
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847452
+    m_Localized: On power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847453
+    m_Localized: On cadence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847454
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847455
+    m_Localized: Off power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847456
+    m_Localized: Off cadence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847457
+    m_Localized: Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847458
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 680574281084928
+    m_Localized: IF and TSS estimated from the targets (free ride counted at 55 %,
+      max effort at 120 %).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847462
+    m_Localized: 'No target: ride as you feel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847463
+    m_Localized: 'No target: all out.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847464
+    m_Localized: "Watts are at your FTP of {0} W. Click a number to type it; hold
+      \u2212 or + to repeat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847465
+    m_Localized: MOVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847466
+    m_Localized: DUPLICATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847467
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847468
+    m_Localized: Drop to insert as block {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847469
+    m_Localized: Drop to move to place {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847470
+    m_Localized: LEAVE WITHOUT SAVING?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847471
+    m_Localized: Your changes to {0} will be lost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847472
+    m_Localized: LEAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847473
+    m_Localized: KEEP EDITING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847474
+    m_Localized: + NEW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847475
+    m_Localized: EDIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847476
+    m_Localized: COPY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847477
+    m_Localized: '{0} (copy)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847478
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847479
+    m_Localized: DELETE THIS WORKOUT?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847480
+    m_Localized: '{0} is removed from this device (the file {1}).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847481
+    m_Localized: DELETE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665458319847482
+    m_Localized: KEEP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119599951872
+    m_Localized: Riders nearby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119646089216
+    m_Localized: You
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1760119646089217
+    m_Localized: draft {0} %
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351926857728
+    m_Localized: PACER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800768
+    m_Localized: "{0} \xB7 {1} \xB7 a group of {2} riders"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800769
+    m_Localized: 'RUBBER BAND: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800770
+    m_Localized: 'RUBBER BAND: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800771
+    m_Localized: Keep me within
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800772
+    m_Localized: With the group
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800773
+    m_Localized: Group {0} ahead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800774
+    m_Localized: Group {0} behind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1772351968800775
+    m_Localized: Pace partner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360415764480
+    m_Localized: RACE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707520
+    m_Localized: Riders
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707521
+    m_Localized: Laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707522
+    m_Localized: 'RACE OF TRUTH: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707523
+    m_Localized: 'RACE OF TRUTH: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707524
+    m_Localized: 'Your category: {0} ({1} W/kg)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707525
+    m_Localized: Ahead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707526
+    m_Localized: Behind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707527
+    m_Localized: To go
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707528
+    m_Localized: SPRINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707529
+    m_Localized: KOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707530
+    m_Localized: GO!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707531
+    m_Localized: 'Pedal to start: the field waits in the pen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707532
+    m_Localized: "Race \xB7 {0} \xB7 {1}{2} riders \xB7 Category {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707533
+    m_Localized: '{0} laps'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707534
+    m_Localized: "Results \xB7 {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707535
+    m_Localized: "Category {0} \xB7 {1} \xB7 {2} riders \xB7 you finished {3}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707536
+    m_Localized: Rider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707537
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707538
+    m_Localized: Gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707539
+    m_Localized: DONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707540
+    m_Localized: '{0} pts'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707541
+    m_Localized: +{0} pts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707542
+    m_Localized: '{0} of {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707543
+    m_Localized: Category {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707544
+    m_Localized: Sprint jersey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1789360457707545
+    m_Localized: KOM jersey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110728523776
+    m_Localized: TIME TRIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272512
+    m_Localized: 'RIDE AGAINST MY BEST: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272513
+    m_Localized: 'RIDE AGAINST MY BEST: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272514
+    m_Localized: 'Ghost of your best: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272515
+    m_Localized: 'No ghost yet: set a best on this route first (not on the demo bike)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272516
+    m_Localized: VS YOUR BEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272517
+    m_Localized: TIME TRIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272518
+    m_Localized: Best {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272519
+    m_Localized: Splits at every lap, sprint, KOM and 5 km
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272520
+    m_Localized: "Split {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272521
+    m_Localized: lap {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272522
+    m_Localized: km {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1812110766272523
+    m_Localized: Time trial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2502432617951232
+    m_Localized: NORTHERN VALLEYS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2502432672477184
+    m_Localized: Northern Valleys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196166553600
+    m_Localized: "<b>Bike</b>  \xB7  {0}  \xB7  {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074690
+    m_Localized: Zycle Official
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074689
+    m_Localized: Bike 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298473074688
+    m_Localized: Bike 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079555
+    m_Localized: Endurance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079556
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079557
+    m_Localized: TT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079558
+    m_Localized: Gravel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079559
+    m_Localized: MTB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550196221079560
+    m_Localized: Classic steel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987780
+    m_Localized: Albufera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987781
+    m_Localized: Calderona
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987782
+    m_Localized: Alta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987783
+    m_Localized: Pirineo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987784
+    m_Localized: Costa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987785
+    m_Localized: Velodrome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987786
+    m_Localized: Levante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987787
+    m_Localized: Meseta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987788
+    m_Localized: Polder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987789
+    m_Localized: "Atl\xE1ntico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987790
+    m_Localized: Sierra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987791
+    m_Localized: Soto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987792
+    m_Localized: "R\xEDu Mayor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987793
+    m_Localized: Brisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987794
+    m_Localized: Escarcha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987795
+    m_Localized: Black
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987796
+    m_Localized: Navy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987797
+    m_Localized: Charcoal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987798
+    m_Localized: White
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987799
+    m_Localized: Red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987800
+    m_Localized: Kit colour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987801
+    m_Localized: Mid, plain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987802
+    m_Localized: Mid, stripe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987803
+    m_Localized: Mid, kit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987804
+    m_Localized: Low, plain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987805
+    m_Localized: Low, stripe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987806
+    m_Localized: Low, kit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987807
+    m_Localized: High, plain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987808
+    m_Localized: High, stripe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987809
+    m_Localized: High, kit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987810
+    m_Localized: White
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987811
+    m_Localized: Black
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987812
+    m_Localized: Red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987813
+    m_Localized: Grey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987814
+    m_Localized: Fluo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987815
+    m_Localized: Blue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7276298439520256
+    m_Localized: Bike 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987817
+    m_Localized: Full finger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987818
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987819
+    m_Localized: Road vented
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987820
+    m_Localized: Climber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987821
+    m_Localized: Aero road
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987822
+    m_Localized: TT long tail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987823
+    m_Localized: TT short tail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987824
+    m_Localized: Trail, peak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987825
+    m_Localized: Gravel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987826
+    m_Localized: Classic hairnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987827
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987828
+    m_Localized: Wrap, black
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987829
+    m_Localized: Wrap, mirror
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987830
+    m_Localized: Shield, red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987831
+    m_Localized: Shield, clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987832
+    m_Localized: Half-rim, white
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414790987833
+    m_Localized: Round
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182080
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182081
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182082
+    m_Localized: Zycle red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182083
+    m_Localized: White
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182084
+    m_Localized: Kit colour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182085
+    m_Localized: Crop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182086
+    m_Localized: Buzz cut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182087
+    m_Localized: Curly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182088
+    m_Localized: Side part
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182089
+    m_Localized: Quiff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182090
+    m_Localized: Bald
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182091
+    m_Localized: Bun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182092
+    m_Localized: Ponytail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182093
+    m_Localized: Braid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182094
+    m_Localized: Long
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182095
+    m_Localized: Face 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182096
+    m_Localized: Face 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182097
+    m_Localized: Face 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182098
+    m_Localized: Face 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182099
+    m_Localized: Face 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182100
+    m_Localized: Face 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182101
+    m_Localized: Shallow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182102
+    m_Localized: 50 mm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182103
+    m_Localized: 80 mm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182104
+    m_Localized: Disc rear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182105
+    m_Localized: Slick 25
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182106
+    m_Localized: Slick 28
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182107
+    m_Localized: Semi-slick 32
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182108
+    m_Localized: Gravel 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182109
+    m_Localized: Knobby 2.2 in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182110
+    m_Localized: RANDOMISE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182111
+    m_Localized: RESET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182112
+    m_Localized: DONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182113
+    m_Localized: Long-press a preset to rename it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182114
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182115
+    m_Localized: Kit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182116
+    m_Localized: Body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182117
+    m_Localized: Head
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182118
+    m_Localized: Bike
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182119
+    m_Localized: Wheels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182120
+    m_Localized: Tyres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182121
+    m_Localized: Extras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182122
+    m_Localized: 21 jerseys, 6 bibs, socks in 3 lengths, 6 shoes, gloves. Cosmetic
+      only.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182123
+    m_Localized: Shapes the avatar and your aerodynamics. Sex, height and weight
+      belong to your profile and are the same in every preset.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182124
+    m_Localized: Helmets, glasses, caps, hair and faces. The aero and TT helmets
+      cut drag by 2 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182125
+    m_Localized: The frame sets the riding position, the bike mass and the tyres
+      you can fit. A TT bike gets no draft.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182126
+    m_Localized: Deeper wheels cut drag a little and weigh a little more.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182127
+    m_Localized: The tyre sets rolling resistance on every surface. Tyres your frame
+      cannot take are greyed out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182128
+    m_Localized: Cosmetic. The bar computer and race numbers come later.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182129
+    m_Localized: Jerseys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182130
+    m_Localized: Bibs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182131
+    m_Localized: Socks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182132
+    m_Localized: Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182133
+    m_Localized: Gloves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182134
+    m_Localized: Helmets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182135
+    m_Localized: Glasses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182136
+    m_Localized: Caps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182137
+    m_Localized: Hair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182138
+    m_Localized: Face
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948703090667520
+    m_Localized: LS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948703057113088
+    m_Localized: SS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414795182141
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376384
+    m_Localized: Gilet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376385
+    m_Localized: Sex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376386
+    m_Localized: Female
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376387
+    m_Localized: Male
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376388
+    m_Localized: Height
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376389
+    m_Localized: Weight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376390
+    m_Localized: Build
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376391
+    m_Localized: Slim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376392
+    m_Localized: Athletic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376393
+    m_Localized: Heavy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376394
+    m_Localized: Skin tone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376395
+    m_Localized: Colour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376396
+    m_Localized: Bottles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376397
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376398
+    m_Localized: One
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376399
+    m_Localized: Two
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376400
+    m_Localized: FRONT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376401
+    m_Localized: SIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376402
+    m_Localized: REAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376403
+    m_Localized: CLOSE-UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376404
+    m_Localized: WHOLE BIKE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376405
+    m_Localized: AUTO-ROTATE ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376406
+    m_Localized: AUTO-ROTATE OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376407
+    m_Localized: "Drag to rotate \xB7 scroll or pinch to zoom"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376408
+    m_Localized: "{0} \xB7 {1} \xB7 {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376409
+    m_Localized: '{0} / {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376410
+    m_Localized: Performance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681287
+    m_Localized: NO DRAFT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681286
+    m_Localized: "CdA {0} m\xB2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681285
+    m_Localized: Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681284
+    m_Localized: '{0} in all'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681283
+    m_Localized: Lightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681282
+    m_Localized: '{0} on {1} %'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681281
+    m_Localized: Climbing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720723681280
+    m_Localized: '{0} at {1} W'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5773720681738240
+    m_Localized: Flat speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376420
+    m_Localized: Each bar runs from the slowest to the fastest bike the Garage can
+      build for your weight and height. Kit, hair, glasses and extras are cosmetic.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376421
+    m_Localized: "CdA {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376422
+    m_Localized: "No draft \xB7 CdA {0} \xB7 {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376423
+    m_Localized: "Aero {0} \xB7 +{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376424
+    m_Localized: Baseline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376425
+    m_Localized: "Road {0} \xB7 gravel {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376426
+    m_Localized: Aero {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376427
+    m_Localized: Not on this frame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376428
+    m_Localized: Hidden by the TT visor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2948414799376429
+    m_Localized: 'Changed to fit the frame: {0}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833146146816
+    m_Localized: 'MAP: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833196478464
+    m_Localized: 'MAP: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3218833196478465
+    m_Localized: N
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257344
+    m_Localized: ZYCLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257345
+    m_Localized: "ID \u2026{0} \xB7 not a Zycle device"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257346
+    m_Localized: "ID \u2026{0} \xB7 no Fitness Machine service"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257347
+    m_Localized: no virtual shifting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4274418931257348
+    m_Localized: No virtual shifting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644831559680
+    m_Localized: 'TEST TOOLS: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891328
+    m_Localized: 'TEST TOOLS: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891329
+    m_Localized: TEST TOOLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302018
+    m_Localized: TURBO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302017
+    m_Localized: BALLAST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891332
+    m_Localized: DRS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893912073302016
+    m_Localized: SLIPSTREAM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7893911611928576
+    m_Localized: LIGHTWEIGHT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891335
+    m_Localized: USE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891336
+    m_Localized: "\u22121 KM"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891337
+    m_Localized: +1 KM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891338
+    m_Localized: CLIMB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891339
+    m_Localized: DESCENT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891340
+    m_Localized: GO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891341
+    m_Localized: "{0} km  \xB7  {1} %  \xB7  {2} m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891342
+    m_Localized: no boosts in this ride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891343
+    m_Localized: no climb ahead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891344
+    m_Localized: no descent ahead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891345
+    m_Localized: '{0} given'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003644881891346
+    m_Localized: TEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5032635948888064
+    m_Localized: "{0} \xB7 golden hour"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5032635990831104
+    m_Localized: '{0} at golden hour awaits you. Pair your Zycle trainer.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5719550327025664
+    m_Localized: 'FPS: ON'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5719550373163008
+    m_Localized: 'FPS: OFF'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5756092315627520
+    m_Localized: Building the world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413385
+    m_Localized: Tried another wheel profile? Deeper wheels cut aerodynamic drag
+      in exchange for a little more weight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413386
+    m_Localized: Want extra speed? Fit an aero or time-trial (TT) helmet and you'll
+      have less air resistance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413387
+    m_Localized: 'Ride close behind another rider to save energy: Riders nearby shows
+      when you are in the draft.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413388
+    m_Localized: The time-trial bike is the fastest on your own, but it gets no draft.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413389
+    m_Localized: 'Your weight counts on the climbs: keep it up to date in your profile.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413390
+    m_Localized: Set your FTP in your profile so the power zones and workouts fit
+      you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413391
+    m_Localized: Don't know your FTP? Workouts has an FTP test and a ramp test.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413392
+    m_Localized: Tap CAM during a ride to switch between the rear, drone and handlebar
+      cameras.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413393
+    m_Localized: Too much or too little on screen? Pick Minimal, Standard or Data-rich
+      in Settings or in the pause menu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413394
+    m_Localized: Prefer a clearer screen? The minimap can be turned off in Settings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413395
+    m_Localized: At a fork, tap the way you want; otherwise you follow the highlighted
+      one.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413396
+    m_Localized: On a route or a time trial, turn on Ride against my best and chase
+      your own ghost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413397
+    m_Localized: 'Climbs and sprints are timed segments: your bests are kept for
+      next time.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413398
+    m_Localized: 'Up to four riders can share one screen: try Split screen on Home.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413399
+    m_Localized: 'In a race with boosts, every gate gives you one. Lightweight makes
+      you lighter: save it for a climb.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413400
+    m_Localized: 'DRS cuts your air resistance for 15 seconds: best on the flat.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413401
+    m_Localized: 'Slipstream only helps on a wheel: use it when you are behind another
+      rider.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413402
+    m_Localized: Ballast makes you heavier on a descent, so you go faster downhill.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413403
+    m_Localized: 'In ERG mode the workout sets the resistance for you: just keep
+      pedalling.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413404
+    m_Localized: Make your own workout, block by block, in the workout builder.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413405
+    m_Localized: Have .zwo workout files? Import them from Workouts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413406
+    m_Localized: Every ride is saved as a FIT file you can upload to Strava or intervals.icu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413407
+    m_Localized: Ride with a pace partner to hold a steady effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413408
+    m_Localized: Stop pedalling and your moving time stops too; pedal again to carry
+      on.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413409
+    m_Localized: Pair a heart-rate strap in Devices to see your pulse while you ride.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413410
+    m_Localized: 'Tyres matter: each one rolls differently on asphalt, cobbles and
+      gravel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413411
+    m_Localized: 'Add your own routes: GPX files copied into the custom routes folder
+      appear under Custom.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6847969949413412
+    m_Localized: 'The Garage keeps several presets: hold one to rename it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329791975424
+    m_Localized: Bluetooth off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695680
+    m_Localized: Waiting for the Bluetooth permission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695681
+    m_Localized: Bluetooth permission refused
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695682
+    m_Localized: Location off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695683
+    m_Localized: Bluetooth search failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695684
+    m_Localized: "Search restarted \xB7 {0} nearby"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695685
+    m_Localized: "Bluetooth search failed \xB7 retrying"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695686
+    m_Localized: "Searching again in {0} s \xB7 Android allows 5 searches every 30
+      s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695687
+    m_Localized: "Android paused the search for a moment \xB7 retrying"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695688
+    m_Localized: "Nothing heard yet \xB7 if it stays empty, turn on Location (some
+      tablets need it)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695689
+    m_Localized: "Waiting to search again\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6884329850695690
+    m_Localized: "Search restarted\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585674
+    m_Localized: 'Could not save: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585675
+    m_Localized: 'Could not share: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585676
+    m_Localized: 'Could not open the files: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585677
+    m_Localized: 'Not imported: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585678
+    m_Localized: '{0} is not a .zwo file'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585679
+    m_Localized: Save a copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585680
+    m_Localized: PNG image (*.png)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585681
+    m_Localized: FIT activity (*.fit)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585682
+    m_Localized: Share with
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585683
+    m_Localized: SAVE puts it in {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585684
+    m_Localized: SAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585685
+    m_Localized: SHARE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585686
+    m_Localized: OVERVIEW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585687
+    m_Localized: CHART
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585688
+    m_Localized: TIME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585689
+    m_Localized: DISTANCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585690
+    m_Localized: "POWER  \xB7  average {0} W  \xB7  max {1} W"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585691
+    m_Localized: "CADENCE  \xB7  average {0} rpm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585692
+    m_Localized: "HEART RATE  \xB7  average {0} bpm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585693
+    m_Localized: "Shaded: the climb profile  \xB7  dashed: average power  \xB7  light
+      bands: laps or intervals"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585694
+    m_Localized: This ride's FIT file could not be read, so there is no chart.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585695
+    m_Localized: TRY AGAIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585696
+    m_Localized: CONNECTED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585697
+    m_Localized: "Connecting\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585698
+    m_Localized: "Connecting\u2026 attempt {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6927900473585699
+    m_Localized: Could not connect. Switch it on and try again.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
