@@ -35,8 +35,7 @@ It needs no account and no connection: routes, workouts, rides and profiles live
 The whole app is here, under the Apache License 2.0, so that anyone can build it, change it and make their own app
 from it: see [Make it your own](#make-it-your-own) and [Build and test](#build-and-test).
 
-> The pictures below come from the Windows builds of December 2026; the menus have changed a little since some of
-> them were taken. The app is available in English and Spanish.
+> The pictures below come from the Windows build of version 1.0.1. The app is available in English and Spanish.
 
 ## Riding
 
@@ -77,8 +76,8 @@ speed, gradient with the profile ahead, a minimap, the riders nearby and the cur
 </p>
 
 The route library shows each route with its profile, distance and ascent, and starts it in any mode. Your own GPX files
-become routes too: copy them into the routes folder and they appear under Custom. Several cameras while riding, among
-them behind the rider, drone and handlebar.
+become routes too: copy them into the routes folder and they appear under Custom. Several cameras while riding: behind
+the rider, drone and handlebar.
 
 ## Rider and bike
 
@@ -96,12 +95,12 @@ them behind the rider, drone and handlebar.
 
 ## After the ride
 
-<p align="center">
-  <img src="docs/media/readme/ride-summary.jpg" alt="Ride summary" width="100%">
-</p>
+| | |
+|---|---|
+| <img src="docs/media/readme/ride-summary.jpg" alt="Ride summary"> | <img src="docs/media/readme/ride-chart.jpg" alt="Ride chart: power, cadence and heart rate"> |
+| **Summary.** Time, distance, ascent, average and normalised power, intensity, training load, the power curve, time in zones, segments and laps. | **Chart.** Power, cadence and heart rate over time or distance, over the climb profile, with laps and intervals marked. |
 
-Every ride ends with a summary: time, distance, ascent, average and normalised power, intensity, training load, the
-power curve, time in zones, segments and laps. Rides are kept in the history and saved as standard FIT files that
+Every ride ends with this summary and its chart. Rides are kept in the history and saved as standard FIT files that
 training platforms accept.
 
 ## Getting on the bike
@@ -111,10 +110,10 @@ training platforms accept.
 | <img src="docs/media/readme/home.jpg" alt="Home screen"> | <img src="docs/media/readme/devices.jpg" alt="Devices screen"> |
 | **Home.** Continue the last route, or go to rides, workouts, the garage, history, devices and settings. Every menu also works from the bike's own buttons. | **Devices.** Finds Zycle smart bikes and a heart-rate monitor over Bluetooth, and reconnects by itself if the link drops. |
 
-- **Bikes:** ZBike 2.0 and ZBike Infinity (virtual gears, slope simulation, ERG mode); other Zycle trainers ride without the gear readout. A demo bike rides without any hardware. Heart-rate straps, armbands and watches that broadcast over Bluetooth.
+- **Bikes:** ZBike 2.0 and ZBike Infinity (virtual gears, slope simulation, ERG mode); other Zycle trainers ride without the gear readout. Heart-rate straps, armbands and watches that broadcast over Bluetooth.
 - **Windows 10/11:** Bluetooth goes through a small companion process shipped with the app (`tools/ble-bridge`); no drivers, no firewall prompts.
 - **Android 10 or later** (arm64): phones and tablets, with a Bluetooth plugin written for the app.
-- **Languages:** English and Spanish, metric or imperial.
+- **Languages:** English and Spanish.
 
 > **Firmware 1.42.** ZBike Infinity firmware 1.42 will be released shortly, and ZSim already accounts for it: the
 > handlebar buttons as menu keys and boosts (Button Event) and the rider's weight sent to the bike (Set Masses) need
@@ -130,16 +129,13 @@ training platforms accept.
 | [`testdata/`](testdata/) | Protocol test vectors, physics references, sample routes, workouts, the garage catalogue and a FIT file. |
 | [`docs/`](docs/) | The architecture, how to build, the Bluetooth guide of the ZBike Infinity, the route format and the licences. |
 
-The rider's speed always comes from measured power through the physics model, never from the bike's own speed value,
-so every rider is treated the same way whatever trainer they use.
-
 ## Status
 
-ZSim is at version 1.0 (December 2026).
+ZSim is at version 1.0.1.
 
-- Built and tested on Windows; ridden with real ZBike Infinity and ZBike 2.0 bikes through the Windows build.
-- The Android build runs on tablets; Bluetooth on Android is still being verified with a bike.
-- iOS is planned and has no Bluetooth transport yet.
+- Built and tested on Windows.
+- Built and tested on Android.
+- iOS is planned.
 - Riding with other people over the internet is not part of this version: sharing a ride means the split screen.
 
 ## Build and test
@@ -165,9 +161,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-android.ps1 -NoI
 dotnet run --project tools/ble-bridge -- --console --seconds 30
 ```
 
-Without a bike the app rides on its demo bike: start the player with `-zsimDemoBike`, or switch the demo bike on in
-Settings (builds made with the test tools, which is the default). [docs/building.md](docs/building.md) has the first opening in the Unity editor, the Unity
-tests, every script option and the player's command-line flags. `builds/` is not versioned.
+[docs/building.md](docs/building.md) has the first opening in the Unity editor, the Unity tests, every script option and the player's command-line flags. `builds/` is not versioned.
 
 ## Make it your own
 
@@ -175,11 +169,12 @@ The licence lets you ship your own app built on ZSim. Four things make it yours:
 
 1. **Name and application id.** `UnityProject/Assets/ZSim/Editor/M0Setup.cs` sets the company (`Zycle`), the product
    (`ZSim`) and the identifier (`eu.zycle.zsim`); change them there and in Unity's Player Settings. The Android
-   plugins are in the Java package `eu.zycle.zsim` under `UnityProject/Assets/Plugins/Android/`; an app with another
+   plugins are in the Java packages `eu.zycle.zsim.ble` and `eu.zycle.zsim.files` under
+   `UnityProject/Assets/Plugins/Android/`; an app with another
    identifier still works with them, and they can be renamed together with the class names the C# side asks for.
 2. **Brand.** The Zycle and RooDol logos, the team kit, the bottle and the menu video are not under the Apache
    licence ([docs/licences.md](docs/licences.md) lists the files). Replace them with your own: the logos and the app
-   icon in `UnityProject/Assets/ZSim/Art/Brand/`, the textures named `Brand*`, `KitZycleOfficial` and `BottleZycle` in
+   icon in `UnityProject/Assets/ZSim/Art/Brand/`, the textures `BrandZycleOnDark.png`, `BrandZycleOnLight.png`, `BrandRoodol.png`, `KitZycleOfficial.png` and `BottleZycle.png` in
    `UnityProject/Assets/ZSim/Demo/Resources/`, and `UnityProject/Assets/ZSim/Art/Video/MenuLoop.mp4`. Then build
    the scenes again (`ZSim.Unity.Editor.ZSimSetup.CreateAllScenes`), which also sets the splash and the app icons.
 3. **Signing.** The repository holds no keystore, so `tools/build-android.ps1` signs with the debug key. For a
